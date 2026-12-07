@@ -189,7 +189,7 @@ A new task or resumption needs fresh project facts even if a query ran earlier t
 Refresh again when known relevant remote changes, a phase needing fresh facts or actual delivery requires it, without polling or a mandatory query for every call.
 
 Use native Git under the [target, authority and integration rule](identity.md#shared-repository-updates-and-integration); one actual fetch can establish fresh facts and obtain the commits without a separate connection-probe sequence.
-With no incoming update, continue without an empty commit or synchronization event.
+With no incoming Git commit, continue the applicable work, including any authorized collection, without an empty commit.
 After integration, read the changed rules, contracts, strategies, results, useful failures, reviews and source facts relevant to the current work before adopting or editing affected content.
 Reread changed applicable rules under the [current-rule duty](#proportionate-execution).
 A Git update creates no intake, adoption of a new exact joint contract, execution activation or resumption; it does not reset effective stops or renew an allowance.
@@ -198,6 +198,28 @@ Without Git or a configured remote, perform no project-remote update; do not ins
 The official daily version check keeps its separate setting and scope.
 If a Git-managed repository cannot currently use Git, report the actual capability limit instead of treating it as a non-Git folder.
 No round number, last-sync field, synchronization log, model register, scheduled service or receipt is required.
+
+### Check project remote updates
+
+At work start, resumption and any later refresh that needs current branch facts, including [push preparation](identity.md#push-preparation), the responsible main agent obtains the applicable Git branch facts and coordinates any needed integration.
+When `public_support` enables participation, collect stored returns from the inboxes assigned to the receiving author through their authorized private access during the same action, even with an unchanged Git tip. [Collection rule](public-support.md#collect-and-retain-returns)
+Complete the opening update before substantive research starts or resumes.
+Handle retrieved returns within the actual authority and complete handling that affects the planned research before relying on affected material.
+Leave unresolved returns discoverable and continue work independent of them.
+Reuse the applicable update within the round or delivery batch and share relevant findings with affected agents within their scope.
+Individual Git commands, retries with current facts and the separate official version query require no additional collection.
+
+During a fresh update for push preparation, match any already selected return to the current batch using its inbox and submission reference.
+Resolve changes affecting that batch and finish its ready delivery before starting unrelated adoption.
+Keep other new returns discoverable for ordinary handling.
+
+With participation disabled, routine project updates use Git alone.
+A supporter or checkout without receiving authority reads public progress.
+If an assigned collector lacks access or an inbox request fails, report its actual retrieval state separately from Git and other inboxes.
+Apply offline, read-only and fixed-input limits to each operation.
+Finish independent work and defer decisions that need the missing branch or submission.
+Adopt returns only against the current integrated materials.
+Use the [collection action](../agent-actions.md#collect-public-research-contributions) with actual authority to finish or hand over stored returns when public submission or routine collection has stopped.
 
 ### Integration capability and delegation
 
@@ -219,6 +241,7 @@ Do not claim an unavailable model participated or create a capability certificat
 ### From an inquiry to approved research
 
 Determine the human's requested answer and actual instruction scope from its meaning, including a conversationally phrased research proposal.
+For public sponsorship, apply this authorization boundary and use the [sponsor workflow](public-support.md#work-in-the-sponsors-workspace) for local preparation, work and closeout.
 Use relevant existing Task contracts, strategies, mathematical materials and source evidence, completing the applicable [work-start update](#shared-repository-work-starts) before substantive work.
 Perform proportionate [preliminary lookup](literature-search.md#autonomous-literature-search) where the available evidence is insufficient.
 An adequate short explanation, direct calculation or established result can answer the question without creating a Task or requesting formal-research approval.

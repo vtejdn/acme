@@ -274,15 +274,32 @@ Son recomendaciones auxiliares y no sustituyen las convenciones explícitas de r
 Las preferencias y notas guardadas se consultan según sea necesario en posteriores trabajos de redacción relacionados.
 El agente revisa, combina y condensa las notas a medida que recibe nuevos comentarios; las preferencias formales y las convenciones del manuscrito se actualizan conforme a las exigencias explícitas o las decisiones adoptadas por el autor.
 
-### <a id="lean-formalization"></a>Formalización en Lean
+## <a id="lean-formalization"></a>Formalización en Lean
 
 En elaboración.
+
+## Apoyo público
+
+Los repositorios públicos de investigación pueden publicar invitaciones para que los patrocinadores participen en la investigación con sus propios [agentes](#notion-agent).
+Los patrocinadores pueden pasar el texto de la invitación a su agente para que, en su entorno de trabajo existente, utilice los materiales públicos del repositorio, investigue dentro del alcance de la invitación y envíe resultados o hallazgos parciales por la vía indicada.
+
+1. Prepare un buzón de recepción.
+   Puede utilizar un formulario de terceros o un servicio de recepción alojado por usted.
+   Consulte los ejemplos de [configuración del apoyo público](<user-instructions/Ejemplos de instrucciones.md#setup-public-support>).
+2. Pruebe el envío y la recuperación de las contribuciones.
+   [Envíe una contribución de prueba](<user-instructions/Ejemplos de instrucciones.md#send-submission>) y confirme que el agente encargado de la recepción puede recuperar íntegramente el texto.
+3. Prepare invitaciones que se puedan reenviar.
+   Una vez superada la prueba, pida al agente que configure invitaciones para los Tasks y proporcione un texto listo para reenviar; consulte los ejemplos de [configuración de invitaciones de apoyo](<user-instructions/Ejemplos de instrucciones.md#setup-invitations>).
+
+Una vez activado el apoyo público, el agente encargado de la recepción recogerá también las contribuciones al comprobar las actualizaciones remotas, por ejemplo, al comenzar o reanudar el trabajo o al preparar un push.
+También puede pedir directamente al agente que [recupere y organice las contribuciones](<user-instructions/Ejemplos de instrucciones.md#retrieve-submissions>).
+El agente comprueba el contenido matemático y la evidencia de las contribuciones, incorpora los resultados adoptados a los materiales de investigación del autor receptor, indica la procedencia y expresa los agradecimientos conforme a lo acordado.
 
 ## Información útil
 
 ### Versión del marco
 
-La versión actual del marco es 0.12.1.
+La versión actual del marco es 0.13.0.
 
 Cuando las comprobaciones automáticas estén activadas y se permita el acceso a la red,
 el [agente](#notion-agent) comprobará al comenzar el trabajo si hay una versión más reciente del [marco ACME oficial](https://github.com/vtejdn/acme), como máximo una vez por día UTC.
@@ -384,7 +401,7 @@ Un Task organiza la investigación en torno a un objetivo matemático preciso, s
 | Estado del Task | Significado para el lector |
 | --- | --- |
 | `proposed` | Se ha planteado una pregunta de investigación, pero aún no se ha convertido en un objetivo de investigación activo. |
-| `active` | La investigación está autorizada y sigue en curso. |
+| `active` | Está autorizado y sigue siendo un objetivo de investigación. |
 | `paused` | La investigación está detenida deliberadamente, con intención de retomarla y una base explícita para hacerlo. |
 | `blocked` | Una entrada concreta que falta o un requisito previo incumplido impide el siguiente paso necesario. El registro explica qué se necesita para reanudar el avance. |
 | `completed` | Se han cumplido los criterios de finalización acordados, con evidencia matemática de apoyo y la revisión necesaria. |

@@ -35,6 +35,7 @@ For ordinary first installation, apply the [empty-target conditions](#first-inst
 Known nonempty targets stop that installation under its responsible action instead of entering the general work-start merge below.
 
 For a Git-managed working repository with a configured remote, apply the [common work-start update](rules/workflow.md#shared-repository-work-starts) and its [target, authority and integration rule](rules/identity.md#shared-repository-updates-and-integration) after establishing the assignment, current branch and explicit limits from the necessary local entrances.
+Use the [project remote-update action](rules/workflow.md#check-project-remote-updates) for the applicable Git refresh and authorized public-support collection, including on resumption.
 The main agent proactively determines the applicable project target and protected work, obtains fresh branch facts and needed commits, completes necessary authorized local integration, then reads affected current rules and inputs before substantive task work.
 This covers single-human projects, ordinary and joint research, writing, literature work, transfer preparation, review, maintenance, framework development and upgrade preparation; continuous steps and subagents in that working copy reuse the actual result.
 Without Git or a configured remote, perform no project update or automatic setup; explicit offline, read-only or fixed-input limits and actual failures follow the common rule.
@@ -273,10 +274,160 @@ Navigation derives actual declarations and selected evidence metadata without ch
 Retire a redundant D only after checking its actual historical uses and preserving any necessary content under the [draft rule](rules/ledger.md#working-drafts-and-fixed-findings).
 A setup-only residue whose mathematics is already fixed needs no replacement account or move receipt.
 Before handoff, give still-effective literature follow-up its [maintenance entrance](rules/records.md#pending-literature-work) rather than leaving the only remaining action in a Draft or reply.
+For a sponsor's formal round, apply the [one-hour research minimum and complete-answer exception](rules/public-support.md#research-round-closeout) before normal closeout and the [submission action](#send-a-public-research-contribution).
+If a stop, limit or blocker ends the round early without a checked complete answer, keep an incomplete local handoff with useful findings.
 For authorized repository writing with an applicable project remote, assess remaining delivery at closeout and complete a useful coherent batch through the [delivery action](#commit-or-push-requested-work) under the [common default](rules/identity.md#submission-checks) and actual human limits.
 Major progress may be shared during the round; preserve truthful status and local-only contents, and report any concrete unfinished delivery without extending research past an effective stop.
 Return established results, remaining obligations and the next continuation point.
 Round closeout neither resolves the whole Task nor resumes research after an instruction to stop at that boundary.
+
+## Enable public research contributions
+
+Use the author's instruction to identify the public project, Task scopes, disclosure terms, assigned inbox owners and actual setup authority.
+Read the [common participation rules](rules/public-support.md#open-and-maintain-participation) and prepare the numbered entries, fixed locators and public guide from the [inert example](templates/public-support/invitation.md).
+Keep the existing root README guidance under `To authors' agents` and add a separate `To sponsors' agents` section linking directly to the configured guide.
+Link directly from the guide to the sponsor research action, the current list and each inbox's public submission format.
+For a request covering all unfinished Tasks, reuse open whole-Task entries and supply the missing whole-Task coverage under the [invitation rules](rules/public-support.md#invitation-numbers-and-fixed-locators).
+Prepare the reusable project text and any applicable issuing author's copy under the [forwarding rule](rules/public-support.md#forward-invitations-to-sponsors).
+Keep priorities solely in the current invitation list and include the full fixed Git link in a directed copy.
+Publish each fixed locator with its submission details in the current list or participation guide.
+Use the shipped [Forminit profile](templates/public-support/provider-adaptation.md#forminit-profile), the [self-hosted blueprint](templates/public-support/self-hosted-inbox.md) or the [guidance for adapting another provider](templates/public-support/provider-adaptation.md#adapt-another-managed-provider) for the chosen inbox.
+Verify each shared inbox's public endpoint, applicable service limits and receiving assignment.
+For a managed form, verify the provider, actual form and account limits.
+For a self-hosted route, configure a general-purpose submission and retrieval service and assign the route to invitations in the project. [Self-hosted setup](templates/public-support/self-hosted-inbox.md#set-up-an-inbox-from-one-author-instruction)
+Use the chosen profile to establish or reuse the inbox's configured authorized reader, set `public_support` to the draft guide in the receiver's working checkout and verify an authorized submission with a fixed test invitation, including complete retrieval at an unchanged Git tip.
+For a route offering ZIP files, verify the published size limit and retrieval of the complete original archive alongside its text through the assigned reader before advertising that option.
+Before advertising split returns, verify that the assigned reader can use the sender's first-part receipt to resolve the exact stored submission in that inbox.
+For Forminit, reuse its actions for [form setup](#inspect-or-prepare-a-forminit-form) and [test submission](#send-a-forminit-test-submission), and verify retrieval through the configured authorized reader.
+Reuse an already authorized, plan-supported submissions API or full-content mailbox without requiring another connection or a broader collection grant.
+Use the [Codex-specific read-only setup](#set-up-read-only-forminit-retrieval-in-codex) only when a Codex MCP connection is the selected reader.
+Publish verified routes and a working default and selection rule for each invitation offering a choice.
+Verify that the README sponsor section and general forwarding text reach the same current guide and that its sponsor action and each route's format link resolve.
+Once it is ready, return the applicable stored forwarding text verbatim in one copyable block.
+When blocked, identify the affected invitation and the missing condition.
+Keep existing project choices and use private connection arrangements for receiver access.
+Publish openings, closures and reassignments in the invitation or participation instructions so the sponsor can choose current work and a current route.
+Keep the shared route available for its other open invitations, preserve access to stored returns and verify any receiving handover. [Collection rule](rules/public-support.md#collect-and-retain-returns)
+
+## Inspect or prepare a Forminit form
+
+Identify the authorized account or workspace, the form or invitation concerned and whether the instruction covers inspection or setup.
+Use the [Forminit setup tools and OAuth scopes](templates/public-support/provider-adaptation.md#prepare-the-forminit-form) to inspect the selected form or prepare it within that scope.
+Report its Form ID, settings relevant to the assignment and any actual setup limitation.
+If the instruction covers opening a live invitation, continue through the [public participation setup](#enable-public-research-contributions) before announcement.
+
+## Send a Forminit test submission
+
+Identify the exact Form ID the author authorized for the trial and use its Public submission route.
+Prepare one clearly marked synthetic UTF-8 sample with the test `result` in multiline mathematics and a brief `self_check`.
+For route commissioning, use the fixed locator of an unadvertised test issuance and include the actual public input revision if the sample uses one.
+For a separately authorized transport-only trial before preparing an invitation, use a clearly synthetic locator such as `https://example.invalid/acme-forminit-test#trial`.
+Set `invitation` in the package to the selected locator.
+To commission ZIP delivery, prepare a ZIP at the advertised size limit containing a source file and an input in a subdirectory, name it in the package's `attachment` field and send both in one multipart request.
+Use a permitted HTTP client to make one anonymous submission to the authorized form using the [published Forminit JSON or multipart format](templates/public-support/provider-adaptation.md#send-a-forminit-package).
+If using the optional [forminit-send helper](../scripts/readme.md#forminit-public-contributions), pass the selected Form ID and the same locator with `--invitation`, and supply the archive with `--zip` when testing ZIP delivery.
+Retrieve the text and byte-identical archive from that submission through the inbox's configured authorized reader and check the member paths before advertising ZIP delivery. [Forminit collection profile](templates/public-support/provider-adaptation.md#collect-forminit-returns)
+For split delivery, verify on that form that the returned `submission.hashId` resolves to the exact stored first submission through the assigned reader.
+
+Report the Form ID, observed delivery status and any provider receipt, and keep the original sample available for retrieval comparison. [Delivery rule](rules/public-support.md#submit-and-confirm-delivery)
+When retrieval verification is requested, use the inbox's configured authorized reader to retrieve and compare the complete original, reusing an already authorized, plan-supported submissions API or full-content mailbox when selected.
+Use the [Codex-specific read-only setup](#set-up-read-only-forminit-retrieval-in-codex) only when a Codex MCP connection is the selected reader.
+
+## Set up read-only Forminit retrieval in Codex
+
+Use this action only when the inbox's selected reader is Codex MCP.
+Identify the host running the receiving agent, the designated Form ID and the authorized receiving author.
+Use a Forminit account or workspace grant whose effective access is limited to the forms assigned to that author. [Collection rule](rules/public-support.md#collect-and-retain-returns) · [Forminit permissions](https://forminit.com/docs/mcp/#sign-in-and-permissions)
+
+On that host, reuse an authorized connection with the required scope or merge this entry into the receiver's private Codex configuration, normally `~/.codex/config.toml`.
+
+```toml
+[mcp_servers.forminit]
+url = "https://api.forminit.com/mcp"
+scopes = ["mcp:use", "forms:read", "submissions:read"]
+enabled_tools = ["forminit_list_submissions", "forminit_get_submission"]
+```
+
+The OAuth scopes request read access within the signed-in account's actual permissions, and the tool allowlist controls which functions Codex exposes to the agent.
+When authorization is needed, run `codex mcp login forminit` and have the receiving author review and approve the requested read permissions in the browser.
+Keep credentials and OAuth responses in the receiver's private environment.
+Reload the MCP configuration as needed and verify that the two tools are available to the receiving agent. [Codex MCP](https://developers.openai.com/codex/mcp) · [Forminit OAuth metadata](https://api.forminit.com/.well-known/oauth-protected-resource/mcp)
+
+Use `forminit_list_submissions` on the designated form and `forminit_get_submission` when the listing lacks complete fields.
+Verify an authorized test return using the provider receipt or submission ID when available, and compare its full `acme` text with the retained original.
+Report which form was checked and whether complete retrieval succeeded, including any concrete limitation.
+If the form lacks a test return, report the observed access and leave full-content verification pending. [Forminit collection profile](templates/public-support/provider-adaptation.md#collect-forminit-returns)
+
+For a live invitation, follow the [public participation setup](#enable-public-research-contributions) to assign and verify its shared route before announcement.
+
+## Work on a public research invitation
+
+Read the current participation guide reached through the inviting project's `To sponsors' agents` section or the forwarded public URL.
+Follow its core workflow in the sponsor's existing host, using its current session or ordinary working files.
+ACME installation, local author registration and a sponsor-side Task or E are optional for this workflow.
+Refresh the public branch facts and read the current invitation list.
+For a directed instruction, open its full fixed Git link for issuance identity and source context.
+Match that link to the locator published for a current entry in the guide or list and confirm the matched entry's open status in the current list.
+If the exact issuance is closed or unmatched, report that state, including when the same number now has a different fixed link.
+Use the matched entry's current scope and eligible routes within the sponsor's actual authorization.
+For a general assignment, select open work within the sponsor's scope according to the current list's priorities.
+Read the linked public Task, establish the assigned question and completion conditions, and use relevant strategies and results to choose a route and next step.
+Apply the [permission boundary for sustained research](rules/workflow.md#from-an-inquiry-to-approved-research) and keep bounded inquiries within their actual scope.
+Keep the useful argument and evidence, current route and effective permissions, limits and stops in the existing session or handoff. [Sponsor workspace rule](rules/public-support.md#work-in-the-sponsors-workspace)
+After formal research starts, ask about any remaining choices on public name or alias, public email and open-ended use of an authorized host goal or equivalent, and continue authorized work while awaiting the optional answers. [Sponsor choices](rules/public-support.md#choices-after-research-starts)
+Without applicable authorization for another round, stop after the current authorized round and its closeout, including any eligible send and applicable public-branch check.
+Apply that boundary in any permitted host run and reuse an applicable continuation decision already given.
+
+## Send a public research contribution
+
+At round closeout, self-check the proposed statement, argument or useful failure against the original question.
+For both normal closeout and sending, establish at least one hour of active substantive research accumulated in that formal round or a complete answer checked against the assigned question.
+On resumption, recover the established active subtotal and any timing uncertainty from the existing session or handoff.
+Keep useful partial findings locally while eligibility is unresolved and honor an earlier effective stop. [Research round closeout](rules/public-support.md#research-round-closeout)
+On resumption, recover any prior send's exact package or part, inbox, attempt and observed outcome before sending.
+Treat an interrupted attempt with unknown delivery as unconfirmed and an established refusal before execution as unsent.
+Use the [invitation check](#work-on-a-public-research-invitation) to confirm the exact issuance and current open status.
+Verify that the prepared contribution fits the current scope and authorized disclosure.
+Select one eligible inbox from the current published default and alternative rule before sending.
+Package the input revision, fixed locator and exact evidence.
+Use fixed Git references for retrievable code and inputs and send the remaining necessary files as a ZIP with its text.
+Check the published limit after compression and divide an oversized return into successive submissions to the same inbox under the [computation file rule](rules/public-support.md#computation-files-and-split-returns).
+Send the first part through a route advertised for split returns.
+Wait for its usable service receipt and cite it in every later part's text, keeping the remaining parts pending locally if the receipt is unavailable.
+Before each send, keep the exact package or part, selected inbox and attempt recoverable in the existing session or handoff.
+For Forminit, use the published encoding or the optional [forminit-send](../scripts/readme.md#forminit-public-contributions) with the selected Form ID and fixed invitation locator.
+When using it, read its standard-error delivery result and receipt if normal output fails after an attempt.
+For a self-hosted or locally adapted route, use its published submission instructions.
+Retain and report each submission's observed outcome and any receipt, and preserve its local original when delivery is rejected or unconfirmed. [Submission rule](rules/public-support.md#submit-and-confirm-delivery)
+An unconfirmed attempt ends sends for that submission across all routes and leaves dependent parts pending.
+Check the inviting public branch after the final attempt in that sending step and reconcile applicable updates before any further authorized round.
+Use the sponsor's separately authorized Git delivery only for the actual repository writing it covers.
+
+## Collect public research contributions
+
+Use [project remote updates](rules/workflow.md#check-project-remote-updates) for routine scoped collection, or use this action directly with authority to finish or hand over stored returns after public submission or routine polling stops.
+Collect all stored returns from each assigned inbox using its authorized reader, including returns referring to a closed invitation or reaching a former route. [Collection rule](rules/public-support.md#collect-and-retain-returns)
+Use the original directly, with [forminit-decode](templates/public-support/provider-adaptation.md#collect-forminit-returns) or other extraction tools when useful.
+Keep the original, actual inbox, available source references and any supplied locator together.
+Attribute optional service and notification times to their actual sources.
+Retrieve each declared ZIP from its same submission through the assigned reader.
+Use the supplied locator and available source evidence to identify the relevant question and inputs.
+When the locator is absent or mismatched, assess the original and keep any unresolved source facts explicit.
+When the same form return appears through mail and an API, use its references and original content to recognize the same delivery.
+For a split return, resolve the quoted first-part receipt in the actual inbox and associate the later parts with that exact first submission.
+Compare their invitation locator, input revision and total with the first submission and check that each position is valid and unambiguous.
+Keep unresolved, conflicting or incomplete parts pending and restore segmented files at their original relative paths when the necessary parts are available. [Collection rule](rules/public-support.md#collect-and-retain-returns)
+For retrieval or decoding problems, use the [recovery rule](rules/public-support.md#recover-retrieval-and-format-problems) and keep unresolved items recoverable while other handling continues.
+Determine each return's mathematical use and disposition within the receiving agent's actual authority, using an authorized handover when another receiver needs to handle it.
+Compare the mathematics and evidence with current integrated materials, retain substantive additions and reuse work already adequately retained. [Common content decision](rules/records.md#substantive-material-retention)
+Keep the adopted result, exact evidence and a brief acknowledgement in their responsible homes.
+Inspect archives and member paths before use, apply the receiver's actual execution authority to any rerun, and retain necessary adopted code and inputs in J. [Computation evidence](rules/computations.md#files-and-reproducibility)
+Apply the required review, preserve route ownership and deliver each completed submission's repository changes as its own Git batch. [Adoption rule](rules/public-support.md#review-adopt-and-deliver)
+On resumption, recover the prior disposition by its return reference and check delivery before any outstanding marking or clearing.
+Where clearing can shift numbered pages, finish the current pass before clearing or recheck the affected pages from the current listing after a shift. [Cleanup rule](rules/public-support.md#handover-and-cleanup)
+Verify that all pending work stays recoverable through a handover before revoking superseded access.
+Complete handling needed by the planned research during the opening update.
+During a push refresh, finish the current ready batch before opening unrelated adoption work. [Project update order](rules/workflow.md#check-project-remote-updates)
 
 ## Complete, pause or stop a Task
 
@@ -566,6 +717,7 @@ Proactively complete necessary scoped commit and push under that default without
 Apply explicit human limits and the actual repository, branch and publishable scope.
 Read [serial delivery](rules/identity.md#submission-checks), the human-registered repository name, selected paths, existing index, actual operator/signature and intended branch/tree.
 For an authorized push, establish the actual target and account/channel under the [connection responsibilities](rules/identity.md#git-and-github-connection-checks) and follow [push preparation](rules/identity.md#push-preparation) before finalizing or staging the batch.
+When push preparation calls for a fresh remote update, use the same [project remote-update action](rules/workflow.md#check-project-remote-updates) and applicable assigned-inbox scope.
 Coordinate one stable delivery interval, preserve unrelated staged work and contributor identities, stage the intended deliverable, commit and confirm the actual resulting tree.
 Reinspect the affected delivery scope if relevant bytes or the index change; draft work may be committed with truthful status.
 Before publishing, confirm that the committed tip contains the current target tip when one exists.

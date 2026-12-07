@@ -265,15 +265,32 @@ They are advisory and do not override explicit writing conventions.
 Saved writing preferences and notes are consulted as needed in later relevant writing.
 The agent continually revises, merges and condenses the notes in response to new feedback; formal preferences and manuscript conventions are updated based on the author's explicit requirements or expressly adopted choices.
 
-### <a id="lean-formalization"></a>Lean formalization
+## <a id="lean-formalization"></a>Lean formalization
 
 Under construction.
+
+## Public support
+
+Public research repositories can publish support invitations so that sponsors can contribute to research using their own [agents](#notion-agent).
+Sponsors can give the invitation text to their own agents, which use the repository's public materials in their existing work environment, conduct research within the invitation's scope, and submit results or partial findings through the designated route.
+
+1. Prepare an inbox.
+   You can use a third-party form or a self-hosted submission service.
+   See [set up public support](user-instructions/user-instructions.md#setup-public-support).
+2. Test submission and retrieval.
+   [Send a test submission](user-instructions/user-instructions.md#send-submission) and confirm that the agent responsible for collection can retrieve the full text.
+3. Prepare a forwardable invitation.
+   After the test succeeds, ask the agent to set up Task invitations and provide text ready to forward; see [set up support invitations](user-instructions/user-instructions.md#setup-invitations).
+
+Once public support is enabled, the agent responsible for collection also retrieves submissions when checking for remote updates, for example when starting or resuming work or preparing to push.
+You can also ask the agent directly to [collect and organize submissions](user-instructions/user-instructions.md#retrieve-submissions).
+The agent checks the mathematical content and evidence in submissions, incorporates adopted results into research materials maintained by the receiving author, records their sources and includes an acknowledgement as agreed.
 
 ## Useful information
 
 ### Framework version
 
-The current framework version is 0.12.1.
+The current framework version is 0.13.0.
 
 When automatic checks are enabled and network access is permitted,
 the [agent](#notion-agent) checks the [official ACME framework](https://github.com/vtejdn/acme) for a newer version at the start of work, at most once per UTC day.
@@ -375,7 +392,7 @@ A Task organizes research around a precise mathematical objective, its authorize
 | Task status | Meaning for the reader |
 | --- | --- |
 | `proposed` | A research question has been put forward but has not yet become an active research objective. |
-| `active` | The investigation is authorized and remains ongoing. |
+| `active` | The Task is authorized and remains a research goal. |
 | `paused` | The investigation is deliberately on hold, with an intention and a stated basis for resuming it. |
 | `blocked` | A specific missing input or unmet prerequisite prevents the next necessary step. The record explains what is needed for progress to resume. |
 | `completed` | The agreed completion criteria have been met, with supporting mathematical evidence and the required review. |

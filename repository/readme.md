@@ -28,6 +28,24 @@ No self-repository number is allocated; external numbers are interpreted only in
 An external person's explicitly adopted local_human correspondence can establish that an external author and a registered local operator are the same human; matching names alone cannot.
 Own [personal import](../framework/rules/intake.md#personal-import) uses ordinary local identities and creates no external registration or intake operation for that human's own content.
 
+## Optional public research participation
+
+In a participating public Git project, set `public_support` in config.json to the repository-relative participation guide linked directly from `To sponsors' agents` in the root README.
+Keep the existing repository agent guidance under `To authors' agents`.
+Omit it or use null for disabled participation, as in the blank starting configuration.
+Keep numbered invitations in `repository/public-support-invitations.md` and preserve their issued fixed Git locators.
+Publish each fixed locator with its submission details in the current invitation list or participation guide.
+The participation guide links the sponsor research action, current invitation list and each shared inbox's public submission format directly.
+Invitations name their eligible inboxes and the selection rule where a choice exists.
+Clear completed closures from the current list under the [invitation retention rule](../framework/rules/public-support.md#invitation-numbers-and-fixed-locators).
+Keep reusable sponsor wording with the guide's full public URL in `repository/public-support-invitation-text.md`, with priorities in the current invitation list only.
+Issuing authors can keep directed wording with the intended invitation's full fixed Git link in `profiles/<human>/public-support-invitation-text.md`.
+The optional positive integer `sponsor_next` is the next unissued project sponsor number.
+Reserve one shared `sponsorN` entry named “Anonymous” when fully anonymous acknowledgement is first needed and reuse it across receiving authors and inboxes.
+Maintain `repository/sponsors.md` when needed with issued `sponsorN` entries and only the personal fields suitable and authorized for public release.
+Integrate existing issuances and acknowledgements before publishing a new allocation and preserve project choices in clones and ordinary upgrades.
+Keep private connections, raw submissions and nonpublic personal information outside the repository. [Public support rules](../framework/rules/public-support.md)
+
 ## Official framework version reminders
 
 The repository Boolean framework_update_check controls the [daily official version check](../framework/versioning.md#official-version-check).

@@ -274,15 +274,32 @@ Sie sind beratend und setzen ausdrückliche Schreibvereinbarungen nicht außer K
 Gespeicherte Schreibpräferenzen und Notizen werden bei späteren einschlägigen Schreibarbeiten nach Bedarf herangezogen.
 Der Agent überarbeitet, bündelt und strafft die Notizen fortlaufend anhand neuer Rückmeldungen; formelle Präferenzen und Manuskriptvereinbarungen werden aufgrund ausdrücklicher Anforderungen des Autors oder seiner ausdrücklichen Übernahme entsprechender Vorgaben aktualisiert.
 
-### <a id="lean-formalization"></a>Formalisierung in Lean
+## <a id="lean-formalization"></a>Formalisierung in Lean
 
 In Arbeit.
+
+## Öffentliche Unterstützung
+
+Öffentliche Forschungsrepositorys können Einladungen zur Unterstützung veröffentlichen, damit Unterstützer mit ihren eigenen [Agenten](#notion-agent) an der Forschung mitwirken.
+Unterstützer können den Einladungstext ihrem Agenten übergeben; dieser verwendet in seiner bestehenden Arbeitsumgebung die öffentlichen Materialien des Repositorys, forscht im Rahmen der Einladung und reicht Ergebnisse oder Zwischenerkenntnisse über den angegebenen Einreichungskanal ein.
+
+1. Bereiten Sie ein Postfach vor.
+   Sie können ein Formular eines Drittanbieters oder einen selbst gehosteten Empfangsdienst verwenden.
+   Siehe die Beispiele [Öffentliche Unterstützung einrichten](user-instructions/Anweisungsbeispiele.md#setup-public-support).
+2. Testen Sie Einreichung und Abruf.
+   [Senden Sie einen Testbeitrag](user-instructions/Anweisungsbeispiele.md#send-submission) und bestätigen Sie, dass der für den Empfang zuständige Agent den vollständigen Text abrufen kann.
+3. Richten Sie weiterleitbare Einladungen ein.
+   Bitten Sie den Agenten nach erfolgreichem Test, Einladungen für Tasks einzurichten und einen unverändert weiterleitbaren Text bereitzustellen; siehe das Beispiel [Einladungen zur Unterstützung einrichten](user-instructions/Anweisungsbeispiele.md#setup-invitations).
+
+Nach der Aktivierung öffentlicher Unterstützung ruft der für den Empfang zuständige Agent bei der Prüfung auf Aktualisierungen im entfernten Repository auch eingegangene Beiträge ab, etwa zu Arbeitsbeginn, bei der Wiederaufnahme oder zur Vorbereitung eines Pushs.
+Sie können den Agenten auch direkt bitten, [eingegangene Beiträge abzurufen und aufzubereiten](user-instructions/Anweisungsbeispiele.md#retrieve-submissions).
+Der Agent prüft den mathematischen Inhalt und die Belege der Beiträge, arbeitet die übernommenen Ergebnisse in die Forschungsmaterialien des empfangenden Autors ein, nennt die Herkunft und nimmt eine Danksagung in der vereinbarten Form auf.
 
 ## Nützliche Informationen
 
 ### Version des Rahmenwerks
 
-Die aktuelle Version des Rahmenwerks ist 0.12.1.
+Die aktuelle Version des Rahmenwerks ist 0.13.0.
 
 Wenn automatische Prüfungen aktiviert sind und Netzwerkzugriff erlaubt ist,
 prüft der [Agent](#notion-agent) zu Arbeitsbeginn höchstens einmal pro UTC-Tag, ob eine neuere Version des [offiziellen ACME-Rahmenwerks](https://github.com/vtejdn/acme) verfügbar ist.
@@ -384,7 +401,7 @@ Ein Task organisiert Forschung um ein präzises mathematisches Ziel, seinen frei
 | Task-Status | Bedeutung für den Leser |
 | --- | --- |
 | `proposed` | Eine Forschungsfrage wurde vorgeschlagen, ist aber noch kein aktives Forschungsziel. |
-| `active` | Die Untersuchung ist freigegeben und wird weitergeführt. |
+| `active` | Der Task ist freigegeben und bleibt als Forschungsziel bestehen. |
 | `paused` | Die Untersuchung ist bewusst unterbrochen; die Absicht und eine ausdrücklich genannte Grundlage zur Fortsetzung sind festgehalten. |
 | `blocked` | Eine konkret fehlende Eingabe oder unerfüllte Voraussetzung verhindert den nächsten notwendigen Schritt. Der Eintrag erläutert, was für weitere Fortschritte benötigt wird. |
 | `completed` | Die vereinbarten Abschlusskriterien sind mit unterstützenden mathematischen Belegen und der erforderlichen Prüfung erfüllt. |

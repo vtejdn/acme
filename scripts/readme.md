@@ -22,6 +22,8 @@ A simple authorized edit can be made directly; no aggregate command or tool PASS
 | `research.py identity-add HUMAN --display-name "Actual name"` | Register a known human and supplied mappings; the empty unbound registry permits explicit first self-registration without automatic binding |
 | `research.py profile --topic execution` | Locate the actual local operator's policy files; the agent applies them |
 | `research.py profile --topic writing --author HUMAN --subfield free_probability` | Locate the actual author's writing layers |
+| `research.py forminit-send --form-id ID --invitation LOCATOR --file PACKAGE.json [--zip MATERIALS.zip]` | Send one prepared ACME package with an optional ZIP to the selected Public Forminit form |
+| `research.py forminit-decode --form-id ID --file RETURN.json [--zip MATERIALS.zip]` | Decode an authorized Forminit read and optionally check a local ZIP from one selected item |
 | `material.py create --kind D --line G --file -` | Allocate a responsible draft directly from stdin |
 | `material.py show PATH...` / `check PATH...` | Inspect explicit materials and direct required interfaces |
 | `material.py discover --kind C` | Derive family entrances without another status register |
@@ -54,6 +56,61 @@ Actual human authorization to establish, advance or continue joint Task collabor
 The responsible main agent refreshes the applicable project branch and completes necessary authorized local integration before substantive work on a new assignment, resumption or autonomous exploration round, reuses that result within continuous work and applies the [integration capability duty](../framework/rules/workflow.md#integration-capability-and-delegation).
 Joint research also retains its [progress-sharing and delivery scope](../framework/rules/tasks.md#shared-git-research); the official framework-version request supplies no project-branch update.
 Material helpers do not implicitly query remotes or integrate project branches, select models, classify key progress or grant remote authority; ordinary local operations retain their actual scope without a per-operation network preflight.
+
+## Forminit public contributions
+
+Use the [Forminit profile](../framework/templates/public-support/provider-adaptation.md#forminit-profile) for setup, the public HTTP submission format and authorized retrieval.
+These commands are optional helpers for sending and working with authorized reads.
+Both commands take a UTF-8 JSON file or `--file -` for JSON on stdin.
+
+`forminit-send` accepts a package with its fixed `invitation`, multiline `result`, `self_check` and the actual public `input_revision` when it needs a separate field.
+Include necessary exact references and authorized optional acknowledgement fields.
+The command compares the package's locator with `--invitation` and sends a UTF-8 JSON request with one `acme` text block to the selected Public form.
+With `--zip`, it sends the same package text and the archive together as `fi-text-acme` and `fi-file-materials` in one multipart request.
+Name the ZIP in the accompanying text.
+The sender fills the package's `attachment` field with the ZIP filename when absent and checks an existing name against the file supplied.
+It checks the compressed ZIP size before posting, with a default of 25 MiB (26,214,400 bytes) and `--max-zip-bytes` for a lower published limit.
+Send each prepared part of an oversized return as a separate submission to the same inbox using a route advertised for split returns.
+Wait for the first part's usable receipt, then quote it in the accompanying text of every later part. [Computation file rule](../framework/rules/public-support.md#computation-files-and-split-returns)
+The result gives the provider, form ID, invitation, delivery status and any observed HTTP status and provider receipt.
+Exit status `0` means Forminit returned HTTP 200 with explicit success and its receipt.
+Exit status `1` reports definite rejection, `2` reports a refusal before any request was attempted and `3` reports an unconfirmed outcome.
+The command writes and flushes the result on standard output.
+If that fails after an attempt, it uses standard error for an output diagnostic and the observed result as one JSON line, preserving any receipt and the observed delivery exit status when that write succeeds.
+An attempted send whose result cannot be emitted exits with `3`.
+An interactive challenge, unexpected redirect or lost response leaves delivery unconfirmed unless the service establishes rejection.
+Before invoking the sender, keep the exact package or part, selected inbox and attempt recoverable in the existing session or handoff.
+Keep the observed outcome and any receipt there with the local original.
+On resumption, an interrupted attempt with unknown delivery is unconfirmed and a proven refusal before execution leaves the submission unsent.
+An unconfirmed attempt ends sends for that submission across all routes and leaves dependent unsent parts pending. [Submission rule](../framework/rules/public-support.md#submit-and-confirm-delivery)
+
+The receiving agent can work from the authorized original or use `forminit-decode` to extract it using the actual Form ID from the read.
+Pass a selected submission with the exact `blocks.acme` string or the native REST response for one page.
+Each decoded return gives the provider, form ID, available source references, `original_acme` and its parsed `package`, preserving the supplied invitation locator when present.
+The decoder also returns readable JSON packages with incomplete submission fields so the receiving agent can judge the original with its available evidence.
+When supplied, established service receipt time is reported as `received_at`, using native `submissionDate`, a native `date` established by the Forminit record, or an explicit normalized `received_at`.
+To include the optional service receipt time from an MCP read, copy its `submitted_at` to `received_at` in the decoder's input JSON alongside the actual submission reference and original text.
+For a full-content notification, preserve the actual `message_id` and supply the mail date as `notification_date` or as `date` alongside that Message-ID.
+The decoder attributes that date to the notification and leaves `received_at` unset when the read supplies only mail time.
+When a source supplies differing time fields, `timing_evidence` preserves the supplied values by source and input field.
+Treat dates as optional source facts and assess stored returns from their original content and available evidence, including ones referring to a closed invitation or reaching a former route. [Collection rule](../framework/rules/public-support.md#collect-and-retain-returns)
+When the authorized read includes `blocks.materials` metadata, the decoder keeps the ZIP name, available size and download reference alongside the original text.
+Use the assigned client to retrieve the original archive from the same authorized submission.
+To check a local archive already retrieved for one selected item, pass it with `--zip` to verify its filename, ZIP format and size against the available evidence.
+The decoder reads local inputs and reports file references for the receiving agent to handle through its authorized connection. [Forminit collection profile](../framework/templates/public-support/provider-adaptation.md#collect-forminit-returns)
+A page result gives `returns` and `next_page`.
+The UTF-8 CLI emits standards-compliant JSON, preserving isolated surrogates as escapes so readable returns and the page position remain available.
+If clearing completed items shifts numbered pages, finish traversing the pass before clearing or resume at the first affected page using the current listing. [Cleanup rule](../framework/rules/public-support.md#handover-and-cleanup)
+If present, `errors` reports the page, one-based item position, available reference and error.
+Before returning a parsed package, the decoder checks the item in a one-item page envelope with the CLI's indented JSON serializer and `allow_nan=False`.
+A finite original JSON number such as `1e400` that overflows Python float is an item-local representation problem, not invalid original JSON.
+It follows the existing item-error path without replacing the unsupported number with `null`, a string or an invented finite value, or adding another numeric encoding.
+A `RecursionError` during that serialization check is isolated as a serialization-nesting limitation on the same item-error path, not as invalid original JSON.
+A valid page exits with `0` and reports item problems alongside other returns and `next_page`, retaining readable text when a declared attachment needs recovery.
+An unavailable or invalid page, or an unreadable or unsupported selected item, exits with `2`; a selected-item refusal includes its available reference.
+A selected item with a missing or unusable declared ZIP also exits with `2`, returning the readable text and an `errors` entry with its available reference.
+Keep the exact affected original recoverable in the authorized source or private handling location.
+The [collection and recovery rules](../framework/rules/public-support.md#collect-and-retain-returns) govern the actual handling of delivery evidence, invitation eligibility and any unreadable return.
 
 ## Official framework version check
 

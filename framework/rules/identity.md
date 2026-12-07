@@ -258,6 +258,8 @@ Choose families by the [core mathematical topic](records.md#mathematical-topic-f
 Source-unit numbers have independent sequences for each citation key and human author, with necessary external origins distinguished, separate from research-line allocation.
 
 repository/config.json stores this repository's actual key, separate project display name and abbreviation, necessary shared settings and the compact `material_next` map of next unissued material-family numbers.
+For public participation, `public_support` points to the project's instructions and the optional `sponsor_next` holds the next unissued project sponsor number. [Public participation and allocation](public-support.md#number-and-acknowledge-sponsors)
+Reconcile competing sponsor allocations and affected acknowledgements before delivery, including the first shared “Anonymous” entry.
 Machine-local interpreters, OS versions, virtual-environment state and their mirrors do not belong in shared configuration; necessary nonsensitive choices use the [runtime home](organization.md#machine-local-runtime), with Git configuration and private resources at their existing responsible homes.
 Determine project remote addresses from native Git configuration and the actual selected target under the current instruction and authority, without a project URL mirror in config.json.
 It contains no global identity or local self-repository number.
@@ -375,7 +377,8 @@ When there is no in-scope change or pending deliverable, make no empty commit or
 <a id="push-preparation"></a>
 
 When preparing an authorized batch for push, establish the selected project branch's state using fresh Git facts before finalizing the batch's new material numbers, versions or fixed references, including those prepared during round closeout.
-Reuse earlier Git facts while they establish the current branch state, including among agents coordinating the same batch in one working copy.
+Use the [project remote-update action](workflow.md#check-project-remote-updates) for an applicable fresh check, including authorized collection for assigned inboxes.
+Reuse earlier applicable facts, including among agents coordinating the same batch in one working copy.
 For an existing target tip, retrieve new commits and complete required integration under the [project integration rule](#shared-repository-updates-and-integration).
 A target tip already contained in the local history needs no merge.
 When a fresh query confirms the selected branch is absent, an authorized first push can proceed through the ordinary delivery checks.

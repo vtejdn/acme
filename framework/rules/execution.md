@@ -43,6 +43,7 @@ Resolve only a concrete missing fact that determines whether execution may proce
 ## Host-supported continuous execution
 
 When the human actually starts or continues an authorized Task and its effective execution conditions permit advancement, the main agent defaults to enabling or reusing the host's supported and permitted goal, loop or equivalent continuous-execution capability.
+For public sponsorship, apply the [sponsor's continuation authorization and round boundary](public-support.md#choices-after-research-starts) in any permitted host run.
 Interpret the actual research instruction by its meaning and scope, without a keyword classifier or an additional routine framework approval.
 Discussion, Task registration, maintenance, an explicitly limited plan and an inquiry awaiting research approval retain their actual scope and do not select sustained research merely because the host offers this capability.
 Joint research continues through the actual human's selected individual Task/E under the [joint-Task rule](tasks.md#joint-tasks-and-participation).

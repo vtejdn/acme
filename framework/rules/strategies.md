@@ -29,6 +29,7 @@ Under the [collaboration rule for locator repairs](identity.md#collaboration-mai
 Keep the existing S, its author, provenance, evidence, route decisions, Task associations and actual reviews, and repair affected downstream references under that rule.
 A change to the mathematical input or the scope of adoption or review follows the responsible author's applicable revision, adoption and review rules.
 Publish a substantive contribution under its responsible human's own material identity with exact links, and apply the actual conflict procedure when needed.
+For a contribution from a public sponsor, apply the same ownership boundary to the receiving author's [adoption and successor strategy](public-support.md#review-adopt-and-deliver).
 When deriving a local successor from a public source material, record the precise source revision or identifiable formulation and the obligations actually carried in the local successor.
 Do not change the source route's disposition, priority or history.
 A public source material is not writable for local feedback solely because its author key matches the operator.

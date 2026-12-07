@@ -269,6 +269,56 @@ def files_from(repo, folder, pattern='*.json'):
             if str(PurePosixPath(p).parent) == value and fnmatch.fnmatch(PurePosixPath(p).name, pattern)]
 
 
+def _write_forminit_output(stream, message):
+    if stream is None:
+        return False
+    line = message + '\n'
+    try:
+        if stream.write(line) != len(line):
+            raise OSError('Incomplete Forminit output write.')
+        stream.flush()
+        return True
+    except Exception:
+        if stream is sys.__stdout__ or stream is sys.__stderr__:
+            # A second failure during interpreter shutdown can replace the delivery exit status.
+            try:
+                discarded = os.open(os.devnull, os.O_WRONLY)
+                try:
+                    os.dup2(discarded, stream.fileno())
+                finally:
+                    os.close(discarded)
+            except (OSError, ValueError):
+                pass
+        return False
+
+
+def _forminit_send(args):
+    from .. import forminit
+    try:
+        document = json.load(sys.stdin) if args.file == '-' else read_json(args.file)
+        limit = forminit.MAX_ZIP_BYTES if args.max_zip_bytes is None else args.max_zip_bytes
+        request = forminit.prepare_send(args.form_id, args.invitation, document,
+                                       zip_file=args.zip, max_zip_bytes=limit)
+    except (ValueError, OSError, TypeError, RecursionError) as error:
+        _write_forminit_output(sys.stderr, 'Forminit send refused before any request: ' + str(error))
+        return 2
+
+    try:
+        result = forminit.send_prepared(request, args.form_id, args.invitation)
+    except Exception as error:
+        # A transport failure can follow a successful write.
+        _write_forminit_output(sys.stderr, 'Forminit delivery outcome unavailable: ' + str(error))
+        return 3
+
+    exit_code = {'confirmed': 0, 'rejected': 1, 'unconfirmed': 3}[result['status']]
+    if _write_forminit_output(sys.stdout, json.dumps(result, ensure_ascii=False, indent=2)):
+        return exit_code
+    diagnostic = 'Forminit result output failed after the request.\n'
+    if _write_forminit_output(sys.stderr, diagnostic + json.dumps(result, ensure_ascii=True)):
+        return exit_code
+    return 3
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root', default=str(Path(__file__).resolve().parents[3]))
@@ -296,7 +346,21 @@ def main(argv=None):
     p.add_argument('version', help='The newer official version actually presented.')
     p.add_argument('--expected-notified-version', required=True,
                    help='Observed notification version, or literal null for an explicitly observed empty field.')
+    for name, help_text in (
+            ('forminit-send', 'Send one prepared ACME package to Forminit.'),
+            ('forminit-decode', 'Decode an item or page from an authorized Forminit read.')):
+        p = commands.add_parser(name, help=help_text)
+        p.add_argument('--form-id', required=True)
+        p.add_argument('--file', required=True, help='UTF-8 JSON file, or - for stdin.')
+        if name == 'forminit-send':
+            p.add_argument('--invitation', required=True, help='Exact fixed invitation selected for this submission.')
+            p.add_argument('--zip', help='One ZIP attachment for this submission.')
+            p.add_argument('--max-zip-bytes', type=int, help='Published lower ZIP limit in bytes. Default is 25 MiB.')
+        else:
+            p.add_argument('--zip', help='Local ZIP already retrieved from this selected submission.')
     args = parser.parse_args(argv)
+    if args.command == 'forminit-send':
+        return _forminit_send(args)
     try:
         if args.command == 'framework-update-check':
             result = version.check_update(args.root, force=args.force, offline=args.offline)
@@ -308,6 +372,14 @@ def main(argv=None):
                 git_name=args.git_name, git_email=args.git_email, github_account=args.github_account,
                 display_name=args.display_name)
             result = repo.config
+        elif args.command == 'forminit-decode':
+            from .. import forminit
+            document = json.load(sys.stdin) if args.file == '-' else read_json(args.file)
+            result = forminit.decode(args.form_id, document, zip_file=args.zip)
+            # Represent isolated surrogates as JSON escapes for the UTF-8 CLI.
+            output = json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False)
+            print(output.encode('utf-8', 'backslashreplace').decode('utf-8'))
+            return 2 if 'returns' not in result and result.get('errors') else 0
         else:
             repo = Repository(args.root)
             if args.command == 'identity-bind':

@@ -7,6 +7,8 @@ The source is Git-managed; no non-Git source protocol is defined.
 The receiving personal folder may have neither Git nor a registered repository name while preserving the actual source repository, author, revision and acquired scope.
 Classify actual material, not its host or container.
 Different research repositories use intake; collaboration by another registered human in this shared repository follows the [direct-collaboration rule](identity.md#collaboration-maintenance-and-conflicts) without an intake operation merely for differing authors.
+A direct sponsor submission under the public term follows the [receiving author's adoption rule](public-support.md#review-adopt-and-deliver).
+Use fixed-commit intake when the project selects a source material from another public ACME research repository.
 Preserve original source authorship, path, physical version, scope and provenance through explicit receiving external identities; an onward sender remains distinct transport.
 Matching display names do not establish human correspondence.
 Fixed Git source keys retain their literal names through selection, byte retrieval and provenance; the same-named sending worktree object supplies no path, existence or reparse condition.

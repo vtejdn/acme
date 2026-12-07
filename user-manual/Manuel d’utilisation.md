@@ -274,15 +274,32 @@ Elles ont valeur de conseil et ne remplacent pas les conventions de rédaction e
 Les préférences et les notes enregistrées sont consultées au besoin lors des travaux de rédaction ultérieurs pertinents.
 L’agent révise, fusionne et condense les notes au fil des nouveaux retours ; les préférences formelles et les conventions du manuscrit sont mises à jour selon les exigences explicites ou les choix adoptés par l’auteur.
 
-### <a id="lean-formalization"></a>Formalisation en Lean
+## <a id="lean-formalization"></a>Formalisation en Lean
 
 En cours de rédaction.
+
+## Soutien du public
+
+Les dépôts de recherche publics peuvent publier des invitations à contribuer pour que des sponsors participent à la recherche avec leurs propres [agents](#notion-agent).
+Les sponsors peuvent transmettre le texte d’une invitation à leur agent, qui utilise les documents publics du dépôt dans son environnement de travail existant, mène la recherche dans le périmètre de l’invitation et transmet les résultats ou les constats intermédiaires par le point de soumission indiqué.
+
+1. Préparez une boîte de réception.
+   Vous pouvez utiliser un formulaire tiers ou un service de réception auto-hébergé.
+   Voir les exemples [Configurer le soutien du public](<user-instructions/Exemples de consignes.md#setup-public-support>).
+2. Testez l’envoi et la récupération des contributions.
+   [Envoyez une contribution de test](<user-instructions/Exemples de consignes.md#send-submission>) et confirmez que l’agent chargé de la réception peut en récupérer le texte intégral.
+3. Préparez des invitations à transmettre.
+   Une fois le test réussi, demandez à l’agent de préparer des invitations pour les Tasks et de fournir un texte à transmettre tel quel ; voir l’exemple [Préparer des invitations à contribuer](<user-instructions/Exemples de consignes.md#setup-invitations>).
+
+Lorsque le soutien du public est activé, l’agent chargé de la réception relève aussi les contributions lors des vérifications des mises à jour distantes, par exemple au début du travail, à sa reprise ou avant un push.
+Vous pouvez aussi demander directement à l’agent de [récupérer et organiser les contributions](<user-instructions/Exemples de consignes.md#retrieve-submissions>).
+L’agent vérifie le contenu mathématique des contributions et les éléments qui l’étayent, intègre les résultats retenus aux documents de recherche dont l’auteur destinataire est responsable, indique leur provenance et formule des remerciements selon les modalités convenues.
 
 ## Informations utiles
 
 ### Version du cadre
 
-La version actuelle du cadre est 0.12.1.
+La version actuelle du cadre est 0.13.0.
 
 Lorsque les vérifications automatiques sont activées et que l’accès au réseau est autorisé,
 l’[agent](#notion-agent) vérifie au début du travail, au plus une fois par jour UTC, si une nouvelle version du [cadre ACME officiel](https://github.com/vtejdn/acme) est disponible.
@@ -384,7 +401,7 @@ Un Task organise la recherche autour d’un objectif mathématique précis, de s
 | État du Task | Signification pour le lecteur |
 | --- | --- |
 | `proposed` | Une question de recherche a été proposée, mais n’est pas encore devenue un objectif de recherche actif. |
-| `active` | La recherche est autorisée et se poursuit. |
+| `active` | Le Task est autorisé et reste un objectif de recherche. |
 | `paused` | La recherche est volontairement suspendue, avec une intention de reprise et une base explicitement indiquée pour celle-ci. |
 | `blocked` | Une donnée d’entrée précise manque ou un prérequis n’est pas satisfait, empêchant la prochaine étape nécessaire. L’enregistrement explique ce qui est requis pour reprendre la progression. |
 | `completed` | Les critères d’achèvement convenus sont satisfaits, avec les éléments mathématiques justificatifs et la vérification requise. |
