@@ -24,7 +24,7 @@ A directory's existence alone requires no README; create one only for a distinct
 Current execution state and necessary still-effective conditions belong in E under the [execution rule](execution.md#current-contents-and-retained-limits), with actual defaults selected by the [personal-policy rules](preferences.md).
 
 Do not duplicate authority: current assessments live in exact Claim/Task decisions; statements and proofs in their materials; reviews in audit records; shared bibliographic fields in mathematics/literature/references.bib, useful author edition/source notes in source README and inspected mathematics/limits in rolling U or adequate C/L.
-Machine-local paths and secrets are not framework defaults.
+Actual host paths, private resource locators and secret values are not shared framework defaults.
 Link the responsible record when summarizing it.
 
 ## Reader-oriented prose
@@ -114,12 +114,33 @@ Use repository-relative program/data paths and document-relative links in durabl
 Obtain the actual checkout root from runtime context; do not hardcode it or add a second root setting in secrets.
 Private settings and local original holdings remain local and do not travel through normal Git collaboration under the [default collaboration scope](identity.md#collaboration-maintenance-and-conflicts).
 Do not assume another human's private settings or private originals exist in the current human's local working copy.
-Credentials, sensitive access parameters and private resource locators belong only in the responsible human's existing ignored `profiles/<human>/secrets.md`, under a concise resource section; nonsensitive runtime choices use the [runtime home](#machine-local-runtime).
-Public guidance names that file/section in inline code and any relative suffix; it does not copy the private value or link to the private file.
-A public Markdown link to a private profile file is a public-document error: use inline-code lookup instructions instead.
-Classify the normalized, decoded target before opening its contents or checking an anchor, with the same diagnostic whether the private file exists, is absent or cannot be decoded.
-Read only the needed private section when an actually authorized resource-dependent operation uses it.
-Missing setup limits that resource-dependent work, without blocking unrelated work or creating a new permission gate.
+The default home for repository-managed credentials, sensitive access parameters and private resource locators is the ignored `profiles/<author>/secrets/` directory, including SSH private keys and related authentication material, inbox logins, account passwords and API tokens.
+Here `<author>` is the responsible human's actual profile key, not a literal directory name, display name, remote account or identity inferred from a Git signature.
+Choose resource-appropriate filenames and formats without a required schema, index, README or inventory, and create a directory or file only when actual authorized private setup needs it.
+An existing ignored `profiles/<author>/secrets.md` remains private and may retain its selected setup, without becoming a second recommended default or requiring relocation or a new fallback reader.
+This portable private-home convention does not make actual host paths or private values shared defaults.
+
+When an authorized resource-dependent operation needs authentication material not already supplied by an adequate working connection or explicit private configuration, consult the responsible author's relevant setup in this directory before declaring it absent or requesting replacement.
+Use a known resource file when available; any necessary local discovery is limited to locating that operation's setup, not reading all credentials or searching the machine.
+Read only the material actually needed and authorized for that resource.
+Reuse adequate SSH agents, native SSH configuration, OS credential stores, browser sessions and host-managed OAuth connections without exporting or duplicating their secrets, relocating working native stores or replacing their authorized settings merely to populate this directory.
+The convention grants no access to another author's setup, registration authority or permission to generate keys, log in, broaden grants, reset accounts or change persistent client configuration.
+Missing or inaccessible setup limits only the dependent work, without establishing credential expiry, blocking unrelated work or creating a new permission gate.
+Raw inbox submissions and backups retain their [authorized private storage](public-support.md#collect-and-retain-returns); original literature, research materials, nonsensitive runtime notes and message archives keep their own responsible homes rather than becoming credential-directory contents.
+
+Public guidance uses inline-code lookup paths and necessary resource-relative suffixes, never Markdown links to either private location or copies of private values.
+A public Markdown address to `profiles/<author>/secrets/`, any descendant or `profiles/<author>/secrets.md` is a public-document error, independently of file type, author registration or tracked status.
+Apply the existing address decoding and normalization before content or anchor access, with the same private-target diagnostic whether the target exists, is absent or cannot be read or decoded.
+Explicitly selected filenames and fixed Git keys retain their literal identities without another URL decode.
+Ordinary public traversal, link checking, extraction, rendering, default material transfer and common-framework copying exclude both private locations before content or anchor access.
+These public boundaries preserve explicitly authorized reading of the responsible human's own private settings, same-file internal navigation and exact expected-content updates; private body text selects no sibling file or another author's setup.
+
+Installation, upgrades and framework copying exclude source credential trees and retained private files while preserving the destination's private setup, without placeholder secret files or directories.
+An ignore rule does not untrack an existing file, prevent forced staging or repair prior exposure.
+Tracking or staging credentials for public delivery is a publication error.
+When an authorized operation encounters relevant tracked or staged private paths, preserve local contents and use native Git within that operation's authority to correct only those exact index entries and exclude them from the deliverable.
+Do not delete local files, reset unrelated index entries, rewrite history or rotate credentials merely to change the storage default.
+Report any actual prior disclosure without reproducing the secret; further account or history operations require their applicable authority.
 
 Source PDFs keep the logical `mathematics/literature/pdf/` entrance and flat filenames.
 The entrance is an ordinary directory or one top-level directory junction, and its files remain local only, excluded from Git/GitHub and cross-repository intake.
@@ -132,7 +153,6 @@ Fixed Git names, source URIs and recorded original paths retain their literal id
 An acquisition record's local paths belong to that record's repository and selected view; reading it from fixed Git does not select the same-named physical checkout objects.
 Necessary fixed inputs use their selected ordinary Git entries and blobs, while actual local source and receiving operations retain containment, reparse, occupation and stale-input checks.
 Do not serialize host values into public reports.
-General public traversal and common-framework copying exclude `profiles/*/secrets.md` before reading; a deliberately tracked/staged secret is a publication error.
 
 Record relative commands and the runtime/dependency details that affect actual reproduction, instead of installation paths.
 The [computation rule](computations.md) gives no generic execution-environment archive duty.
@@ -162,7 +182,7 @@ Avoid duplicate facts in it and runtime notes; before an authorized environment 
 No environment or note is created merely to fill a directory.
 Keep portable dependencies, build inputs and tool conditions that affect mathematics, results or reproduction at J, the manuscript or another responsible public material, rather than hiding them in local notes.
 
-At actual tool use, reuse sufficient available capabilities and read only the relevant runtime notes and needed private resource section.
+At actual tool use, reuse sufficient available capabilities and read only the relevant runtime notes and actually needed private resource setup under the [common lookup rule](#machine-local-locators).
 Direct invocation of a selected interpreter is sufficient when suitable; activation, a new environment, a complete inventory and a fixed preflight sequence are not prerequisites.
 Missing notes are normal, and a resource failure limits the affected work without authorizing a system installation or blocking independent authorized work.
 Maintain a continuing choice or repair a stale entrance only when needed, without probe history, routine timestamps, fingerprints or duplicate accounts.
@@ -235,7 +255,7 @@ Established messages may become zero bytes only after authorized removal of all 
 No empty file certifies whole-library correctness or is required for Task completion.
 
 The sender's `profiles/<human>/message-archive.md` is created only on a first actually authorized archive, without precreating authors' directories or placeholders.
-It retains the original shared visibility and normal authorized Git synchronization; profiles is not wholly private, while secrets.md keeps its existing private boundary.
+It retains the original shared visibility and normal authorized Git synchronization; other profile files keep their applicable visibility, while `secrets/` and an existing `secrets.md` retain their private boundaries.
 Historical mail is neither personal policy nor automatic startup or independent-review context, and its original retention and necessary locator repairs follow the [archive rule](records.md#author-message-archives).
 Installation, upgrades, framework copying and default material migration exclude source authors' archives and preserve destination archives; a separate actual personal-archive transfer instruction retains its own selected scope.
 

@@ -36,7 +36,7 @@ Apply the [public support contract](../../rules/public-support.md) and use the [
   Provide the operator with a private backup and restore procedure and document the actual retention limits.
 - Provide an authorized operation to clear a stored submission and its attachments.
 - Give each inbox its own submission destination and scope for read access, even when several inboxes use one server.
-  Keep credentials, raw submissions and backups in private storage.
+  Keep service-native credentials, raw submissions and backups in the service's authorized private storage, separate from repository-managed receiver credentials under the [common private-setup rule](../../rules/organization.md#machine-local-locators).
 - Apply request size and rate limits suitable for the published route.
   Document the limits and return a clear rejection when they apply.
   Keep operational logs to facts such as timestamps, receipt identifiers and errors so the operator can diagnose failures without copying private contents or credentials. [API input validation and logging](https://cheatsheetseries.owasp.org/cheatsheets/REST_Security_Cheat_Sheet.html#input-validation)
@@ -49,8 +49,11 @@ Apply the [public support contract](../../rules/public-support.md) and use the [
 Keep the invitation list, fixed locators, eligible inboxes and package requirements in the ACME project.
 The sponsor's agent checks the published invitation and route before sending.
 The authorized receiving agent collects all stored returns and uses the original and its available source facts to judge the mathematical contribution.
-If clearing stored returns can shift numbered pages, finish traversing the current pass first or recheck the affected pages from the current listing after a shift. [Cleanup rule](../../rules/public-support.md#handover-and-cleanup)
-The shared write endpoint can continue to serve its other uses. [Common collection rules](../../rules/public-support.md#collect-and-retain-returns)
+Apply the [common adoption and delivery rule](../../rules/public-support.md#review-adopt-and-deliver) to ready project changes and the [cleanup rule](../../rules/public-support.md#handover-and-cleanup) to each return; the inbox does not track mathematical dispositions.
+Use the [common collection rules](../../rules/public-support.md#collect-and-retain-returns) for grouping and reconstructing split returns, including recovery of a moved first part by its original inbox and receipt.
+Apply the same rules if expiry or concurrent clearing shifts numbered pages; report unresolved coverage rather than inferring it from the page count.
+Finish traversing the current pass before clearing items that would shift page positions, or recheck the affected range from the current listing after a shift.
+The shared write endpoint can continue to serve its other uses.
 
 ## Set up an inbox from one author instruction
 
@@ -62,6 +65,8 @@ The shared write endpoint can continue to serve its other uses. [Common collecti
 2. Configure the public write route and private read access for the inbox.
    Place the storage and backup outside publicly served paths.
    Establish working private access for the assigned receiver and record the ordinary restart and recovery steps for the operator.
+   For actually needed receiver authentication material not already supplied by an adequate native connection or explicit private configuration, follow the [common private-setup and lookup rule](../../rules/organization.md#machine-local-locators), with repository-managed files in `profiles/<author>/secrets/` under the assigned human's actual profile key.
+   Reuse working native authentication without exporting its secrets or broadening the receiver's grant merely to populate that directory.
 3. Assign the inbox to the relevant invitations in the project and prepare an authorized test issuance.
    Record the public use term, submission address, field mapping, request example, limits and meanings of the delivery responses in the project's draft instructions.
    For an inbox that offers attachments, publish its verified ZIP limit and describe how the receiver retrieves the archive with its text. [Computation file rule](../../rules/public-support.md#computation-files-and-split-returns)
@@ -73,10 +78,13 @@ The shared write endpoint can continue to serve its other uses. [Common collecti
 1. Submit an authorized test return over the configured public HTTPS address while the receiver is offline, with a fixed locator assigned to that inbox.
    Use multiline mathematics and a precise public reference, and include an attachment if the route advertises it.
    Observe the receipt, restart the service, then use the assigned author's normal remote-update action to retrieve the exact return even when the Git tip is unchanged.
-   For split returns, verify that the sender's first-part receipt resolves to its exact stored submission through the assigned reader before advertising support.
+   For split returns, apply the [split-delivery qualification](../../rules/public-support.md#qualify-split-delivery) through the assigned reader before advertising support.
+   If autonomous expiry can remove the receipt mapping, verify normal first-part collection without an advance test receipt and recovery by the later part's quoted receipt after the online mapping is unavailable.
 2. After an invitation closes or moves, submit authorized test returns for its former issuance and another open invitation through the same shared inbox.
    Verify that the assigned receiver retrieves both originals and can use new mathematical content from the former issuance with its actual source and inputs even when receipt time is missing or unclear. [Common collection rules](../../rules/public-support.md#collect-and-retain-returns)
-   Verify cleanup after known pending work is handled or handed over, while relevant live references remain usable.
+   Verify authorized cleanup of a closed test return and recovery of any pending return handed to another receiver.
+   Handover does not close a return; any necessary move out of the inbox follows the [cleanup rule](../../rules/public-support.md#handover-and-cleanup) and preserves retrieval and relevant live references.
+   On a route that supports split returns, check that an authorized successor can retrieve a moved test first part and its pending state by the original inbox and receipt before clearing its inbox copy.
    Reuse a closed invitation number with a distinct fixed locator and verify that a return citing the old locator still resolves to its original issuance.
 3. Retrieve older returns across pages and resume an interrupted read.
    Verify that an unauthenticated caller and a receiver credential for a different inbox are denied access to the list, item and advertised attachments.

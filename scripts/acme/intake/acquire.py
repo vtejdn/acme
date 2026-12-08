@@ -1,4 +1,5 @@
 """Receive explicitly prepared mathematical units at one fixed source revision."""
+import copy
 import json
 from pathlib import Path, PurePosixPath
 import posixpath
@@ -7,7 +8,7 @@ import uuid
 
 from ..core import repository as r
 from ..core import identity as humans
-from ..core import links, source_refs, external
+from ..core import links, source_refs, external, public_reads
 from ..core.publication import Preparation as _Preparation, Batch
 from ..materials import documents, identity as names
 from . import bibliography as bib
@@ -43,6 +44,16 @@ class GitSource:
         r.require(not r.paths.in_pdf_store(path), 'Private local literature is outside intake.')
         return self.tree.bytes(path)
 
+    def public_view(self):
+        """Select the public purpose without restricting this generic source."""
+        if isinstance(self.tree, public_reads.View):
+            return self
+        selected = copy.copy(self)
+        selected.tree = public_reads.View(self.tree)
+        selected.names = selected.tree.names
+        selected.read = public_reads.Reader(selected.read)
+        return selected
+
     def close(self):
         self.tree.close()
 
@@ -51,7 +62,9 @@ class GitSource:
 
 
 def operations(repo):
-    tree = getattr(repo, 'selected_tree', None)
+    selected_tree = getattr(repo, 'selected_tree', None)
+    tree = public_reads.View(selected_tree) if selected_tree is not None else None
+    read = public_reads.Reader.for_repository(repo)
     if tree is None:
         paths = [path.relative_to(repo.root).as_posix() for path in (repo.root/'intake').glob('*/*.json')]
     else:
@@ -61,7 +74,7 @@ def operations(repo):
         except ValueError: continue
         if getattr(tree, 'ref', None) == 'WORKTREE' and not any(tree.existing([path])):
             continue
-        try: value = json.loads(r.read_from(repo, path))
+        try: value = json.loads(read(path))
         except json.JSONDecodeError: continue
         if not isinstance(value, dict) or not isinstance(value.get('items'), list): continue
         yield path, value
@@ -93,10 +106,9 @@ def _reviewed_targets(targets, repository, revision):
 
 def _recorded_material_path(repo, path):
     """Recorded local keys belong to their selected view, not always this disk."""
-    r.paths.check_public_target(path)
-    from ..core.git_views import Tree
+    public_reads.check(path)
     tree = getattr(repo, 'selected_tree', None)
-    if isinstance(tree, Tree) and tree.ref not in (None, 'WORKTREE'):
+    if getattr(tree, 'ref', None) not in (None, 'WORKTREE'):
         r.require(isinstance(path, str) and path and '\\' not in path
                   and not PurePosixPath(path).is_absolute(), 'Use a repository-relative POSIX path.')
         key = r.relative(repo, path)
@@ -113,7 +125,7 @@ def validate_operation(repo, path, value, *, read=None, new_selection=False, his
     humans.person(repo, value['initiator']); humans.person(repo, value['recorded_by'])
     r.valid_stamp(value['at'])
     r.require(value.get('instruction') and value.get('items'), 'Acquisition needs its actual instruction and selected scope.')
-    read = read or (lambda name:r.read_from(repo, name))
+    read = public_reads.Reader.for_repository(repo, read)
     unit_humans = {}
     for item in value['items']:
         r.require(item['kind'] in KINDS, 'Select an eligible adapted mathematical home.')
@@ -171,7 +183,7 @@ def validate_operation(repo, path, value, *, read=None, new_selection=False, his
 def material_info(repo, document, *, read=None, seen=()):
     r.require(document.identity.kind in KINDS, 'Use the actual adapted receiving mathematical home.')
     r.require(document.path not in seen, 'Cyclic explicit receiving input: ' + document.path)
-    read = read or (lambda path: r.read_from(repo, path))
+    read = public_reads.Reader.for_repository(repo, read)
     found = []
     for path, operation in operations(repo):
         for item in operation['items']:
@@ -215,7 +227,8 @@ def material_info(repo, document, *, read=None, seen=()):
 
 
 def finding_evidence(repo, locator):
-    doc = documents.parse(locator.path, r.read_from(repo, locator.path).decode('utf-8-sig'))
+    read = public_reads.Reader.for_repository(repo)
+    doc = documents.parse(locator.path, read(locator.path).decode('utf-8-sig'))
     info = material_info(repo, doc)
     local_revision = bool(info.get('inputs'))
     if not local_revision:
@@ -227,19 +240,19 @@ def finding_evidence(repo, locator):
         # The operation describes the input. Compare only the selected current
         # declarations with that explicitly designated fixed finding, preserving
         # retained declarations while checking new/changed findings strictly.
-        relationships, bindings = review.check_findings(doc, finding=locator,
-            read=lambda path: r.read_from(repo, path))
+        relationships, bindings = review.check_findings(doc, finding=locator, read=read)
     available = {(target.path, target.anchor) for finding, target, scope in bindings
                  if finding == locator and not source_refs.external(target.path)}
     from ..materials.validation import validate_locator_targets
-    validate_locator_targets([{'path': path, 'anchor': anchor} for path, anchor in available],
-                             lambda path: r.read_from(repo, path))
+    validate_locator_targets([{'path': path, 'anchor': anchor} for path, anchor in available], read)
     return relationships.get(locator, 'unknown'), available
 
 
 def _source_items(source, doc, record=None):
+    source = source.public_view()
     if record is not None:
         source_refs.check_path(record)
+        public_reads.check(record)
     for path in sorted(source.names):
         if record is not None and path != record: continue
         if re.fullmatch(r'intake/[^/]+/[^/]+\.json', path):
@@ -424,6 +437,7 @@ def _require_review_finding(doc, anchor):
 
 
 def manifest(source, selections, *, files=()):
+    source = source.public_view()
     r.require(selections, 'Select at least one mathematical unit and its actual scope.')
     result = []
     for selection in selections:
@@ -556,7 +570,7 @@ def _available_units(repo, requested):
             if (source.get('repository'), source.get('path')) not in requested:
                 continue
             key = source['repository'], source['path'], source['revision'], source.get('anchor', ''), item['scope']
-            r.safe_path(repo.root, local['path'])
+            _recorded_material_path(repo, local['path'])
             destination = local['path'], local.get('anchor', '')
             r.require(key not in result or result[key] == destination,
                       'Ambiguous original U correspondence; inspect its selected acquisition facts.')
@@ -568,7 +582,7 @@ def _check_j_refresh(repo, item, path, original):
     """Protect the occupied original group and its recorded native correspondence."""
     entrance, incoming = item['target'], item['source']
     try:
-        raw = r.read_from(repo, entrance).decode('utf-8-sig')
+        raw = public_reads.Reader.for_repository(repo)(entrance).decode('utf-8-sig')
     except FileNotFoundError as error:
         raise r.ResearchError('Cannot replace occupied J bytes without their original group entrance: ' + path) from error
     doc = documents.parse(entrance, raw)
@@ -624,7 +638,8 @@ def acquire(repo, source_root, selections, *, revision, instruction, source_repo
     coordinated = batch is not None
     batch = batch or Batch(repo)
     humans.person(repo, initiator)
-    source = GitSource(source_root, revision)
+    source = GitSource(source_root, revision).public_view()
+    locate = public_reads.Reader(lambda path: r.safe_path(repo.root, path))
     try:
         external.repository(repo, source_repository)
         r.require(isinstance(correspondence, dict) and not set(correspondence) - {'repositories', 'authors'},
@@ -677,7 +692,6 @@ def acquire(repo, source_root, selections, *, revision, instruction, source_repo
                 bibliography_pending[bib.BIB] = bibliography_after
         # Prepare the explicit selections before taking the shared lock;
         # only rechecking and atomic installation hold it.
-        import copy
         repo = copy.copy(repo)
         snapshot = _Preparation(repo.root,
                                 [names.SourceUnitIdentity(item['unit_author'], _unit_repository(item),
@@ -800,7 +814,7 @@ def acquire(repo, source_root, selections, *, revision, instruction, source_repo
             for path in item['files']:
                 destination = (target if path == doc.path else item['selection'].get('file_map', {}).get(path,
                                posixpath.dirname(target) + '/' + posixpath.relpath(path, posixpath.dirname(doc.path))))
-                r.safe_path(repo.root, destination)
+                locate(destination)
                 if path != doc.path:
                     r.require(item['kind'] == 'J' and destination.startswith(posixpath.dirname(target) + '/')
                               and names.parse(destination) == local_ident,
@@ -866,6 +880,7 @@ def acquire(repo, source_root, selections, *, revision, instruction, source_repo
         # postimage. Batch.commit runs these checks before taking the lock, then
         # rechecks all captured inputs under that lock before any publication.
         def validate(read, view):
+            read = public_reads.Reader(read)
             for item, planned in zip(metadata, plan):
                 document = documents.parse(item['local']['path'], read(item['local']['path']))
                 if document.identity.kind == 'U':
@@ -890,7 +905,7 @@ def acquire(repo, source_root, selections, *, revision, instruction, source_repo
             validate_operation(view, operation_path, operation, read=read, new_selection=True)
         for path, raw in pending.items():
             if path in bibliography_pending: continue
-            target = r.safe_path(repo.root, path)
+            target = locate(path)
             original = snapshot.watch(path)
             if original is not None and original != raw:
                 owner = next((item for item in plan if path in {pair['local'] for row in metadata if row['local']['path']==item['target'] for pair in row['files']}),None)

@@ -205,13 +205,14 @@ At work start, resumption and any later refresh that needs current branch facts,
 When `public_support` enables participation, collect stored returns from the inboxes assigned to the receiving author through their authorized private access during the same action, even with an unchanged Git tip. [Collection rule](public-support.md#collect-and-retain-returns)
 Complete the opening update before substantive research starts or resumes.
 Handle retrieved returns within the actual authority and complete handling that affects the planned research before relying on affected material.
-Leave unresolved returns discoverable and continue work independent of them.
+Leave unresolved returns recoverable and continue work independent of them.
+Deliver ready changes from the collection pass under the [receiving rules](public-support.md#review-adopt-and-deliver), without treating batch delivery as closure of the individual returns.
 Reuse the applicable update within the round or delivery batch and share relevant findings with affected agents within their scope.
 Individual Git commands, retries with current facts and the separate official version query require no additional collection.
 
-During a fresh update for push preparation, match any already selected return to the current batch using its inbox and submission reference.
+During a fresh update for push preparation, match affected returns to the current batch using their inbox and submission references.
 Resolve changes affecting that batch and finish its ready delivery before starting unrelated adoption.
-Keep other new returns discoverable for ordinary handling.
+Keep other new returns recoverable for ordinary handling.
 
 With participation disabled, routine project updates use Git alone.
 A supporter or checkout without receiving authority reads public progress.

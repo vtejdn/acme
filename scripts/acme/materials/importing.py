@@ -3,6 +3,7 @@
 Preparation inputs and source correspondence are transient. Ordinary local
 contents are the only own-content result; foreign branches use actual intake.
 """
+import os
 from pathlib import Path, PurePosixPath
 
 from . import documents, identity as names, discovery, tasks
@@ -53,6 +54,15 @@ def _destination(repo, path, author):
     r.require(isinstance(path, str) and PurePosixPath(path).as_posix() == path,
               'Use a canonical explicit receiving file path.')
     target = r.safe_path(repo.root, path)
+    relative = target.relative_to(r.paths.resolved_path(repo.root))
+    if r.paths.private_file(path) or r.paths.private_file(relative):
+        root = 'profiles/' + author + '/secrets'
+        r.require((path == root + '.md' or path.startswith(root + '/'))
+                  and relative.as_posix() == path
+                  and (os.name != 'nt' or all(part.rstrip(' .') == part for part in relative.parts))
+                  and not target.is_dir(),
+                  'Use a canonical private file path in the importing human\'s own secrets home.')
+        return True, None
     # Typed materials and profiles retain their actual human's homes;
     # the agent judges authority for explicitly selected document destinations.
     ident = material_identity(path)
@@ -78,12 +88,10 @@ def _destination(repo, path, author):
                    or any(path.startswith('mathematics/' + home + '/')
                           for home in ('manuscripts', 'presentations', 'talks')))
         r.require(allowed, 'Select the importing human\'s profile, an explicit document destination or a typed mathematical home.')
-    return target
+    return False, ident
 
 
-def _source_author(path, raw, author, correspondence, *, receiving_path=None):
-    ident = material_identity(path)
-    receiving = material_identity(receiving_path) if receiving_path is not None else None
+def _source_author(path, raw, author, correspondence, ident, *, receiving_path=None, receiving=None):
     if (ident is None and receiving is not None
             and _authored_entrance(receiving_path, receiving)
             and raw.startswith((b'---\n', b'---\r\n', b'\xef\xbb\xbf---\n', b'\xef\xbb\xbf---\r\n'))):
@@ -160,31 +168,40 @@ def import_content(repo, source_root, plan, *, author=None, timeout=30):
             continue
         path = entry['local']
         if entry.get('reuse'):
-            # Reuse may name already-local foreign or already-intaken own
-            # evidence. It writes neither a conversion nor a shadow original.
+            # Reuse may name shared or acquired evidence, but it grants no private-read authority.
+            local = r.safe_path(repo.root, path).relative_to(r.paths.resolved_path(repo.root))
+            private = r.paths.private_file(local)
+            if private:
+                r.require(local.parts[1] == author, 'Reuse only the actual importing human\'s own private settings.')
             batch.snapshot.bytes(path)
             reused.add(path)
-            own.append(path)
+            own.append((path, private, None if private else material_identity(path)))
             continue
-        target = _destination(repo, path, author)
+        private, candidate = _destination(repo, path, author)
         # Ownership follows the same resolved object that the source reader uses.
-        source_path = r.safe_path(source.root, entry['source'])
-        source_parts = source_path.relative_to(r.paths.resolved_path(source.root)).parts
-        if len(source_parts) >= 2 and source_parts[0].casefold() == 'profiles':
+        source_path = r.safe_path(source.root, entry['source']).relative_to(r.paths.resolved_path(source.root))
+        source_parts = source_path.parts
+        source_private = r.paths.private_file(source_path)
+        if source_private or len(source_parts) >= 2 and source_parts[0].casefold() == 'profiles':
             r.require(source_parts[1] == author or correspondence.get(source_parts[1]) == author,
                       'Select only the actual importing human\'s own profile settings.')
+        # Ownership does not make private source bytes suitable for public placement.
+        if source_private:
+            r.require(private, 'Import private profile settings only into the importing human\'s private secrets home.')
         original = source.bytes(entry['source'])
-        _source_author(entry['source'], original, author, correspondence, receiving_path=path)
-        source_ident = material_identity(entry['source'])
-        if source_ident and source_ident.kind == 'J' and not _authored_entrance(entry['source'], source_ident):
-            entrance = 'mathematics/computations/programs/' + source_ident.name + '/readme.md'
-            _source_author(entrance, source.bytes(entrance), author, correspondence)
+        source_ident = None
+        if not source_private:
+            source_ident = material_identity(entry['source'])
+            _source_author(entry['source'], original, author, correspondence, source_ident,
+                           receiving_path=path, receiving=candidate)
+            if source_ident and source_ident.kind == 'J' and not _authored_entrance(entry['source'], source_ident):
+                entrance = 'mathematics/computations/programs/' + source_ident.name + '/readme.md'
+                _source_author(entrance, source.bytes(entrance), author, correspondence, source_ident)
         if 'prepared' in entry:
             raw = links.edit_text(original.decode('utf-8-sig'), entry['prepared'], context='personal import').encode('utf8')
         else:
             raw = original
         before = batch.snapshot.watch(path)
-        candidate = material_identity(path)
         if before is not None and before != raw:
             fixed = candidate and candidate.kind in 'CTRL'
             r.require(not fixed, 'Preserve the occupied fixed version; reuse it or prepare the appropriate next physical version.')
@@ -197,12 +214,11 @@ def import_content(repo, source_root, plan, *, author=None, timeout=30):
             if _authored_entrance(path, ident):
                 doc = documents.parse(path, raw.decode('utf-8-sig'))
                 if ident.kind == 'T':
-                    source_ident = material_identity(entry['source'])
                     if source_ident and source_ident.kind == 'T':
                         original_type = _source_task_type(entry['source'], original)
                         for relative in source.family(source_ident):
                             sibling = source.bytes(relative)
-                            _source_author(relative, sibling, author, correspondence)
+                            _source_author(relative, sibling, author, correspondence, material_identity(relative))
                             r.require(_source_task_type(relative, sibling) == original_type,
                                       'Source Task family type is invariant across its actual versions.')
                         r.require(doc.task_type == original_type,
@@ -220,19 +236,20 @@ def import_content(repo, source_root, plan, *, author=None, timeout=30):
                     batch.snapshots.append(units)
             reservations.append((ident, established))
         batch.add({path: raw})
-        own.append(path)
+        own.append((path, private, candidate))
 
     def validate(read, view):
         from ..execution import records
         entrances = None
         units = []
-        for path in own:
+        for path, private, ident in own:
             reuse = path in reused
             if reuse and path in batch.pending:
                 r.require(batch.pending[path] == batch.snapshot.bytes(path),
                           'A reused file must retain its selected local bytes: ' + path)
+            if private:
+                continue
             raw = read(path)
-            ident = material_identity(path)
             if ident and ident.kind == 'J' and not _authored_entrance(path, ident):
                 entrance = 'mathematics/computations/programs/' + ident.name + '/readme.md'
                 owner = documents.parse(entrance, read(entrance))
@@ -279,4 +296,5 @@ def import_content(repo, source_root, plan, *, author=None, timeout=30):
             result = acquire(repo, foreign_root, selections, batch=batch, **options)
             operations.append(result['operation'])
     installed = batch.commit(timeout=timeout)
-    return {'materials': own, 'installed': installed, 'foreign_operations': operations, 'notices': notices}
+    return {'materials': [path for path, _, _ in own], 'installed': installed,
+            'foreign_operations': operations, 'notices': notices}

@@ -299,7 +299,7 @@ Der Agent prüft den mathematischen Inhalt und die Belege der Beiträge, arbeite
 
 ### Version des Rahmenwerks
 
-Die aktuelle Version des Rahmenwerks ist 0.13.0.
+Die aktuelle Version des Rahmenwerks ist 0.13.1.
 
 Wenn automatische Prüfungen aktiviert sind und Netzwerkzugriff erlaubt ist,
 prüft der [Agent](#notion-agent) zu Arbeitsbeginn höchstens einmal pro UTC-Tag, ob eine neuere Version des [offiziellen ACME-Rahmenwerks](https://github.com/vtejdn/acme) verfügbar ist.

@@ -49,9 +49,11 @@ def protected_path(relative):
 
 
 def private_file(relative):
+    """Classify the private tree and retained private file without accessing either."""
     parts = tuple((part.rstrip(' .') if os.name == 'nt' else part).casefold()
                   for part in Path(relative).parts)
-    return len(parts) == 3 and parts[0] == 'profiles' and parts[2] == 'secrets.md'
+    return (len(parts) >= 3 and parts[0] == 'profiles'
+            and (parts[2] == 'secrets' or len(parts) == 3 and parts[2] == 'secrets.md'))
 
 
 def local_runtime(relative):

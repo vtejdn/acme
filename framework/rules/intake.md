@@ -417,7 +417,11 @@ Retain only necessary effective moved-assignment conditions through agent-chosen
 Import alone selects no autonomous Task, activates no run, creates no fresh allowance and permits no overlapping execution writer.
 A joint T has no E and follows the shared-parent or standalone-contract dispositions in the Task rule.
 Settings retain only selected applicable scope and precedence; manuscript relocation retains author choices, actual review limits and proportionate build obligations without creating an unrequested Task.
-An explicitly selected own private settings file retains authorized expected-content reads and agent-maintained internal references; body text does not select another private file.
+A directly selected private settings source must be placed at a file below the exact `profiles/<author>/secrets/` prefix or at the exact retained `profiles/<author>/secrets.md` file, using the importing human's canonical key under the [common private-setup rule](organization.md#machine-local-locators).
+Check source ownership and this placement before reading source contents, including when prepared text or edits are supplied; reject alternate destination spellings and local aliases rather than relying on case-insensitive Git matching.
+For a selected local reuse, check the actual receiving path's private owner before reading or returning cached contents; source-author correspondence does not grant access to another person's local settings.
+Treat selected private settings as such before inferring mathematical identity from a source or destination name, including during reuse and final validation.
+Authorized own-private reads, same-file internal navigation and exact expected-content updates remain available; body text selects no sibling file or another author's setup.
 The agent keeps public prose free of private lookup links, and actual explicit target operations reject private targets before access.
 For callers choosing the independent optional `material.py import`, its roots, dependency edges, prepared text, file arrangements and publication protocol follow the [input format](../material-format.md#personal-import-input).
 Those helpers protect their explicitly captured inputs, collisions, allocation and selected publication; they are not a required import pipeline, and only actual foreign branches create intake records.

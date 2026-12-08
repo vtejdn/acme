@@ -100,7 +100,8 @@ To check a local archive already retrieved for one selected item, pass it with `
 The decoder reads local inputs and reports file references for the receiving agent to handle through its authorized connection. [Forminit collection profile](../framework/templates/public-support/provider-adaptation.md#collect-forminit-returns)
 A page result gives `returns` and `next_page`.
 The UTF-8 CLI emits standards-compliant JSON, preserving isolated surrogates as escapes so readable returns and the page position remain available.
-If clearing completed items shifts numbered pages, finish traversing the pass before clearing or resume at the first affected page using the current listing. [Cleanup rule](../framework/rules/public-support.md#handover-and-cleanup)
+`next_page` reflects the supplied response, not coverage of the inbox across mutations.
+Use the configured reader under the [collection coverage rule](../framework/rules/public-support.md#collect-and-retain-returns) for known page shifts, and follow the [cleanup rule](../framework/rules/public-support.md#handover-and-cleanup) before clearing items.
 If present, `errors` reports the page, one-based item position, available reference and error.
 Before returning a parsed package, the decoder checks the item in a one-item page envelope with the CLI's indented JSON serializer and `allow_nan=False`.
 A finite original JSON number such as `1e400` that overflows Python float is an item-local representation problem, not invalid original JSON.
@@ -432,9 +433,12 @@ Existing fixed content is reused or given its appropriate physical revision; a d
 An explicitly selected own private settings file can retain internal section navigation, including a new file or exact expected update.
 The agent keeps public prose free of private lookup links; explicitly selected address operations apply their actual private-target rules before access, and internal text selects no additional file.
 Before reading a selected source profile, including for prepared text or edits, the helper derives its human name from the actual safely resolved source path and checks the importing human or an already established author_correspondence.
-This check supplies no path-alias compatibility; the agent confirms the intended object and corrects noncanonical input spellings when needed.
+A directly selected source from either [private credential location](../framework/rules/organization.md#machine-local-locators) must map to a file below the exact `profiles/<author>/secrets/` prefix or to the exact retained `profiles/<author>/secrets.md`, using the importing human's canonical key.
+The helper rejects alternate destination spellings and local aliases before reading the private source, even with prepared text or edits; this does not inspect credential content or decode literal filenames.
 A reuse entry keeps an adequate actual local counterpart, including already-intaken own content, without conversion or duplication.
-It checks the counterpart's identity, applicable provenance and declarations, and reads adopted inputs such as the selected C/T decision's evidence.
+For a private local counterpart, the helper checks the actual receiving owner's identity before any read or cached return, without applying source-side correspondence.
+Private source and receiving file roles take precedence over mathematical inference from names, including in final validation and reuse.
+For a mathematical counterpart, reuse checks identity, applicable provenance and declarations, and reads adopted inputs such as the selected C/T decision's evidence.
 For a reused review, an actual finding selection determines the target evidence to check.
 An unavailable entry describes the real missing input, which the agent retains at its actual consumer without a stub or unsupported completion claim.
 Foreign necessary dependencies use explicitly reached intake entries and retain their separate authors and required provenance; within this optional interface, neutral publication checks the final selected set before writing.
@@ -654,7 +658,17 @@ The [bounded declaration parser](../framework/material-format.md#machine-readabl
 Visible mathematical cells, escaped pipes and scope whitespace retain their meaning.
 Structural checks do not establish mathematical sufficiency.
 
-Public link and material-input checks classify normalized, decoded [private profile targets](../framework/rules/organization.md#machine-local-locators) before body reads or anchor lookup.
-They report a public-document error and request inline-code lookup instructions, independently of private-file existence or encoding.
+Public link and material-input checks apply their existing address decoding and normalization, then classify `profiles/<author>/secrets/`, every descendant and retained `profiles/<author>/secrets.md` as [private profile targets](../framework/rules/organization.md#machine-local-locators) before target-state queries, cached-data return, content reads or anchor lookup.
+Explicitly selected filenames and fixed Git keys retain their literal identities without another URL decode.
+The checks report the same private-target public-document error and request inline-code lookup instructions, independently of target existence, readability or encoding.
 Ordinary public anchors and tracked/staged-secret publication errors retain their checks.
-Explicit resource use may still read its needed private section.
+
+Public Python consumers use the callable [core.public_reads.Reader](acme/core/public_reads.py) around their selected read or target-query callback; `select(paths)` qualifies all explicit owners before family discovery.
+Its default literal-key interface rejects unsafe or absolute local keys before the callback; `Reader.for_repository(repo, callback)` applies the existing repository-relative normalization before classification and any cache lookup, defaulting to the repository's selected reader when the callback is omitted.
+`public_reads.View(tree)` guards selected bytes, headers, JSON, candidate qualification and explicit name-membership queries, and prunes private or unsupported names from enumeration without changing the raw snapshot or reinterpreting fixed keys through a worktree.
+The facade exposes the selected root, ref and close operation, not arbitrary raw query methods or caches.
+The material runtime's `Reader.read` is public, including cached reads; inject a prepared or captured callback through `Reader(repo, raw_read=callback)` rather than replacing its guarded `read` method.
+Public intake uses `GitSource.public_view()` for selected source reads, availability and onward source views; the generic `GitSource.read`, raw Git trees and publication snapshots remain available to their existing explicitly authorized private purposes.
+Own-private import retains its separate ownership, placement, same-file-navigation and exact expected-content checks, without a public-consumer private-access override.
+These interfaces protect recognized path roles; they neither scan arbitrary bytes for credentials nor provide OS/process isolation.
+Explicitly authorized resource use may still read only its needed private setup.

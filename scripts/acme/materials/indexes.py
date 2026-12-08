@@ -3,7 +3,7 @@ import posixpath
 from urllib.parse import quote
 from . import discovery, documents, identity, validation, review
 from .navigation import cell
-from ..core import source_refs
+from ..core import source_refs, public_reads
 
 INDEXES = {'C': 'mathematics/claims/index.md', 'T': 'mathematics/tasks/index.md'}
 require = identity.require
@@ -36,16 +36,17 @@ def check_target(locator, read):
         validation.validate_locator_targets([locator], read)
 
 def views(paths, read, *, source_info=None, strategy_paths=()):
-    paths = tuple(paths)
-    require(all(identity.parse(path).kind in 'CT' for path in paths), 'Claim/Task indexes accept only explicit C/T material paths.')
     cache = {}
-    def source(path):
+    def cached_source(path):
         if source_refs.external(path):
             raise FileNotFoundError('Original reference outside local acquisition: ' + path)
         if path not in cache:
             raw = read(path)
             cache[path] = raw.decode('utf-8-sig') if isinstance(raw, bytes) and path.endswith('.md') else raw
         return cache[path]
+    source = public_reads.Reader(cached_source)
+    paths = source.select(paths)
+    require(all(identity.parse(path).kind in 'CT' for path in paths), 'Claim/Task indexes accept only explicit C/T material paths.')
     def document(path):
         return documents.parse(path, source(path))
     rows = discovery.families(paths, source, source_info=source_info)

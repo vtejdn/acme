@@ -23,6 +23,9 @@ When a repository question or discussion produces mathematics worth retaining, a
 See [Closing an Exploration Round](rules/workflow.md#exploration-round-closeout).
 Clarify only remaining decisive intent, authority, identity correspondence or necessary facts while continuing independent authorized work, without a routine adaptation approval, whole-library cleanup or compatibility parser.
 
+For an authorized resource-dependent action that actually needs SSH, inbox, API or other authentication material, follow the [common private-setup and lookup rule](rules/organization.md#machine-local-locators), with repository-managed files normally in `profiles/<author>/secrets/` under the responsible human's actual profile key.
+Reuse an adequate working connection or explicit private configuration; consult only the needed authorized resource setup when they do not already supply the required authentication material, without making private-file reading or login an unrelated startup requirement.
+
 ## Start a work round
 
 Before starting or continuing affected work, read the current local [version metadata](version.json) and entrances, select the actual activity and apply the [current-rule reading duty](rules/workflow.md#proportionate-execution).
@@ -138,6 +141,7 @@ A preliminary commit or repeated connection probes are not installation steps; t
 
 Publishing common files from a development repository to the official starting repository requires its actual maintenance and remote-operation authority.
 Exclude the source's entire execution/ and .venv/ from framework copying and upgrades, including E, runtime notes and optional environment explanations; preserve the destination's actual local contents.
+Installation, framework copying and upgrades also exclude source `profiles/*/secrets/` trees and retained `profiles/*/secrets.md` files while preserving destination private setup under the [common private-setup rule](rules/organization.md#machine-local-locators).
 For authorized upgrades, project clones or development copying, preserve the complete root LICENSE and applicable upstream notices and retain destination project notices and their actual years when merging framework files under the [project-notice rule](rules/identity.md#project-notices-during-setup).
 Inspect the selected content and keep development blueprints/tests, local profiles, temporary work, private holdings and actual research out of that starting tree.
 Original literature remains local under the [source-storage rule](rules/literature.md#local-pdf-storage); clean setup creates no original-store placeholder or literature account.
@@ -289,7 +293,8 @@ Keep the existing root README guidance under `To authors' agents` and add a sepa
 Link directly from the guide to the sponsor research action, the current list and each inbox's public submission format.
 For a request covering all unfinished Tasks, reuse open whole-Task entries and supply the missing whole-Task coverage under the [invitation rules](rules/public-support.md#invitation-numbers-and-fixed-locators).
 Prepare the reusable project text and any applicable issuing author's copy under the [forwarding rule](rules/public-support.md#forward-invitations-to-sponsors).
-Keep priorities solely in the current invitation list and include the full fixed Git link in a directed copy.
+Use the default one-sentence general entrance in the project's language with the actual full current-guide URL, sponsor-agent role and research/submission intent, rather than expanding the guide into a forwarding prompt.
+Keep priorities solely in the current invitation list; add the intended issuance's full fixed Git link and necessary actual scope only for a specifically requested directed or special copy, without expanding the shared general default.
 Publish each fixed locator with its submission details in the current list or participation guide.
 Use the shipped [Forminit profile](templates/public-support/provider-adaptation.md#forminit-profile), the [self-hosted blueprint](templates/public-support/self-hosted-inbox.md) or the [guidance for adapting another provider](templates/public-support/provider-adaptation.md#adapt-another-managed-provider) for the chosen inbox.
 Verify each shared inbox's public endpoint, applicable service limits and receiving assignment.
@@ -297,7 +302,9 @@ For a managed form, verify the provider, actual form and account limits.
 For a self-hosted route, configure a general-purpose submission and retrieval service and assign the route to invitations in the project. [Self-hosted setup](templates/public-support/self-hosted-inbox.md#set-up-an-inbox-from-one-author-instruction)
 Use the chosen profile to establish or reuse the inbox's configured authorized reader, set `public_support` to the draft guide in the receiver's working checkout and verify an authorized submission with a fixed test invitation, including complete retrieval at an unchanged Git tip.
 For a route offering ZIP files, verify the published size limit and retrieval of the complete original archive alongside its text through the assigned reader before advertising that option.
-Before advertising split returns, verify that the assigned reader can use the sender's first-part receipt to resolve the exact stored submission in that inbox.
+Before advertising split returns, apply the [split-delivery qualification](rules/public-support.md#qualify-split-delivery) to the assigned reader and actual retention limits.
+If autonomous expiry can remove the mapping, establish recovery through normal collection without an advance test receipt and later lookup after the online mapping is unavailable, reusing adequate evidence.
+If recovery cannot be established, limit only the affected split offer within publication authority or report the required decision to the responsible author or operator.
 For Forminit, reuse its actions for [form setup](#inspect-or-prepare-a-forminit-form) and [test submission](#send-a-forminit-test-submission), and verify retrieval through the configured authorized reader.
 Reuse an already authorized, plan-supported submissions API or full-content mailbox without requiring another connection or a broader collection grant.
 Use the [Codex-specific read-only setup](#set-up-read-only-forminit-retrieval-in-codex) only when a Codex MCP connection is the selected reader.
@@ -306,6 +313,7 @@ Verify that the README sponsor section and general forwarding text reach the sam
 Once it is ready, return the applicable stored forwarding text verbatim in one copyable block.
 When blocked, identify the affected invitation and the missing condition.
 Keep existing project choices and use private connection arrangements for receiver access.
+When receiver credentials are actually needed, consult only the assigned author's resource setup under the [common private-setup rule](rules/organization.md#machine-local-locators), reusing an adequate configured reader and native authentication.
 Publish openings, closures and reassignments in the invitation or participation instructions so the sponsor can choose current work and a current route.
 Keep the shared route available for its other open invitations, preserve access to stored returns and verify any receiving handover. [Collection rule](rules/public-support.md#collect-and-retain-returns)
 
@@ -328,6 +336,7 @@ Use a permitted HTTP client to make one anonymous submission to the authorized f
 If using the optional [forminit-send helper](../scripts/readme.md#forminit-public-contributions), pass the selected Form ID and the same locator with `--invitation`, and supply the archive with `--zip` when testing ZIP delivery.
 Retrieve the text and byte-identical archive from that submission through the inbox's configured authorized reader and check the member paths before advertising ZIP delivery. [Forminit collection profile](templates/public-support/provider-adaptation.md#collect-forminit-returns)
 For split delivery, verify on that form that the returned `submission.hashId` resolves to the exact stored first submission through the assigned reader.
+When autonomous expiry threatens the mapping, also follow the [split-delivery qualification](rules/public-support.md#qualify-split-delivery); an online lookup with a supplied test receipt is not sufficient.
 
 Report the Form ID, observed delivery status and any provider receipt, and keep the original sample available for retrieval comparison. [Delivery rule](rules/public-support.md#submit-and-confirm-delivery)
 When retrieval verification is requested, use the inbox's configured authorized reader to retrieve and compare the complete original, reusing an already authorized, plan-supported submissions API or full-content mailbox when selected.
@@ -350,7 +359,8 @@ enabled_tools = ["forminit_list_submissions", "forminit_get_submission"]
 
 The OAuth scopes request read access within the signed-in account's actual permissions, and the tool allowlist controls which functions Codex exposes to the agent.
 When authorization is needed, run `codex mcp login forminit` and have the receiving author review and approve the requested read permissions in the browser.
-Keep credentials and OAuth responses in the receiver's private environment.
+Keep OAuth credentials and responses in the receiver's native private environment without exporting or duplicating them merely to populate `profiles/<author>/secrets/`.
+Any actually needed repository-managed credential file follows the [common private-setup rule](rules/organization.md#machine-local-locators) using the assigned receiver's actual profile key.
 Reload the MCP configuration as needed and verify that the two tools are available to the receiving agent. [Codex MCP](https://developers.openai.com/codex/mcp) · [Forminit OAuth metadata](https://api.forminit.com/.well-known/oauth-protected-resource/mcp)
 
 Use `forminit_list_submissions` on the designated form and `forminit_get_submission` when the listing lacks complete fields.
@@ -406,7 +416,9 @@ Use the sponsor's separately authorized Git delivery only for the actual reposit
 ## Collect public research contributions
 
 Use [project remote updates](rules/workflow.md#check-project-remote-updates) for routine scoped collection, or use this action directly with authority to finish or hand over stored returns after public submission or routine polling stops.
-Collect all stored returns from each assigned inbox using its authorized reader, including returns referring to a closed invitation or reaching a former route. [Collection rule](rules/public-support.md#collect-and-retain-returns)
+Collect all stored returns from each assigned inbox using its authorized reader, including returns referring to a closed invitation or reaching a former route.
+For numbered pages at risk of shifting, use adequate stable traversal when available; otherwise recheck the affected range or restart the applicable scan after a known shift, and report any unresolved coverage limitation. [Collection rule](rules/public-support.md#collect-and-retain-returns)
+Reuse adequate configured access; if the connection or explicit private configuration does not already supply needed authentication material, consult only the assigned receiver's needed resource setup under the [common private-setup and lookup rule](rules/organization.md#machine-local-locators).
 Use the original directly, with [forminit-decode](templates/public-support/provider-adaptation.md#collect-forminit-returns) or other extraction tools when useful.
 Keep the original, actual inbox, available source references and any supplied locator together.
 Attribute optional service and notification times to their actual sources.
@@ -414,18 +426,22 @@ Retrieve each declared ZIP from its same submission through the assigned reader.
 Use the supplied locator and available source evidence to identify the relevant question and inputs.
 When the locator is absent or mismatched, assess the original and keep any unresolved source facts explicit.
 When the same form return appears through mail and an API, use its references and original content to recognize the same delivery.
-For a split return, resolve the quoted first-part receipt in the actual inbox and associate the later parts with that exact first submission.
-Compare their invitation locator, input revision and total with the first submission and check that each position is valid and unambiguous.
-Keep unresolved, conflicting or incomplete parts pending and restore segmented files at their original relative paths when the necessary parts are available. [Collection rule](rules/public-support.md#collect-and-retain-returns)
-For retrieval or decoding problems, use the [recovery rule](rules/public-support.md#recover-retrieval-and-format-problems) and keep unresolved items recoverable while other handling continues.
-Determine each return's mathematical use and disposition within the receiving agent's actual authority, using an authorized handover when another receiver needs to handle it.
-Compare the mathematics and evidence with current integrated materials, retain substantive additions and reuse work already adequately retained. [Common content decision](rules/records.md#substantive-material-retention)
-Keep the adopted result, exact evidence and a brief acknowledgement in their responsible homes.
+For a split return, use the original inbox and quoted first-part receipt together to resolve the exact first submission through the assigned reader or a verified authorized recovery source.
+Where autonomous expiry threatens the mapping, preserve the exact association while verifiable unless an equivalent authorized lookup remains usable afterward. [Split-delivery qualification](rules/public-support.md#qualify-split-delivery)
+Before grouping parts or reconstructing files, check the declared result, fixed invitation locator, applicable input revision, total, unambiguous positions and any file paths and reconstruction order. [Collection rule](rules/public-support.md#collect-and-retain-returns)
+Do not group conflicting or ambiguous parts; independently usable content can still be handled at its evidenced scope.
+Keep declared missing parts pending until verified or explicitly disposed of as an incomplete return under the [cleanup rule](rules/public-support.md#handover-and-cleanup).
+Handle exceptional retrieval or decoding within actual authority under the [recovery rule](rules/public-support.md#recover-retrieval-and-format-problems).
+Report concrete unresolved gaps or any required access, retention or service changes beyond that authority; keep unresolved items recoverable and continue independent handling.
+Against current integrated materials, determine the disposition of each substantive part without treating partial adoption as a decision about the rest. [Adoption rule](rules/public-support.md#review-adopt-and-deliver)
+Retain verified progress, useful failures and valuable unfinished work at their actual scope with necessary evidence, and reuse work already adequately retained. [Common content decision](rules/records.md#substantive-material-retention)
 Inspect archives and member paths before use, apply the receiver's actual execution authority to any rerun, and retain necessary adopted code and inputs in J. [Computation evidence](rules/computations.md#files-and-reproducibility)
-Apply the required review, preserve route ownership and deliver each completed submission's repository changes as its own Git batch. [Adoption rule](rules/public-support.md#review-adopt-and-deliver)
-On resumption, recover the prior disposition by its return reference and check delivery before any outstanding marking or clearing.
-Where clearing can shift numbered pages, finish the current pass before clearing or recheck the affected pages from the current listing after a shift. [Cleanup rule](rules/public-support.md#handover-and-cleanup)
-Verify that all pending work stays recoverable through a handover before revoking superseded access.
+Apply the required review and preserve route ownership.
+Deliver one coherent batch of ready, authorized changes per collection pass by default, including necessary evidence and applicable acknowledgements, without waiting for independent pending work or publishing a result ahead of its evidence.
+Close each return separately once every substantive part is settled, necessary content and evidence are retained, and any required branch delivery is verified. [Closure and cleanup](rules/public-support.md#handover-and-cleanup)
+On resumption, use the return reference and existing records to distinguish delivered changes from pending work; keep pending returns recoverable, including through authorized handover before revoking superseded access.
+Advance markers or clear copies only within the cleanup rule's authority and conditions, including its pagination protection.
+Before clearing a moved pending first part, verify that the assigned receiver or authorized successor can recover its text, attachments and state by the original inbox and receipt; neither partial delivery nor handover establishes closure.
 Complete handling needed by the planned research during the opening update.
 During a push refresh, finish the current ready batch before opening unrelated adoption work. [Project update order](rules/workflow.md#check-project-remote-updates)
 
@@ -545,7 +561,7 @@ Report whether the directory was cleared or already absent, or identify the unre
 
 To develop or reproduce a computation, read the actual J question, native programs/inputs, parameters, arithmetic mode, earlier useful results and consuming mathematical reduction under the [computation rules](rules/computations.md).
 Choose suitable methods, runtimes, libraries and other tools under the [computation-tool responsibility](rules/computations.md#computation-tool-selection), respecting the actual assignment, project requirements and environment constraints.
-Reuse sufficient actual capabilities, reading only relevant local runtime notes and necessary private resource sections under the [runtime rule](rules/organization.md#machine-local-runtime); notes, activation and a new environment are not prerequisites.
+Reuse sufficient actual capabilities, reading only relevant local runtime notes and necessary private resource setup under the [runtime rule](rules/organization.md#machine-local-runtime); notes, activation and a new environment are not prerequisites.
 Keep continued programs and durable inputs in `mathematics/computations/programs/<J>/` and replaceable files in the ignored `mathematics/computations/outputs/<J>/`.
 When a result becomes a dependency, retain the necessary object or a sufficient generation and verification basis under the [computation-retention decision](rules/computations.md#retained-data-and-generation-materials).
 Use the actual consumer's scope, reconstruction reliability and cost to choose what to keep.

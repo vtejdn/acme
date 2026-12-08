@@ -15,6 +15,7 @@ from . import identity as names
 from ..core import repository as shared
 from ..core import identity as humans
 from ..core import paths as paths
+from ..core import public_reads
 
 require = names.require
 HOMES = {'C': 'claims', 'T': 'tasks', 'S': 'strategies', 'R': 'audits/reviews',
@@ -35,7 +36,7 @@ def _path(repo, value):
 
 
 def _read(repo, path):
-    data = _path(repo, path).read_bytes()
+    data = public_reads.Reader(lambda name: _path(repo, name).read_bytes())(path)
     return data.decode('utf-8-sig') if path.lower().endswith('.md') else data
 
 

@@ -717,7 +717,12 @@ The small plan below illustrates an explicitly narrowed selection after agent pr
 ```
 
 Explicitly selected profile parts, manuscript sources, figures, bibliography, J programs, data and other constituent files each name their own source/local arrangement in the actual human's responsible home.
-An explicitly selected own private settings file retains its owning context for internal section navigation and exact expected updates, without making public-to-private links or reads of unselected private files permissible.
+A directly selected private settings source must map to a file below the exact `profiles/<author>/secrets/` prefix or to the exact retained `profiles/<author>/secrets.md` file, with the importing human's canonical key.
+The helper rejects case variants and local aliases as destinations and checks ownership and placement before reading source contents, even with prepared text or edits.
+A local `reuse` checks ownership of the actual receiving private path before any content read, including a cached read; `author_correspondence` applies only to source-side ownership.
+Selected private settings retain their file role through final batch validation; their names and ancestors do not trigger mathematical author-header checks, family allocation or J entrance reads.
+This checks selected path roles, not credential content.
+An explicitly selected own private settings file retains authorized private reads, same-file internal navigation and exact expected updates, without permitting public-to-private links or reads of unselected private files.
 No directory or textual link implicitly expands the selection.
 A reached foreign entry supplies intake with source_root, full revision, actual instruction, source_repository, correspondence, selections, final prepared text when needed and explicitly selected files under the existing intake contract.
 Only those foreign branches create intake operations; within this optional interface, neutral publication checks the selected own and foreign files and applicable declarations, rechecks its captured inputs and publishes the selected set under the short lock.

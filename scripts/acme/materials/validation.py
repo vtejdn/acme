@@ -5,14 +5,17 @@ from pathlib import PurePosixPath
 from . import identity
 from ..core import repository as r
 from ..core import paths as public_paths
+from ..core import public_reads
 
 
 def read_material(repo, path, material_data=None):
-    if material_data is not None and path in material_data:
-        return material_data[path]
-    if hasattr(repo, 'selected_tree'):
-        return repo.selected_tree.bytes(path)
-    return r.read_bytes(r.safe_path(repo.root, path), root=repo.root)
+    def selected(name):
+        if material_data is not None and name in material_data:
+            return material_data[name]
+        if hasattr(repo, 'selected_tree'):
+            return repo.selected_tree.bytes(name)
+        return r.read_bytes(r.safe_path(repo.root, name), root=repo.root)
+    return public_reads.Reader.for_repository(repo, selected)(path)
 
 
 def visible_markdown(text):
@@ -24,14 +27,13 @@ def visible_markdown(text):
 def validate_locator_targets(locators, read, paths=()):
     """Check explicit locators through a text/bytes reader, without a store schema."""
     from ..core import links as research_links
+    read = public_reads.Reader(read)
     data = {}
-    for path in paths:
-        public_paths.check_public_target(path)
+    for path in read.select(paths):
         data[path] = read(path)
     anchors = {}
     for item in locators:
-        path = item['path']
-        public_paths.check_public_target(path)
+        path = read.check(item['path'])
         if path not in data:
             data[path] = read(path)
         if item.get('anchor') and path.lower().endswith('.md'):

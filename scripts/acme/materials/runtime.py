@@ -6,7 +6,7 @@ from ..core import repository as shared
 from ..core import identity as humans
 from ..core import links
 from ..core import paths
-from ..core import source_refs, external
+from ..core import source_refs, external, public_reads
 
 
 def entrances(names, *, strict=True):
@@ -37,17 +37,24 @@ def validate_inputs(repo, doc, read):
 
 
 class Reader:
-    def __init__(self, repo, *, parents=None):
+    def __init__(self, repo, *, parents=None, raw_read=None):
         self.repo = repo
         self.loaded = {}
         self.cache = {}
+        self._raw_read = raw_read
+        self._public = public_reads.Reader.for_repository(repo, self._read)
 
     def read(self, path):
+        return self._public(path)
+
+    def _read(self, path):
         if source_refs.external(path):
             raise FileNotFoundError('Source reference is outside acquired local scope: ' + path)
         if path not in self.cache:
             tree = getattr(self.repo, 'selected_tree', None)
-            if paths.in_computation_outputs(path) and tree is not None:
+            if self._raw_read is not None:
+                data = self._raw_read(path)
+            elif paths.in_computation_outputs(path) and tree is not None:
                 if getattr(tree, 'ref', None) == 'WORKTREE':
                     data = shared.safe_path(self.repo.root, path).read_bytes()
                 elif path not in tree.names:
@@ -56,11 +63,11 @@ class Reader:
                     data = shared.read_from(self.repo, path)
             else:
                 data = shared.read_from(self.repo, path)
-            self.cache[path] = data.decode('utf-8-sig') if path.lower().endswith('.md') else data
+            self.cache[path] = data.decode('utf-8-sig') if isinstance(data, bytes) and path.lower().endswith('.md') else data
         return self.cache[path]
 
     def document(self, path):
-        paths.check_public_target(path)
+        path = self._public.check(path)
         if path not in self.loaded:
             self.loaded[path] = documents.parse(path, self.read(path))
         return self.loaded[path]
@@ -71,6 +78,7 @@ class Reader:
 
     def check(self, path, *, read_native=True):
         doc = self.document(path)
+        path = doc.path
         shared.require(doc.identity.kind != 'L' or PurePosixPath(path).parts[:2] == ('mathematics', 'ledger'), 'All L material belongs in mathematics/ledger/.')
         acquired = None
         if doc.identity.source_repository:
@@ -78,7 +86,8 @@ class Reader:
         else:
             humans.person(self.repo, doc.identity.author)
         route_paths = ()
-        tree = getattr(self.repo, 'selected_tree', None)
+        selected_tree = getattr(self.repo, 'selected_tree', None)
+        tree = public_reads.View(selected_tree) if selected_tree is not None else None
         candidate_paths = tree.existing if getattr(tree, 'ref', None) == 'WORKTREE' else None
         if doc.identity.kind in 'ST':
             if tree is None:

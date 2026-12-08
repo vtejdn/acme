@@ -6,7 +6,7 @@ from pathlib import Path
 import re
 from ..core import repository as r
 from ..core import identity as humans
-from ..core import links
+from ..core import links, public_reads
 from ..materials import identity as names
 from ..materials import documents
 
@@ -76,13 +76,13 @@ def validate_task(repo, record, path, doc):
 def validate(repo, record, path):
     r.require(not hasattr(repo, 'selected_tree'), 'Execution checks read only the current local working copy.')
     task = task_path(record, path)
-    doc = documents.parse(task, r.read_from(repo, task).decode('utf-8-sig'))
+    doc = documents.parse(task, public_reads.Reader.for_repository(repo)(task).decode('utf-8-sig'))
     return validate_task(repo, record, path, doc)
 
 
 def check(repo, task):
     r.require(not hasattr(repo, 'selected_tree'), 'Execution checks read only the current local working copy.')
-    doc = documents.parse(task, r.read_from(repo, task).decode('utf-8-sig'))
+    doc = documents.parse(task, public_reads.Reader.for_repository(repo)(task).decode('utf-8-sig'))
     r.require(doc.task_type == 'ordinary', 'Select the actual human\'s individual Task/E to continue a joint goal.')
     path = address(task)
     return validate(repo, parse(path, r.read_from(repo, path).decode('utf-8-sig')), path)

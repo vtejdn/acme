@@ -17,6 +17,10 @@ Determine authority for remote changes from the current human instruction and th
 Local reading, edits, checks, commits and file copying require no per-operation network preflight; a repository task in a Git working copy with a configured remote still applies the [work-start update](workflow.md#shared-repository-work-starts) before substantive work.
 The [daily metadata read](../versioning.md#official-version-check) retains its bounded public HTTPS endpoint, cache and separately authorized upgrade boundary.
 
+When SSH private keys or other Git/GitHub authentication material are actually needed and not already supplied by an adequate connection or explicit private configuration, use the [common private-setup and lookup rule](organization.md#machine-local-locators).
+Repository-managed credential files default to `profiles/<author>/secrets/`, using the responsible human's actual profile key rather than a Git signature or remote login.
+Reuse adequate SSH agents, native SSH configuration, credential stores and host-managed authentication without exporting or duplicating secrets; this conditional lookup is not a mandatory login or per-operation private-file preflight.
+
 ## Stable keys and local attribution
 
 Before first human setup, ask together for the author-selected local path key and the independently selected License attribution name, explaining both purposes.

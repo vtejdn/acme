@@ -299,7 +299,7 @@ El agente comprueba el contenido matemático y la evidencia de las contribucione
 
 ### Versión del marco
 
-La versión actual del marco es 0.13.0.
+La versión actual del marco es 0.13.1.
 
 Cuando las comprobaciones automáticas estén activadas y se permita el acceso a la red,
 el [agente](#notion-agent) comprobará al comenzar el trabajo si hay una versión más reciente del [marco ACME oficial](https://github.com/vtejdn/acme), como máximo una vez por día UTC.

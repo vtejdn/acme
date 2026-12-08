@@ -5,7 +5,7 @@ from io import BytesIO
 from pathlib import Path, PurePosixPath
 from types import SimpleNamespace
 
-from ..core import git_views, paths, repository as r
+from ..core import git_views, paths, public_reads, repository as r
 from . import discovery, documents, identity, runtime
 
 
@@ -88,21 +88,24 @@ def check_files(root, selected=(), *, files=None, prepared=None, installed=False
     pending = set(selected) if prepared is not None and not installed else set()
     captured = {}
 
-    def raw(name):
+    def capture(name):
         if name not in captured:
             captured[name] = file_bytes(prepared if name in pending else root, name, receiving_root=root)
         return captured[name]
+
+    raw = public_reads.Reader(capture)
 
     def read(name):
         data = raw(name)
         return data.decode('utf-8-sig') if name.endswith('.md') else data
 
-    def header(name):
+    def read_header(name):
         if name in captured:
             return documents.header_stream(BytesIO(captured[name]))
         with file_path(root, name, receiving_root=root).open('rb') as stream:
             return documents.header_stream(stream)
 
+    header = public_reads.Reader(read_header)
     errors, notices = [], set()
     for name in selected:
         try:
@@ -137,10 +140,10 @@ def check_files(root, selected=(), *, files=None, prepared=None, installed=False
                             names.add(sibling)
             except FileNotFoundError:
                 pass
-        tree = SimpleNamespace(root=root, names=names, bytes=raw, header=header, json=lambda name: json.loads(raw(name)))
+        tree = public_reads.View(SimpleNamespace(root=root, names=names, bytes=raw, header=header,
+                                                json=lambda name: json.loads(raw(name))))
         view = git_views.research_view(tree, require_name=False)
-        reader = runtime.Reader(view)
-        reader.read = read
+        reader = runtime.Reader(view, raw_read=read)
     for name in selected:
         if name in typed:
             try:

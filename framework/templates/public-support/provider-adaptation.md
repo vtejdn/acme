@@ -8,6 +8,8 @@ Identify the authorized provider account, selected form and receiving author.
 Use one form for that inbox across its invitations and record the provider, form ID, public endpoint, receiving assignment, limits and delivery responses in the project guide.
 Use the profile below to reuse or prepare the form under its available authority and verify that it accepts headless submissions.
 Select or reuse the inbox's configured authorized reader for this form and make the draft guide available through `public_support` in the receiver's working checkout.
+When the assigned receiver actually needs credentials not already supplied by an adequate configured reader or native connection, apply the [common private-setup and lookup rule](../../rules/organization.md#machine-local-locators), using that human's actual profile key for `profiles/<author>/secrets/`.
+Do not export or duplicate host-managed OAuth credentials or change the configured reader or its grant merely to populate that directory.
 Use an unadvertised test issuance and its fixed locator for the submission and retrieval round trip.
 Verify retrieval of the complete original on an unchanged Git tip, scoped access, older returns and the applicable delivery responses.
 For a route that offers ZIP delivery, verify its maximum compressed archive size and retrieve the original archive with the text through the assigned reader.
@@ -16,7 +18,10 @@ Use the originals and available source facts to judge the mathematical contribut
 Check cleanup authority and which operation frees storage or quota.
 Publish the verified route and keep shared forms in use while other open invitations still need them.
 
-Work one inbox at a time through the receiver's authorized connection during the [project remote-update action](../../rules/workflow.md#check-project-remote-updates).
+Retrieve from each assigned inbox through the receiver's authorized connection during the [project remote-update action](../../rules/workflow.md#check-project-remote-updates).
+Use the [common adoption and delivery rule](../../rules/public-support.md#review-adopt-and-deliver) for the collection pass's ready Git changes, not a batch per inbox or submission.
+Use the configured reader's actual paging controls and apply the [collection rule](../../rules/public-support.md#collect-and-retain-returns) on shifting pages, coverage limitations and split-part grouping.
+For a moved pending first part, retain and verify recovery by its original inbox and receipt through the existing authorized handoff or recovery location before clearing the inbox copy. [Cleanup rule](../../rules/public-support.md#handover-and-cleanup)
 For a full-content notification mailbox, establish the form from the configured delivery channel and keep its native item ID or mail Message-ID and the exact submitted text.
 A notification containing only a link requires a verified private way to fetch the complete return.
 Compare actual form, native references and original content when both email and the provider archive expose the same delivery.
@@ -34,7 +39,8 @@ Exercise two invitation locators and a malformed item in one page, then retrieve
 Close one invitation while serving another on the same form and verify that the assigned receiver can handle stored originals from both.
 Before offering ZIP delivery, verify one archive at the advertised limit with a source file and an input in a subdirectory.
 Retrieve the corresponding text and byte-identical archive from the same authorized submission and confirm its member paths.
-Before offering split delivery, verify on the configured form that the sender's `submission.hashId` for a test first part resolves to that exact stored submission through the assigned receiver's authorized collection path.
+Apply the [split-delivery qualification](../../rules/public-support.md#qualify-split-delivery) before offering split delivery on the configured form.
+Check that the sender's `submission.hashId` resolves to the exact first submission through the assigned reader, and apply the after-expiry recovery check if the actual route can lose that mapping.
 
 ### Prepare the Forminit form
 
@@ -125,10 +131,13 @@ Apply the [delivery rule](../../rules/public-support.md#submit-and-confirm-deliv
 
 During the [project remote-update action](../../rules/workflow.md#check-project-remote-updates), read stored submissions from the assigned form through the configured authorized reader.
 On the default read-only Forminit MCP path, list returns with `forminit_list_submissions` and use `forminit_get_submission` when the list omits the full fields.
-Follow the reader's page controls to reach older returns.
-If clearing can shift numbered pages, finish traversing the current pass before clearing or recheck the affected pages from the current listing after a shift. [Cleanup rule](../../rules/public-support.md#handover-and-cleanup)
+Follow the reader's page controls to reach older returns; a decoder's `next_page` or an unchanged page count does not establish traversal coverage after a shift.
+Use the [common collection and coverage rule](../../rules/public-support.md#collect-and-retain-returns), and finish traversal before clearing items that would shift pages or recheck using the current listing after the shift. [Cleanup rule](../../rules/public-support.md#handover-and-cleanup)
 Keep the form ID and provider item reference together.
-For split returns, use the configured lookup to resolve the quoted `submission.hashId` in the same form and keep the first submission's native item reference with the associated parts. [Collection rule](../../rules/public-support.md#collect-and-retain-returns)
+For split returns, resolve the quoted `submission.hashId` in its original inbox and form or use a verified authorized recovery source tied to that inbox and receipt.
+Where expiry can remove the lookup, confirm what the normal configured reader can obtain without a supplied test receipt, and preserve the exact association before expiry unless an equivalent authorized lookup remains usable.
+A native item ID alone does not prove the mapping to `submission.hashId`; do not assume the list, mail or decoder supplies it. [Split-delivery qualification](../../rules/public-support.md#qualify-split-delivery)
+Compare the declared result and other required grouping facts before treating the parts as one return. [Collection rule](../../rules/public-support.md#collect-and-retain-returns)
 The receiver can handle the original directly or supply its actual item ID and stored `acme` block to the [optional decoder](../../../scripts/readme.md#forminit-public-contributions).
 The decoder also accepts a selected submission or page from an authorized REST read. [MCP tools](https://forminit.com/docs/mcp/#what-the-ai-can-do) · [REST submission retrieval](https://forminit.com/docs/list-submissions-api/)
 When service time is useful as source evidence, retain the native MCP `submitted_at` with the original or copy it to `received_at` in the decoder input.
@@ -199,7 +208,8 @@ Verify headless submission over the selected route and retrieve complete returns
 2. With the Git tip unchanged, collect the full return using the assigned receiver's normal remote-update action.
    Check older pages and confirm that a public submitter or a receiver for another inbox cannot read this return.
    If ZIP delivery is offered, verify the advertised size and byte-identical retrieval with its original submission.
-   For split returns, verify that the sender's receipt for the first part resolves to the exact stored submission through this receiver's connection.
+   For split returns, apply the [split-delivery qualification](../../rules/public-support.md#qualify-split-delivery) through this receiver's normal collection path.
+   If autonomous expiry can remove the first-part mapping, verify collection without an advance test receipt and later recovery after the mapping is unavailable.
 3. Exercise definite rejection, unavailable collection and a lost response, recording the actual delivery or retrieval outcome for each.
    Verify that stored returns referring to a closed invitation or reaching a former route remain available for substantive handling and that other invitations can continue.
 4. Report the checked route, receiving assignment, observed delivery and retrieval behavior and any remaining setup limitation.

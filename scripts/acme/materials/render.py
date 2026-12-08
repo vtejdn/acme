@@ -5,14 +5,13 @@ from . import indexes as indexes
 from . import navigation as navigation
 from . import runtime as runtime
 from ..core import repository as shared
-from ..core import publication
+from ..core import publication, public_reads
 
 
 def views(repo):
-    reader = runtime.Reader(repo)
-    tree = getattr(repo, 'selected_tree', None)
-    if isinstance(tree, _Snapshot):
-        reader.read = tree.read
+    selected_tree = getattr(repo, 'selected_tree', None)
+    reader = runtime.Reader(repo, raw_read=selected_tree.read if isinstance(selected_tree, _Snapshot) else None)
+    tree = public_reads.View(selected_tree) if selected_tree is not None else None
     if tree is not None:
         candidates = runtime.entrances(tree.names, strict=False)
         selected = runtime.entrances(tree.existing(candidates) if getattr(tree, 'ref', None) == 'WORKTREE'

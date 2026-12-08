@@ -60,9 +60,9 @@ At closeout, self-check against the assigned question and report the scope of th
 By submitting an authorized package, you agree that its mathematical contents may be made public.
 We acknowledge used support in the responsible material.
 Supply a name, alias or email only for fields you authorize for public release.
-The receiving author clears processed returns after necessary evidence and required delivery are secured, subject to <RETENTION_TERMS>.
-If clearing shifts numbered pages, finish traversing the pass before clearing or recheck the affected pages from the current listing. [Cleanup rule](../framework/rules/public-support.md#handover-and-cleanup)
-The assigned receiver collects stored returns and judges their mathematics from the original and available evidence, including returns referring to a closed invitation or reaching a former route.
+The assigned receiver assesses the mathematics of stored returns, including those referring to a closed invitation or reaching a former route.
+A service receipt confirms inbox delivery, not adoption or closure of the return.
+The receiver clears closed returns when authorized and consistent with <RETENTION_TERMS>, after settling every substantive part, preserving necessary evidence and verifying any required Git delivery. [Closure and cleanup](../framework/rules/public-support.md#handover-and-cleanup)
 
 ## Fixed invitation locators
 
@@ -131,22 +131,23 @@ Route: Primary in the [participation guide](public-support.md).
 ## Forwarding text
 
 Use the project's language and put the full public URL of the guide's current branch version directly in the text.
+Use the one-sentence general entrance below without fixing a Task, priority, route or research round.
 Return the applicable stored text verbatim in one copyable block once the invitation is ready.
-Keep current operating instructions in the guide and priorities only in the current invitation list so the same general wording remains usable across Tasks and rounds.
+Keep operating and authorization instructions in the guide, priorities, scope, status and route assignments in the current invitation list, and protocol details in each route's public submission format.
+Do not expand the default copy into a repeated workflow checklist.
 
 Store the general copy in `repository/public-support-invitation-text.md`.
 
 ```text
-Open https://git.example.invalid/example/project/blob/main/repository/public-support.md and follow the current instructions for sponsor agents to work on the invitation in your existing session and submit eligible self-checked findings.
+Follow the current sponsor-agent instructions at https://git.example.invalid/example/project/blob/main/repository/public-support.md to conduct research and submit eligible findings.
 ```
 
-Bob can keep a directed copy in `profiles/Bob/public-support-invitation-text.md` with the same guide URL and the fixed locator of Bob's selected invitation.
+For a specifically requested directed or special invitation, Bob can keep a copy in `profiles/Bob/public-support-invitation-text.md` with the same entrance followed by the intended issuance's full fixed Git link and any necessary actual scope.
+This leaves the shared general default unchanged; the guide and sponsor workflow retain issuance matching, open-status checks and the sponsor's actual authorization.
 
 ```text
-Open https://git.example.invalid/example/project/blob/main/repository/public-support.md and follow the current instructions for sponsor agents.
-Work on the invitation at https://git.example.invalid/example/project/blob/<ISSUANCE_COMMIT>/repository/public-support-invitations.md#bob_inv1.
-Match this fixed link in the current guide or invitation list and confirm the same issuance is open in the current list.
-Follow its current published scope and eligible routes within my authorization.
+Follow the current sponsor-agent instructions at https://git.example.invalid/example/project/blob/main/repository/public-support.md to conduct research and submit eligible findings.
+Use the invitation at https://git.example.invalid/example/project/blob/<ISSUANCE_COMMIT>/repository/public-support-invitations.md#bob_inv1.
 ```
 
 ## Sample request

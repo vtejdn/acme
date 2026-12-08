@@ -2,10 +2,12 @@
 from pathlib import Path
 import re
 from ..core import repository as r
+from ..core import public_reads
 from ..materials import identity as names, documents
 
 
 def view_for(tree):
+    tree = public_reads.View(tree)
     view = tree.research_view()
     view.selected_tree = tree
     view.read_document = lambda path: r.json_from(view, path)
@@ -17,6 +19,7 @@ def external_references(tree, selections):
     from ..core import external, source_refs
     r.require(isinstance(selections, dict), 'Select external-reference paths and their fields explicitly.')
     view = view_for(tree)
+    tree = view.selected_tree
     checked, files = [], set()
 
     def field(owner, label, operation, *args):
