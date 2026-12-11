@@ -43,7 +43,6 @@ A coherent standalone fixed account uses the author’s existing L convention, s
 The definition index links to that exact home; collection files in `mathematics/definitions/` keep their standard navigation names.
 Multiple sources or frequent use alone neither require a new definition nor require moving an existing one.
 Choose one authoritative home for the adopted formulation and link to it elsewhere.
-A definition does not by itself require a new Claim, Task, registry or material kind.
 Use the numeric identity of its actual C/L/source-unit home, with a descriptive heading and stable anchor.
 Associated substantive assertions follow the existing [Claim rules](claims.md#claim-registration).
 

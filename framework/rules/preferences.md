@@ -1,7 +1,7 @@
 # Personal Policies and Writing Choices
 
 Apply policy scope through the [agent/tool responsibility](workflow.md#agent-and-tool-responsibilities).
-A policy locator reports the responsible files; it does not interpret instructions, establish permission or adopt another author's choices.
+Read the applicable profile and document choice files directly. [Responsible homes and precedence](#responsible-homes-and-precedence)
 
 <a id="scope-and-adoption"></a>
 ## Selection and Scope
@@ -11,7 +11,8 @@ This order governs notation, terminology, definition presentation, source/model 
 A higher applicable layer overrides the conflicting portion and inherits everything else.
 Apply the author's writing choices within the [repository writing language rule](organization.md#repository-writing-language).
 No repeated approval is needed.
-Source observations in responsible source-reading records are evidence for choices, not a fifth layer; definitions, terminology and symbols use the common def/source workflow.
+Treat observations in the responsible source-reading records as evidence for choices within those four layers.
+Register applicable definitions, terminology and symbols with their source evidence through the [definition index](definitions.md#complete-content-and-registration).
 The current author's new instruction updates the layer and scope it actually names; a paper-specific request never becomes author-wide automatically.
 Current manuscript usage establishes the text being maintained, not an additional policy layer or approval to depart from an effective choice.
 
@@ -23,7 +24,6 @@ Without an applicable shared PDF-tracking choice, retain the common local-output
 
 Personal defaults live under profiles/<human>/, with writing/readme.md and actual named subfield files where useful.
 The [personal guidance layout](#personal-communication-and-writing-guidance) separates explicit preferences, advisory notes and shared terminology without adding a writing layer.
-The author's message-archive.md is historical correspondence, not personal policy; its location or existence does not select it for startup or independent-review context.
 Read the manuscript's actual responsible writer(s), effective choices and topic/readership, not merely the bound operator or Task line.
 Changing a local actor does not alter another author's adopted manuscript choices.
 An author without a profile uses general mathematical standards plus any explicit manuscript choices.
@@ -125,16 +125,9 @@ Absent notes leave the common defaults usable, without a startup creation or who
 Keep shared notes suitable for the [existing profile visibility](organization.md#machine-local-locators), retaining concise nonsensitive guidance rather than raw private exchanges or speculation about the author.
 Mathematical evidence, research status and execution authority retain their responsible homes.
 [Independent review](proof-audits.md#review-arrangements) receives only its necessary scoped instructions rather than automatic conversation-memory context.
-An optional policy locator may retain its narrow explicit-path output; that output neither replaces reading necessary shared terminology and notes nor ranks advisory notes as human policy.
-The agent judges terminology, explanation, useful generalization and consolidation through ordinary reading and editing, without a memory service, classifier, semantic checker, learning register or mandatory tool sequence.
-
-### Bounded adaptation of existing profiles
-
-When an affected profile contains the former mixed `profiles/<human>/communication.md`, read it and move useful explicit preferences to `communication/readme.md` and consolidated agent experience to `communication/notes.md`.
-Move shared terminology and notation from affected communication or writing locations to `terminology.md`, preserving actual scope and the distinction between explicit author choices and agent suggestions without duplicate lists.
-Do not label content of uncertain origin as an explicit author choice without the necessary actual evidence.
-Repair actual references and confirm useful content is retained at its responsible homes before removing the retired flat file and redundant entries.
-Complete necessary bounded adaptation before marking an upgraded target version installed, without old-path aliases, compatibility readers, transcript processing or an unrelated profile scan.
+Read relevant shared terminology and notes alongside the applicable profile and document choices.
+Use advisory notes as guidance within their scope and apply explicit author choices at their established precedence.
+The agent uses ordinary reading and editing to judge terminology and consolidate useful guidance.
 
 ## Defaults and Active Policy
 
@@ -143,7 +136,6 @@ State the applicable scope and any condition needed to determine whether an acti
 Active/default precedence operates within its layer; it never outranks an applicable manuscript choice from a higher writing layer.
 Override only specified fields.
 Expiry restores the remaining applicable default prospectively; it neither resumes a stopped E nor resets its allowance.
-Do not invent an expiry, policy ID, activation receipt, JSON registry or permission workflow.
 A genuinely unresolved same-layer conflict needs only the missing scope/choice clarified.
 
 <a id="recording-and-updating"></a>

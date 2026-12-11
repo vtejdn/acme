@@ -42,11 +42,7 @@ Consultez la section [Configuration](<../Manuel d’utilisation.md#setup>) du ma
 
 ### <a id="setup-public-support"></a>Configurer le soutien du public
 
-| Exemple de consigne | Actions attendues de l’agent |
-| --- | --- |
-| <a id="setup-forms"></a> Connectez-vous à [Forminit](https://forminit.com/), autorisez Codex et créez un formulaire. | Vérifier le compte ou l’espace de travail Forminit que vous avez autorisé et réutiliser une connexion Codex disposant des permissions suffisantes. Si une connexion au compte ou de nouvelles permissions sont nécessaires, ouvrir la page d’autorisation et vous demander de confirmer dans le navigateur. Chercher d’abord un formulaire dédié utilisable et n’en créer un que si nécessaire. Vérifier que le formulaire est activé et en mode Public, puis indiquer son identifiant, l’adresse de soumission et les limites réelles. |
-| <a id="send-submission"></a> Envoyez une contribution de test. | Vérifier le formulaire désigné et préparer un exemple mathématique sur plusieurs lignes, clairement identifié comme test. Si une invitation est associée, utiliser son lien fixe ; sinon, utiliser un repère de test explicite. Envoyer l’exemple une seule fois et de manière anonyme au point d’entrée public du formulaire désigné, indiquer le résultat réel de l’envoi et tout accusé de réception reçu, puis conserver l’exemple pour le comparer au texte récupéré en lecture seule. Si la réception n’est pas confirmée, vérifier la situation avant de décider d’un éventuel nouvel envoi. |
-| <a id="setup-retrieval"></a> Configurez Codex pour récupérer les contributions Forminit en lecture seule. | Vérifier le formulaire désigné et le compte de réception, puis configurer une connexion en lecture seule sur l’hôte qui exécute l’agent chargé de la réception. Si une connexion au compte est nécessaire, ouvrir la page d’autorisation et vous demander de confirmer. Vérifier ensuite, à l’aide de la contribution de test du formulaire désigné, que le texte original peut être récupéré intégralement, puis indiquer le résultat. |
+En cours de rédaction.
 
 ## <a id="research"></a>Consignes de recherche
 
@@ -137,12 +133,7 @@ Utilisez ces exemples pour les opérations [Git](<../git-repository/Dépôts Git
 
 ### Soutien du public
 
-| Exemple de consigne | Actions attendues de l’agent |
-| --- | --- |
-| <a id="setup-invitations"></a> Préparez des invitations à contribuer pour les Tasks inachevés du dépôt. | Vérifier un par un tous les Tasks inachevés du dépôt, réutiliser les invitations ouvertes qui couvrent déjà un Task entier et ajouter des invitations pour les autres Tasks. Chaque invitation renvoie au Task correspondant et au point de soumission. Confirmer que ce point d’entrée est utilisable avant de publier la liste des invitations ; les agents des sponsors choisissent leur sujet selon les priorités de la liste, ou librement si aucune priorité n’est indiquée. Une fois les invitations prêtes, fournir un texte à transmettre tel quel. |
-| Donnez la première priorité à l’invitation à contribuer au Task A0001. | Dans la liste publique des invitations, marquer l’invitation d’A0001 comme première priorité. Dans les consignes transmises aux sponsors, préciser de travailler en priorité sur A0001, sans modifier le périmètre de recherche de cette invitation. |
-| Créez pour le Task A0002 une nouvelle invitation à rechercher un contre-exemple. | Créer pour A0002 une invitation distincte renvoyant à la question d’origine et précisant que l’orientation que vous avez choisie est la recherche de contre-exemples. Les agents des sponsors étudient eux-mêmes l’énoncé, choisissent leurs méthodes de construction ou de vérification des contre-exemples et renvoient leurs découvertes et les éléments qui les étayent par le point de soumission de cette invitation. |
-| <a id="retrieve-submissions"></a> Consultez et récupérez les contributions reçues, puis intégrez les documents au dépôt. | Récupérer dans la boîte de réception autorisée toutes les contributions stockées et leurs pièces jointes nécessaires, y compris celles provenant d’anciens points d’entrée ou dont l’invitation est fermée ou ne peut pas être confirmée. Vérifier leurs éléments de preuve par rapport à la question d’origine et aux documents existants, intégrer les nouvelles découvertes utiles aux documents de l’auteur destinataire, indiquer leur provenance, effectuer les vérifications nécessaires et faire figurer les remerciements sous une forme autorisée à la publication. Pour chaque contribution, créer et pousser les commits des modifications correspondantes, puis effectuer le nettoyage autorisé après confirmation de la livraison. Conserver les originaux en attente de traitement dans un emplacement privé d’où ils restent récupérables, puis indiquer les contributions récupérées, les résultats adoptés et les points non résolus. |
+En cours de rédaction.
 
 ### Maintenance courante
 

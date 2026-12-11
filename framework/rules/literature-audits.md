@@ -25,7 +25,7 @@ Alice_U001.md and Bob_U001.md in the same source directory are separate units; A
 Use the existing author-specific [allocation state](../material-format.md#material-family-allocation-state), not a shared directory-wide upper bound or a new unit register.
 Full author/origin/path identity distinguishes units; SourceKey-U001 alone is not a cross-author identity.
 The lowercase sourcekey-u001 anchor is file-local, so equal anchors in different authors' files are legal.
-Check real same-namespace occupancy and explicit original correspondence without reading unrelated authors' bodies; necessary sibling identity-header reads stop at their header byte/decoding boundary.
+Check same-namespace occupancy and original correspondence using the needed declarations and source facts.
 
 The author and that author's agents maintain U under actual authority, correcting or extending its current useful content without an edit-history log.
 A collaborator may write their own supplement/correction in the same source directory, cite the affected U and reuse sufficient existing work.
@@ -62,7 +62,6 @@ Compare the adopted statements, hypotheses, proof interfaces and inspection obje
 When substantively different editions remain useful, keep their actual source and application ranges explicit and judge any need for separate U from that content.
 New project arguments retain their adequate C or other responsible home and can be cited from U.
 Apply the author, provenance and downstream-maintenance boundaries below; a stable link does not freeze the current rolling body as historical evidence.
-No count, length or similarity threshold, granularity field, required decision table, new approval, automatic classifier or compulsory tool is introduced, and this rule triggers no whole-library reorganization or renumbering.
 
 When editing, combining, splitting, moving or adapting U, identify and repair actual downstream references, including source notes, other U, definition indexes, mathematical materials, reviews and manuscripts.
 Locator-only repair preserving actual objects, meaning and adoption/review scope is shared maintenance under actual authorization, including references in another author's material.
@@ -161,7 +160,7 @@ Use erratum to coordinate unresolved local defects or loss of support in a local
 If the search is paused with the dependency unresolved, preserve that limitation.
 A locally verified repair does not require indefinite searching for author confirmation.
 
-<a id=coverage-states></a>
+<a id="coverage-states"></a>
 
 ## Actual inspection scope
 

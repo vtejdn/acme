@@ -1,10 +1,9 @@
 # Definition Entry
 
-## Entry Template
+Apply the [content decision](../../rules/records.md#substantive-material-retention) and [Definition index rules](../../rules/definitions.md).
+Replace example facts and links with actual values.
 
-The following is an unregistered template, not a definition, claim or allocated identifier.
-Use a descriptive stable anchor for an actual group or entry.
-Omit optional fields when they add no information, and link existing precise records instead of repeating them.
+## Entry Template
 
 ```markdown
 ## <Concept group>
@@ -14,7 +13,7 @@ Omit optional fields when they add no information, and link existing precise rec
   quantifiers, construction or condition, domains and conventions>.
 - Terminology and symbols: <established aliases, source notation and normalizations;
   distinguish actual mathematical variants from mere letter substitutions>.
-- Source/convention: <source audit link with version and exact locator;
+- Source/convention: <source audit link with inspected edition and exact locator;
   identify a local convention or departure only when applicable>.
 - Consumer navigation: <links derived from actual forward references;
   label statement, identified proof version, or discussion>.

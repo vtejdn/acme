@@ -63,19 +63,18 @@ Ordinary installed-rule use and separately authorized maintenance follow [instru
 
 ## Rule catalog
 
-1. [Organization](rules/organization.md) and [prose layout](rules/organization.md#sentence-oriented-source-layout), [workflow](rules/workflow.md), [knowledge reuse](rules/knowledge-reuse.md), and [evidence distinctions](rules/evidence.md).
+1. [Organization](rules/organization.md) and [prose layout](rules/organization.md#sentence-oriented-source-layout), [workflow](rules/workflow.md), [knowledge reuse](rules/knowledge-reuse.md), and [evidence distinctions](rules/claims.md#evidential-labels).
 2. [Identity](rules/identity.md), [material authorship and decisions](rules/records.md), [Task execution](rules/execution.md), and [cross-repository intake](rules/intake.md).
-3. Rules for the current activity: [Tasks](rules/tasks.md), [strategies](rules/strategies.md), [Claims](rules/claims.md), [ledger operations](rules/ledger.md), [definitions](rules/definitions.md), [literature](rules/literature.md), [search](rules/literature-search.md), [audits](rules/audits.md), [source audits](rules/literature-audits.md), [proof audits](rules/proof-audits.md), or [computations](rules/computations.md).
+3. Use the applicable rules for [Tasks](rules/tasks.md), [strategies](rules/strategies.md), the [strategic discovery agent](rules/agent-S.md), [Claims](rules/claims.md), [ledger operations](rules/ledger.md), [definitions](rules/definitions.md), [literature](rules/literature.md), [search](rules/literature-search.md), [audits](rules/audits.md), [source audits](rules/literature-audits.md), [proof audits](rules/proof-audits.md), or [computations](rules/computations.md).
 4. For writing: [manuscript and exposition rules](rules/writing.md), [preference scopes](rules/preferences.md), and the actual author's applicable profile and document choices.
 5. For [public research contributions](rules/public-support.md): [enable participation](agent-actions.md#enable-public-research-contributions), [work on an invitation](agent-actions.md#work-on-a-public-research-invitation), [send a contribution](agent-actions.md#send-a-public-research-contribution) or [collect returns](agent-actions.md#collect-public-research-contributions).
 
 Templates under framework/templates/ are examples with placeholders, categorized by their actual purpose.
 Mathematical-material examples live in framework/templates/mathematics/; the current execution example lives in framework/templates/execution/.
-The [public invitation example](templates/public-support/invitation.md) and both inbox blueprints are available under framework/templates/public-support/.
-The managed inbox blueprint includes the built-in [Forminit profile](templates/public-support/provider-adaptation.md#forminit-profile) and [guidance for adapting another provider](templates/public-support/provider-adaptation.md#adapt-another-managed-provider).
+Use the [board site checklist](templates/public-support/contract.md) and [public invitation example](templates/public-support/invitation.md) with the selected site’s native interface.
 They neither assign a task nor register a result.
 Common files need no export registration; actual copying and publication follow their authorized scope and content responsibilities.
 
-The [material-owned input format](material-format.md) defines canonical identity, exact C/T decisions, review bindings, source-unit inspection, route/feedback tables and bounded acquisition provenance.
+The [material and registry format](material-format.md) defines canonical identity, exact C/T decisions, review bindings, source-unit inspection, route/feedback tables and bounded acquisition provenance.
 Authored mathematics owns its meaning and decisions; indexes are derived navigation.
 Focused tools report their explicit structural and byte checks without an aggregate research-audit command or a second C/T authority.

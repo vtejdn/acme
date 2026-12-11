@@ -3,7 +3,7 @@
 ## Task Records
 
 Create a Task with its complete actual contract and decision, using the [Task template](../templates/mathematics/task.md).
-For ordinary allocation, the optional `material.py create --kind T --file task.md` allocates its numbered T family under `mathematics/tasks/`.
+Reserve a fresh T number for the actual author and line under the [allocation rule](identity.md#allocation-and-concurrency), and write the Task in its canonical home.
 Use line A for a new Task when the human has not designated a series, without a routine question or topic-based letter inference.
 Ordinary continuation keeps the existing series, and Task-derived material inherits its letter while retaining the author/kind/line's independent counter.
 An explicit line choice takes precedence, and an independent local material without a Task or line uses the same A fallback.
@@ -34,8 +34,6 @@ The selected Task decision owns lifecycle, authority, reason and exact contract/
 | `completed` | The recorded completion criteria are met, with a review covering the current contract. |
 | `retired` | A decision to stop pursuing this Task. Preserve the reason and unfinished obligations; retirement does not assert a mathematical resolution. |
 
-Tasks have no aggregate review status or correction flag.
-Both C and T decisions reject role and aggregate review-status fields under the [material field contract](../material-format.md#claim-and-task-decisions).
 Preserve concrete reviews, objections and their scopes in the responsible evidence; a gap alone does not make a Task blocked.
 Claim assessments, individual review findings and proof/refutation acceptance follow the [Claim rules](claims.md#separate-assessment-fields).
 
@@ -49,7 +47,8 @@ Own selected Tasks may be personally imported under their actual human, contract
 External intake may receive a necessary joint contract for continuing shared research; it receives no other human's ordinary Task/E authority or local completion verdict.
 Actual adoption and missing necessary inputs remain at the responsible consumer under the [intake/import rules](intake.md).
 
-Change lifecycle with an explicit `### Decision key` block, optionally written through `material.py append-decision PATH --expect PATH#current --file decision.md`, or deliberately select an existing exact decision.
+For a new lifecycle decision, write an explicit decision block.
+Reselect any applicable existing decision by its exact locator.
 Every new Task decision records date, actual authority, meaningful reason and exact contract relation.
 A paused or blocked decision explains its outstanding condition and resumption basis in its reason/responsible text.
 Returning to active requires the actual applicable decision; elapsed time or a new agent session is insufficient.
@@ -58,7 +57,6 @@ Retirement preserves unfinished obligations; contract variants within the same c
 An unchanged contract can retain its selected decision while substantive findings or necessary current conditions are updated.
 A completed Task with a substantive contract, supporting-selection or dependency change requires explicit reopening or a new applicable completion decision and review.
 Harmless locator/layout maintenance retains its existing mathematics and completion scope.
-Task reviews do not create an overall review-status label or manufacture a negative finding.
 
 A new completed decision selects its exact contract, actual fixed support/dependencies and applicable fixed R findings.
 The review must explicitly bind the checked contract and every selected support/dependency using [Review bindings](../material-format.md#review-bindings-for-new-accepted-decisions).
@@ -71,10 +69,11 @@ The executing reviewer must compare the actual conclusion with all current compl
 Failed, inconclusive, setup-only and narrower reviews cannot support completion.
 Structural checks verify explicit input/target sets and resolvable locators, rather than semantic correspondence or review sufficiency; no successful outcome is inferred merely from a file or a missing label.
 Preserve self-review versus independent review as facts of the actual review.
-Separately organize independent review at key proof points and of the full logical chain after Task completion, using the existing assignment and review workflow; record the responsible review arrangement and unfinished obligation at the Task.
-This does not impose independent approval on every intermediate Claim or block an accurately self-reviewed complete proof.
+For proof Tasks, complete the [independent full-chain review](proof-audits.md#independent-review-obligations) before selecting `completed`, and adopt the fixed R evidence that covers the entire contract and chain.
+For non-proof Tasks, apply independent verification proportionate to the stated criteria.
+When isolation is unavailable, keep the proof Task `active` and record and report the candidate proof and pending review.
+Intermediate Claims may have adequate `self-reviewed` R.
 New completion always records a new decision and applicable evidence.
-Removing Task review labels never resumes a stopped run.
 
 The Task material owns its exact question, scope, completion criteria, selected lifecycle and applicable authority.
 Authorization history may be shortened or removed under the [common content decision](records.md#substantive-material-retention), keeping the current selected decision, effective conditions and necessary contract/evidence references coherent.
@@ -89,63 +88,17 @@ Writing association changes no Task author, lifecycle, participation, completion
 
 ## Public source Tasks as collection entrances
 
-Under an explicit human instruction, a public source Task may be the reading and scope entrance for [Task-rooted mathematical intake](intake.md#task-rooted-mathematical-intake) without being received as an ordinary local T.
-Read its necessary question, hypotheses and limits in the selected fixed source view and preserve required context in the actual receiving materials and precise source references.
-This neither installs another human's ordinary Task nor transfers its lifecycle, execution authority, stops, budgets or completion verdict.
+Use the selected source Task to locate its associated mathematics under the [Task-rooted intake rule](intake.md#task-rooted-mathematical-intake).
+Receive only the necessary joint contract when its receiving conditions apply. [Joint Tasks](#joint-tasks-and-participation)
+Apply separate actual authority for local research or execution. [Research approval](workflow.md#from-an-inquiry-to-approved-research)
 
-An ordinary entrance follows its actual S associations and relevant subroutes, reading its adopted joint contract when needed; that parent alone does not select other participants' work.
-A joint entrance reads the common contract and relevant individual Tasks adopting it, then their S associations, preserving the existing absence of directly associated S or an editable participant register on the joint T.
-Reading those individual Tasks creates no local participation or execution selection.
-The [existing receipt of a necessary joint contract](#joint-tasks-and-participation) remains unchanged.
+## Task numbering
 
-Material-only collection installs no ordinary source T, creates no E and does not alter existing local Task/E authority.
-An instruction also authorizing continued research uses the responsible human's appropriate authorized local Task and stable E under the [research approval](workflow.md#from-an-inquiry-to-approved-research) and [execution](#execution-boundary) rules, reusing the actual grant and preserving effective stops and allowances.
+Reserve a fresh number in the chosen line under the [common allocation rule](identity.md#allocation-and-concurrency).
+When a Task belongs to a different line, allocate a fresh Task there and retire the former Task through its ordinary decision.
+Previously issued Task addresses stay valid and unavailable for fresh allocation.
 
-## Task number reuse
-
-A locally authored Task number may be reused within its original author and research-line sequence after an authorized deletion or an authorized move of the same Task to another line, once the former family is clear from that address in the relevant maintained work.
-A Task that remains at its address with status `retired` still occupies the number.
-
-Read the affected material to determine whether a reference carries a mathematical obligation, dependency, decision or review scope.
-Preserve necessary evidence, exact fixed-source references and acquired correspondences under the [common content decision](records.md#substantive-material-retention).
-Repair actual references to their intended objects and refresh affected derived navigation.
-Keep the number unavailable while any retained substantive mathematical material still needs the former Task's address or identity there.
-A maintained branch that still carries the former Task or needs its address keeps the number unavailable even if the current branch has removed it.
-Use native Git when relevant to check the actual branches and references affected by the release.
-A historical Git view used only for reading neither counts as a maintained branch nor selects E.
-
-For an allowed line move, allocate the destination number in its own sequence under the [allocation rule](identity.md#allocation-and-concurrency).
-Move the retained Task versions and maintain their actual references together, preserving the contract, selected decision, author and review scope.
-Maintain any affected manuscript association and entrances under the [writing-home rule](writing.md#projects-and-documents).
-If the Task has a local E, move it to the destination family's stable E address and update its exact Task decision locator.
-Preserve its state and all effective conditions under the [execution rules](execution.md#current-contents-and-retained-limits).
-
-For deletion, retain necessary mathematics and evidence at their responsible homes and clear any obsolete E file from the old address within existing authority.
-Keep any conditions that still apply at their responsible homes.
-
-Before reuse, confirm from the completed operation or sufficiently clear facts that the release condition is met and that the former Task versions and local E are gone from their old addresses.
-Use ordinary allocation when a vacant number has no established release.
-For explicit reuse, coordinate the write under the [allocation and concurrency rule](identity.md#allocation-and-concurrency), recheck current occupation of the whole family and its E address, and create the new `v1` exclusively at the selected address.
-Give the new Task its own contract and initial decision.
-Preserve the existing `material_next` bound when reusing a released number below it.
-Prepare E only when the new Task is actually selected for execution under its own authority and applicable limits.
-
-Apply the [single working-copy rule](identity.md#collaboration-maintenance-and-conflicts) to Task moves, deletions and reuse.
-
-### Public joint Task addresses
-
-Keep the original family address stable once a joint Task has been published as a source eligible for [external intake](intake.md#scope-and-routing) or has an established external receiving correspondence.
-Keep that address reserved through retirement or authorized deletion and exclude it from reuse or a move that changes the original family address.
-
-Before an authorized public delivery, use the [existing outgoing Git review](identity.md#submission-checks) to inspect the affected joint Task source addresses in the commits that the delivery will make reachable.
-Include ancestors first made reachable by the same push, including paths removed or renamed at the outgoing tip.
-Compare the affected contracts through native Git and distinguish a genuine continuation from a change of source identity.
-Hold the affected delivery if it would expose unrelated contracts at one original address or competing original addresses for the same joint Task after a line move.
-Resolve the affected delivery within existing authority and preserve Git history.
-For genuine later versions, preserve the established receiving family and keep each review tied to its exact inputs.
-If selected fixed sources already conflict at the same locator, leave their correspondence explicitly unresolved and preserve the earlier evidence at its actual scope.
-
-### Prepared Task writes
+## Prepared Task writes
 
 Task append, revision and decision selection prepared from earlier content follow the [common preparation-input responsibility](workflow.md#prepared-work-and-input-applicability).
 Apply the same rule to an individual Task's joint-parent declaration, judging the actual common contract, participation scope and authority.
@@ -154,15 +107,7 @@ For references affected by shared integration, use native Git to read the releva
 
 ## Execution boundary
 
-An ordinary local Task actually selected for execution uses its stable local E under the [execution rules](execution.md), independently of lifecycle state; a joint coordination T has no E.
-Task creation, import, reading and maintenance do not require or create E; prepare or reuse it only for actual selected local execution with adequate authority and effective conditions.
-Public Task versions use an inline-code E address or the common action guide when needed, without a Markdown link to a local execution file.
-The agent checks this public expression; ordinary material operations do not scan the body for E links or use that syntax as a publication gate.
-Actual selected Task/E decisions, effective limits and protected file operations retain their existing checks.
-The current exact Task decision, execution state and still-effective conditions are maintained directly there, without events or replay history.
-Task revision leaves E unchanged unless an applicable exact update is prepared; a new Task pointer, active lifecycle or session supplies no resumption authority.
-Retain an existing E and its effective stops and limits across lifecycle changes; Task active/paused and E running/stopped remain independent.
-Mathematical consumers do not cite E or administrative records as evidence.
+Use the [execution rules](execution.md#responsibility-and-version-boundary) for an ordinary Task selected for execution and for a joint Task's local limits.
 
 ## Record Template
 
@@ -233,19 +178,6 @@ Neither disposition resets execution conditions, creates an allowance or fabrica
 
 ### Shared Git research
 
-Participants using an agreed shared Git remote obtain current collaborator information through the [common work-start update](workflow.md#shared-repository-work-starts).
-Authorized ordinary and joint Task writing, including continuation through an individual T/E with its adopted exact joint contract, uses the [common Git delivery default](identity.md#submission-checks) within actual human limits.
-Updates by another author in the same shared repository use ordinary Git collaboration and create no intake operation; receipt from a distinct repository still fixes the actual source commit under the [intake rules](intake.md).
-Project collaboration updates are separate from the [daily official framework version check](../versioning.md#official-version-check), which neither refreshes the research branch nor authorizes an upgrade.
-
-After the common update, read the common contracts, strategies, results, informative failures, reviews and source changes relevant to the next question before new substantive work.
-Use that information for mathematical reuse before undertaking necessary external literature searches; the project update still applies when sufficient existing mathematics makes a new external search unnecessary.
-Use the common rule's timing, same-round reuse and integration capability without a separate joint-Task synchronization procedure.
-
-The main agent judges sharing by its actual collaborative value, including useful intermediate results, counterexamples, conditional conclusions, decisive proof gaps, important failed routes, source discoveries or corrections affecting others, reusable programs and necessary inputs, or substantive strategy changes.
-Share major progress during a round when useful and assess ordinary progress at closeout, without waiting for Task completion or committing each small edit or repeated experiment.
-First retain the necessary content, truthful mathematical status, hypotheses, checks and limitations in existing responsible materials, repairing necessary references and navigation, then form a coherent batch others can understand and reuse.
-Drafts and unresolved gaps can be shared truthfully; commit or push creates no proof, independent review or adoption and imposes no new independent inspection or complete regression requirement on every batch.
-Keep E, private settings, original literature, temporary files and ignored computation outputs within their existing local boundaries; collaboration supplies no reason to upload them or recover them as missing remote files.
-Incoming commits do not automatically replace an individual's exact adopted joint contract or change its Task/E authority, effective stops or allowance.
-Apply the [common Git delivery and failure rules](identity.md#submission-checks) to actual obstacles while preserving those individual conditions.
+Use the [work-start trigger](workflow.md#shared-repository-work-starts) and [applicable Git delivery](identity.md#submission-checks) for collaboration on the agreed project branch.
+Read relevant shared contracts, results and evidence before advancement.
+Use actual adoption for changed inputs and preserve the precise joint contract and effective conditions until an authorized change.

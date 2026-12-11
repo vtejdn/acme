@@ -13,7 +13,8 @@ Task creation alone, reading, maintenance and ordinary import do not require or 
 Prepare or reuse it only when the actual human's ordinary Task is selected for local execution under adequate authority and necessary conditions; a new boundary defaults to not-running and supplies no fresh authority or allowance.
 Approval under the [inquiry-to-research rule](workflow.md#from-an-inquiry-to-approved-research) may cover both Task establishment and its first execution, without another routine grant merely because those responsibilities are distinct.
 After preparing the non-running E, start work only when the actual approval and all effective conditions permit it, preserving existing stops, shared limits, required observations and actual resumption conditions.
-Retain an existing boundary and its effective limits across Task completion, later selection and local cleanup.
+Retain the existing E and its effective limits across Task completion, later selection and cleanup.
+For a proof Task, continue toward the [required independent full-chain review](proof-audits.md#independent-review-obligations) while it is active and execution remains authorized.
 
 The root execution/ directory is persistent local state, ignored by Git and outside temporary or generated storage.
 E stays local to its working copy.
@@ -44,7 +45,7 @@ Resolve only a concrete missing fact that determines whether execution may proce
 
 When the human actually starts or continues an authorized Task and its effective execution conditions permit advancement, the main agent defaults to enabling or reusing the host's supported and permitted goal, loop or equivalent continuous-execution capability.
 For public sponsorship, apply the [sponsor's continuation authorization and round boundary](public-support.md#choices-after-research-starts) in any permitted host run.
-Interpret the actual research instruction by its meaning and scope, without a keyword classifier or an additional routine framework approval.
+Interpret the actual research instruction by its meaning and scope.
 Discussion, Task registration, maintenance, an explicitly limited plan and an inquiry awaiting research approval retain their actual scope and do not select sustained research merely because the host offers this capability.
 Joint research continues through the actual human's selected individual Task/E under the [joint-Task rule](tasks.md#joint-tasks-and-participation).
 
@@ -64,7 +65,7 @@ Where the host requires an explicit goal request or human interaction beyond the
 Choose an adequate existing native facility without a mandatory command, interface sequence, capability inventory or live probe for every operation.
 If no suitable permitted facility is available, continue independently supported authorized work through the available interaction and report the concrete continuity limitation when it affects delivery; do not claim that goal/loop is running.
 The agent retains responsibility for mathematical judgment, next steps, completion and necessary stopping, while the host carries out its explicit continuation controls.
-Introduce no custom scheduler, background daemon, polling/retry service, capability register, goal-ID field in E, duplicated execution record or historical compatibility mechanism.
+Use the host's supported continuation controls and the Task family's existing execution record.
 
 ## Current contents and retained limits
 
@@ -94,7 +95,7 @@ Actual selected Task/E decisions, effective limits and protected file operations
 Maintain existing operational links within the actual selected scope without changing fixed mathematics or scanning all history.
 Mathematical materials must not reference E, E events or administrative records as evidence, dependencies, chronology, handoff sources or side notes.
 Remove the whole administrative clause while preserving any real mathematical, reproduction or review qualification at its responsible home.
-The action guide and deterministic family address locate E without a separate navigation registry.
+Use the action guide and the Task family address to locate E.
 An E address grants no execution authority and requires no remote counterpart.
 
 ## Main-agent responsibility and exact maintenance
@@ -102,28 +103,25 @@ An E address grants no execution authority and requires no remote counterpart.
 Each executing Task has one main agent, coordinating overlapping writes and any authorized harness subagents at responsible mathematical homes.
 By default, the agent responding to the approved research assignment takes that responsibility under the actual human's authorship.
 When the Task already has an executing main agent, use existing coordination rather than create an overlapping execution writer.
-Apply the [research coordination and Preparation duties](workflow.md#records-review-and-handoff) while retaining the current Task/E authority and shared resource limits and stops for every delegated assignment.
+Apply [research coordination](workflow.md#research-coordination) and [Preparation](workflow.md#research-preparation) within the current Task and execution authority, limits and stops for all delegated work.
 Starting, reusing or extending a subagent assignment does not reset an allowance or resume a stopped Task.
 The main agent ensures required retention and closeout by doing or explicitly delegating the work; coordination does not require repeating each subagent's derivation or material operation.
 Internal subagents need no separate Task/E, human author or research line.
 A same-human replacement continues the same boundary after the former writer stops; another human does not inherit that Task/E or authority.
-No execution owner registry, lease service or multi-writer history protocol is needed.
 
-Prepare ordinary exact E edits directly and preserve the current selected bytes against competing writes.
+Read the current E and edit its table directly, coordinating competing writes.
 Task revision leaves the same E unchanged unless an applicable exact update is separately prepared; it never silently resumes a stop.
-The optional scripts/execution.py check --task PATH checks only that selected current E's fields, state, exact Task decision, paths and necessary numeric ranges.
-It reads only the selected current local E and its exact local Task, identity and necessary fields; no Git --view option or cross-view fallback exists.
+Use [check.py](../../scripts/readme.md#check-selected-files) on the explicit current E path for checks of its declared fields and exact local Task reference.
 It does not recurse through runtime notes or .venv/, and missing or invalid notes or an environment change neither fail an unrelated selected E check nor change its effective conditions.
 General Task structure, display, navigation and Git delivery do not read or validate E and remain available when a clone has none.
 It authenticates no instruction, judges no custom condition, fetches no account reading and controls no platform scheduler.
 Ordinary delivery and prose maintenance do not scan execution histories or require E-change acknowledgments.
 Ordinary personal Task import reads no source E, creates no E and preserves an existing local E without treating import as execution handoff.
-If local execution preparation is actually selected, the agent judges relevant source and local conditions and prepares or reuses the ordinary family's stable boundary through direct edits or explicitly selected helper input.
+For selected local execution preparation, judge the relevant source and local conditions and establish or reuse the ordinary family's stable E by direct editing.
 Write only the necessary effective stop, allowance and continuation conditions chosen by the agent; a new boundary remains non-running and omits unrelated source event/session history.
-Moving a Task does not automatically copy its source E, and any helper writes only the execution content or exact edits the agent explicitly prepared.
-No history classifier, retention marker, migration record or replacement archive is required.
+For a genuine execution move, carry the relevant effective conditions into the selected local E.
 A real transfer of responsible execution stops the former writer before another takes over; copying or maintaining Task material alone is not that transfer and does not require stopping a source run.
 Import, participation and a new local number do not resume research, permit overlapping writers or reset a shared allowance.
 Reject a conflicting family type before changing any E or fixed contract.
-Existing exclusive-create, stale-input, expected-text and short publication-lock protections remain applicable to their concrete writes.
+Check the selected Task and E again before the edit and preserve any intervening conditions or competing work.
 Runtime or environment cleanup stays within the actual selected object and preserves neighboring E files and their effective restrictions; it does not clear the execution root.

@@ -178,4 +178,5 @@ Only the main agent responsible for this delegation confirms that the DoS has be
 Read the current draft and actual consumers, preserve unique useful derivations, failures, source facts and evidence limits at adequate responsible homes, and place actual route choices in S.
 Before removal, repair and check actual Markdown references, manuscript source maps, program inputs and prose relying on the draft under the [content-retention rule](records.md#substantive-material-retention) and [draft-retirement rule](ledger.md#working-drafts-and-fixed-findings).
 Retain unhandled, continuing or concurrently changed content and respect each author's actual authority.
-After all content and uses are handled and the main agent confirms this, remove the corresponding draft within author authority; its D address may be reused without a cleanup receipt or artificial successor.
+After the main agent confirms that content and uses are handled, retire the draft within author authority.
+Its D address may then be reused.

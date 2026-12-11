@@ -19,7 +19,6 @@ Reuse an adequate responsible catalog instead of adding another list of the same
 Fixed framework, rule, function, configuration and profile explanations, readme-only or single-document directories and rolling drafts need no index.
 A growing presentation collection uses the root and actual-author readme/index pairs, while an individual document readme keeps its substantive content; neither arrangement requires an index in every directory.
 Indexes confer no mathematical, review, lifecycle or execution authority.
-No directory classifier, exhaustive directory register or mandatory index in every folder is introduced.
 A directory's existence alone requires no README; create one only for a distinct necessary purpose, keeping operative rules at their governing framework homes.
 Current execution state and necessary still-effective conditions belong in E under the [execution rule](execution.md#current-contents-and-retained-limits), with actual defaults selected by the [personal-policy rules](preferences.md).
 
@@ -52,7 +51,7 @@ Use [applicable personal communication and writing guidance](preferences.md#pers
 
 Use English when writing or substantively revising repository prose, except in non-English editions of the user manual and instruction examples.
 Write each localized edition in its own language.
-This rule applies to blueprints, reports, code comments and Git-ignored local notes.
+Apply this language rule to reports, code comments and Git-ignored local notes.
 Preserve exact source evidence, including original quotations, and follow the [existing preservation and adaptation rules](records.md#receiving-and-adapting-selected-content) for acquired material.
 
 Use Alice and Bob for generic example people in maintained framework guidance.
@@ -114,10 +113,9 @@ Use repository-relative program/data paths and document-relative links in durabl
 Obtain the actual checkout root from runtime context; do not hardcode it or add a second root setting in secrets.
 Private settings and local original holdings remain local and do not travel through normal Git collaboration under the [default collaboration scope](identity.md#collaboration-maintenance-and-conflicts).
 Do not assume another human's private settings or private originals exist in the current human's local working copy.
-The default home for repository-managed credentials, sensitive access parameters and private resource locators is the ignored `profiles/<author>/secrets/` directory, including SSH private keys and related authentication material, inbox logins, account passwords and API tokens.
+Use the ignored `profiles/<author>/secrets/` directory for repository-managed credentials, private locators and sensitive access settings.
 Here `<author>` is the responsible human's actual profile key, not a literal directory name, display name, remote account or identity inferred from a Git signature.
-Choose resource-appropriate filenames and formats without a required schema, index, README or inventory, and create a directory or file only when actual authorized private setup needs it.
-An existing ignored `profiles/<author>/secrets.md` remains private and may retain its selected setup, without becoming a second recommended default or requiring relocation or a new fallback reader.
+Use a resource-appropriate name and format when authorized to maintain a private setup.
 This portable private-home convention does not make actual host paths or private values shared defaults.
 
 When an authorized resource-dependent operation needs authentication material not already supplied by an adequate working connection or explicit private configuration, consult the responsible author's relevant setup in this directory before declaring it absent or requesting replacement.
@@ -126,14 +124,12 @@ Read only the material actually needed and authorized for that resource.
 Reuse adequate SSH agents, native SSH configuration, OS credential stores, browser sessions and host-managed OAuth connections without exporting or duplicating their secrets, relocating working native stores or replacing their authorized settings merely to populate this directory.
 The convention grants no access to another author's setup, registration authority or permission to generate keys, log in, broaden grants, reset accounts or change persistent client configuration.
 Missing or inaccessible setup limits only the dependent work, without establishing credential expiry, blocking unrelated work or creating a new permission gate.
-Raw inbox submissions and backups retain their [authorized private storage](public-support.md#collect-and-retain-returns); original literature, research materials, nonsensitive runtime notes and message archives keep their own responsible homes rather than becoming credential-directory contents.
+Original literature, research materials and nonsensitive runtime notes use their responsible homes.
 
-Public guidance uses inline-code lookup paths and necessary resource-relative suffixes, never Markdown links to either private location or copies of private values.
-A public Markdown address to `profiles/<author>/secrets/`, any descendant or `profiles/<author>/secrets.md` is a public-document error, independently of file type, author registration or tracked status.
-Apply the existing address decoding and normalization before content or anchor access, with the same private-target diagnostic whether the target exists, is absent or cannot be read or decoded.
-Explicitly selected filenames and fixed Git keys retain their literal identities without another URL decode.
-Ordinary public traversal, link checking, extraction, rendering, default material transfer and common-framework copying exclude both private locations before content or anchor access.
-These public boundaries preserve explicitly authorized reading of the responsible human's own private settings, same-file internal navigation and exact expected-content updates; private body text selects no sibling file or another author's setup.
+Use inline-code lookup paths for private setup and keep private values outside public documents.
+Keep public links outside private setup, runtime and protected metadata paths. [Mechanical link boundaries](../material-format.md#explicit-checks-during-construction)
+Exclude private paths from ordinary traversal, public links and framework copying.
+For authorized access to a human's own private settings, read and edit only the selected files, preserve same-file navigation and check their current contents before editing.
 
 Installation, upgrades and framework copying exclude source credential trees and retained private files while preserving the destination's private setup, without placeholder secret files or directories.
 An ignore rule does not untrack an existing file, prevent forced staging or repair prior exposure.
@@ -148,10 +144,10 @@ Original HTML and explicitly retained related files use contained canonical work
 General traversal, copying, publication and cleanup skip the whole source mount; group access does not make it a C/T/J output home.
 A needed durable external mount target belongs only in private setup.
 Concrete source operations use real paths for resolution, containment and junction checks; generic public links retain logical source navigation without resolving or reading the mount.
-Local navigation rejects Windows source-prefix/ancestor and protected-component aliases before target access under the [source rule](literature.md#local-pdf-storage); normal material operations inspect their actually selected paths without resolving an unselected source root.
-Fixed Git names, source URIs and recorded original paths retain their literal identities, independently of local Windows refusal rules.
-An acquisition record's local paths belong to that record's repository and selected view; reading it from fixed Git does not select the same-named physical checkout objects.
-Necessary fixed inputs use their selected ordinary Git entries and blobs, while actual local source and receiving operations retain containment, reparse, occupation and stale-input checks.
+Use logical local source links and inspect only the actual selected source path on concrete access.
+Interpret an acquisition record's paths and required inputs in its own repository and selected Git revision.
+Read the selected ordinary Git entries and blobs for fixed inputs.
+For local source and receiving operations, inspect the actual paths for containment, reparse points and occupancy, and reread affected inputs before editing.
 Do not serialize host values into public reports.
 
 Record relative commands and the runtime/dependency details that affect actual reproduction, instead of installation paths.
@@ -185,7 +181,7 @@ Keep portable dependencies, build inputs and tool conditions that affect mathema
 At actual tool use, reuse sufficient available capabilities and read only the relevant runtime notes and actually needed private resource setup under the [common lookup rule](#machine-local-locators).
 Direct invocation of a selected interpreter is sufficient when suitable; activation, a new environment, a complete inventory and a fixed preflight sequence are not prerequisites.
 Missing notes are normal, and a resource failure limits the affected work without authorizing a system installation or blocking independent authorized work.
-Maintain a continuing choice or repair a stale entrance only when needed, without probe history, routine timestamps, fingerprints or duplicate accounts.
+Maintain actual continuing choices and repair stale entrances when needed.
 Temporary diagnostics and installation output use the normal reply or existing temporary storage and creator cleanup, rather than becoming runtime history.
 Move a duplicated nonsensitive choice from private setup only when actually maintaining that item, without a bulk private-file migration.
 
@@ -196,8 +192,9 @@ Installation, upgrades, framework copying and default material transfer exclude 
 A new clone normally lacks these local files; prepare actual resources rather than restoring another machine's settings from Git or a sending worktree.
 An explicitly authorized personal backup or move uses ordinary selected file operations, without an environment synchronization or relocation mechanism.
 
-Public lookup guidance uses inline-code paths; public links into execution/runtime/ or to .venv/readme.md are refused by normalized role before target resolution, existence, contents or anchors.
-This public-reference boundary leaves explicitly authorized local reading available and does not turn every ignored path into a prohibited byte target.
+Use inline-code lookup paths for local execution runtime and the whole `.venv/` directory.
+Keep public links outside both locations. [Mechanical link boundaries](../material-format.md#explicit-checks-during-construction)
+Use actual authorized local paths for necessary private or runtime access.
 
 ## Material Responsibilities
 
@@ -230,12 +227,8 @@ All L materials live in mathematics/ledger/, including literature-related L.
 
 The canonical bibliography is mathematics/literature/references.bib.
 Definition entries point to authoritative formulations under the definition rules.
-Use the [writing-home rule](writing.md#projects-and-documents) for manuscript and presentation projects, including single-writer, explicitly joint and Task-free assignments; writing association grants no Task/E authority.
-An explicitly user-designated talk or presentation home preserves its actual path and follows the same writing, source, build and review duties without requiring a new Task or research identity.
-Document navigation may connect related writing, while authoritative mathematical evidence remains independent of mutable writing outputs in every such home.
-Own Tasks and selected manuscripts use personal import; intake excludes another human's ordinary Task/E authority and manuscript projects, with a narrow necessary joint-contract exception.
-Project titles belong in the README.
-Link to the responsible claims and reviews.
+Use the [project and document rules](writing.md#projects-and-documents) for writing homes, Task association and document records.
+Use the [manuscript-reference boundary](writing.md#manuscript-reference-boundary) for references between writing and mathematical materials.
 Their writing choices do not change those assessments.
 
 Writing choices follow the [four-layer hierarchy](preferences.md).
@@ -250,19 +243,13 @@ They are distinct shared rolling Markdown files, without mathematical material n
 Create each only when actual content needs it; keep mathematics/readme.md navigation to those files that actually exist, with code-form lookup paths in the action guide before creation.
 In Git they are normally tracked and synchronized with authorized related work; local personal use without Git requires no Git initialization or remote setup.
 Installation, upgrades and framework copying exclude all three source coordination files and preserve destination files and contents, without empty-template replacement.
-Established maintenance/erratum files remain at zero bytes only when all recorded portions and necessary continuation scope have been resolved under their affected-author rules.
-Established messages may become zero bytes only after authorized removal of all originals and completion of necessary unresolved entrances and follow-up; reading or replying alone does not remove an original.
-No empty file certifies whole-library correctness or is required for Task completion.
-
-The sender's `profiles/<human>/message-archive.md` is created only on a first actually authorized archive, without precreating authors' directories or placeholders.
-It retains the original shared visibility and normal authorized Git synchronization; other profile files keep their applicable visibility, while `secrets/` and an existing `secrets.md` retain their private boundaries.
-Historical mail is neither personal policy nor automatic startup or independent-review context, and its original retention and necessary locator repairs follow the [archive rule](records.md#author-message-archives).
-Installation, upgrades, framework copying and default material migration exclude source authors' archives and preserve destination archives; a separate actual personal-archive transfer instruction retains its own selected scope.
+Delete a settled single-purpose list and remove its entrance link from `mathematics/readme.md`.
+Preserve unsettled shared content under the [coordination rules](records.md#sole-rolling-worklist-and-current-edits).
 
 <a id="temporary-storage"></a>
 ## Temporary Operational Storage
 
-Use only root `.tmp/` for repository-managed disposable operational work; root `tmp/` is retired.
+Use root `.tmp/` for repository-managed disposable operational work.
 Create a purpose-specific child only when needed.
 Permitted uses include isolated framework/Git/installation fixtures, deliberate corruption controls on copies, one-time migration helpers, transient diagnostics and derived PDF text or page images used by a tool.
 Source PDFs, research programs, mathematical outputs and continuing proof drafts keep their responsible homes.
@@ -271,7 +258,6 @@ A derived extraction is disposable only when its source remains available and an
 Ordinary mathematics needs no temporary-directory stage.
 Create or reuse a responsible D at the start of a substantive argument, stating author, title, current question and starting scope.
 No result, Claim or completed review is required.
-`python scripts/material.py create --kind D --line G --file -` reads the starting text directly from stdin and returns its allocated path.
 Reviewers read that material directly.
 Continuing arguments use D; reusable or continued programs and their outputs use J; substantive findings, failures and source observations use the applicable mathematical material.
 Small interactive trials need no new material merely because they were run.
@@ -280,12 +266,10 @@ No current proof, review, reproduction command or handoff may depend on a file t
 
 Files placed in `.tmp/` are one-use operational inputs or byproducts.
 The creating operation/session deletes them immediately after that use, including after failure once the needed diagnostic has been extracted; cleanup normally completes before the operation returns or the session hands off.
-Do not leave them for a later research round, possible reuse .
 Use automatic cleanup/finally where practical; after an abrupt interruption, the responsible session removes its abandoned temporary work when it next resumes.
 Reusable tools and necessary findings belong in their responsible locations instead of being retained here.
 
 Delete only the creator's own completed or abandoned work, not another active session's files.
-No cleanup approval, temporary-file registry or per-file report is required.
 Before cleaning pre-existing temporary content, distinguish unique necessary material from already incorporated copies and disposable tooling.
 Historical mentions do not require retaining a duplicate; preserve the event and actual review scope without promising that an obsolete temporary path remains available.
 
@@ -293,9 +277,7 @@ OS-managed temporary directories, third-party caches, atomic-write siblings, J-l
 They are not alternative root scratch areas and need not be forced into `.tmp/`.
 Temporary contents are neither committed nor copied into the official framework starting repository.
 
-Manuscripts consume mathematical evidence, may change freely and frequently, and retain their own manuscript-review records.
-Mathematical materials outside `mathematics/manuscripts/` do not point to documents or specific internal content in that directory through links, paths, citations, internal numbering or prose explanations of manuscript context.
-Preserve mathematical statements, necessary hypotheses, source conventions and review findings at their authoritative C/U/L or other responsible homes, and cite those formulations.
-Keep manuscript-specific context and review details inside the manuscript project.
-From outside the manuscript directory, only designated fixed entrance-navigation links may lead to the collection or stable project/document entrances; they do not target internal content.
-See the [manuscript reference boundary](writing.md#manuscript-reference-boundary).
+## Manuscript reference boundary
+
+Keep authoritative mathematical evidence independent of mutable writing projects.
+Use the [manuscript-reference rule](writing.md#manuscript-reference-boundary) for document-local cross-references and fixed entrances.

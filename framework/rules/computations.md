@@ -35,7 +35,7 @@ Execution dates, elapsed time, machine identity, invocation counts and empty std
 Fixed R review facts and E authority/stop facts retain their separate responsibilities.
 Keep troubleshooting logs and disposable checkpoints with local output while they are useful.
 Keep continuation state that must survive clearing with the J's retained inputs.
-Do not create a raw-log archive, execution chronology, per-run report, fingerprint gate or substitute receipt.
+Retain the decisive computation facts and the limits that affect reproduction or use.
 Keep live resource limits, failure handling, atomic publication and useful resume interfaces.
 Publish complete output only after its claimed calculation succeeds; failed or incomplete calculations remain truthful.
 
@@ -88,11 +88,12 @@ Do not add placeholders or allocate a new J merely for output storage.
 A shared helper receives the calling J's output location explicitly.
 Genuine cross-J dependencies use an explicitly specified required input or generated path and its prerequisites, without deriving a qualified name, searching alternatives or falling back to another local group.
 Complete declared prerequisite generation within actual execution authority when needed, and report a required file or supported binding that remains unavailable.
-Maintain source programs and their callers; intake preserves native bytes unless an explicitly selected `file_preparations` input supplies permissible adaptation under the responsible author's boundary.
+Maintain source programs and their callers.
+Intake preserves selected native source bytes under the [computation intake rule](intake.md#computation-programs-and-inputs).
 Preserve actual per-file originals and verify relevant behavior or mathematical-method changes.
 Keep meaningful child names for distinct mathematical scopes and distinguish author output from independent verification output.
 Document the commands and prerequisite order to generate the needed files from an empty output directory using the retained inputs.
-Keep the programs and prerequisites in their responsible homes so generation also works without root `tmp/` or `.tmp/`.
+Keep programs and prerequisites at durable responsible homes so generation works after temporary files are cleaned.
 An explicitly identified verification-only command requires the actual input files supplied by retained data or completed prerequisite generation.
 For a temporary cross-J pipeline, name the actual dependency and command order and read generated data from the producing J's output home.
 For durable proof, verification or later-computation use, select the sufficient retained data or generation materials under the [data-retention decision](#retained-data-and-generation-materials), reusing adequate input by exact reference.
@@ -115,7 +116,6 @@ A clone can lack ignored output; report actual missing scope without a substitut
 
 On an authorized request, confirm the current checkout and its exact `mathematics/computations/outputs/` directory.
 An absent directory already satisfies the request, and programs create output directories on use.
-Complete any outstanding [local adaptation](#adapting-outputs-in-an-existing-working-copy) before the first affected clear, including when Git has already brought in the new rules and version metadata.
 Keep the directory intact while a necessary local adaptation remains unresolved.
 Confirm that it is an ordinary directory within that checkout.
 An active reader or writer anywhere under the output directory means the directory is in use.
@@ -123,19 +123,6 @@ Coordinate the affected operations so the directory stays idle until the clear f
 If that condition cannot be established, keep the directory intact and report the concrete blocker.
 Clear it in full using ordinary file operations that leave other paths and link targets intact.
 Once the local condition is established, the clear includes logs, temporary data and disposable checkpoints and requires no retention audit or regeneration.
-
-### Adapting outputs in an existing working copy
-
-When an explicit framework upgrade or ordinary Git integration brings in the clearable-output rule, apply the transition in the receiving working copy using its actual local outputs and responsible J materials.
-Identify affected outputs that serve current consumers, hold necessary continuation state or constitute known fixed evidence.
-A stopped calculation can leave a needed checkpoint in an idle directory.
-Ordinary synchronization suffices when the working copy has no affected dependency.
-
-Preserve each particular object or checkpoint that must remain available in its fixed home, or establish sufficient reconstruction where the dependency permits it.
-Repair the exact consumer references and verify that the retained prerequisites suffice from empty outputs, preserving the actual review object and its checked scope.
-If a needed file is missing, use the [recovery rule](#recovery-of-necessary-fixed-inputs) within actual authority and report any unresolved dependency.
-Apply the current Task/E stops and allowances throughout the adaptation.
-Apply the direct clearing rule on a separate authorized cleanup request.
 
 ### Retained data and generation materials
 
@@ -183,10 +170,10 @@ Repair real consumers, command arguments and necessary current J explanation, re
 Do not require recovery of lost historical bytes, hashes, timestamps, serialization, unknown old scripts or machine environments when the current format and environment satisfy the actual computation and consumer contract.
 When a required particular inspected object cannot be recovered, report the unresolved dependency and retain the actual limits of its review.
 Keep current necessary programs, inputs, commands, mathematical scope, actual result and limits; do not label a new generation as rediscovery of an old execution original.
-No loss history, recovery report, execution-date table, per-recovery version, compatibility copy, permanent address map or archive receipt is required.
 Reuse adequate review when the object, necessary parameters and supporting role are unchanged; changed methods, mathematics or adopted scope retain their real review/version obligations.
 Failed generation or verification, irreconstructible base data, scope mismatch or insufficient resources leaves a concrete unfinished dependency, without replacing a prime, shrinking a range or weakening tolerances to manufacture success.
-Ordinary reads, indexes, cloning, program intake and unrelated maintenance do not implicitly run a computation chain; assigned conformity repair keeps its existing isolated stages, acceptance and authorized cleanup rather than treating reproduction self-check as acceptance.
+Run a computation when the actual task calls for generation or reproduction.
+Handle conformity repairs to computational materials under the [common material handling rule](records.md#material-error-handling).
 
 Disposable logs, checkpoints and atomic-write intermediates use the same J output home and remain distinguishable from complete results.
 A checkpoint does not establish completion, resume a stopped Task or authorize a larger computation.
@@ -205,7 +192,8 @@ The root `.tmp/` is for disposable operational isolation, not a normal calculati
   These examples are inert.
 - [Same-author transfer](intake.md#personal-import) instead uses ordinary receiving local identities after responsible-home selection, without transfer-only source numbers or external registration.
   Carry the necessary program explanations, native files, inputs, parameters and actual computation/reproduction limits, without per-run versions or default J output transfer.
-  Concrete L/J or other cross-kind overlap follows the [subagent comparison rule](records.md#same-author-transfer-and-duplicate-comparison); retain unique deductions and indispensable input facts without treating a finite run as a general proof or renaming a whole output store as input.
+  Apply the [duplicate comparison rule](records.md#same-author-transfer-and-duplicate-comparison) to actual overlap.
+  Retain unique deductions and indispensable inputs, preserving the finite scope of a computation.
 - Group one coherent calculation with its actual programs, inputs, outputs and checks across the two declared homes.
   Use names reflecting actual roles, such as `main.py`, `verify.py`, `helpers.py`, `inputs/` and an authored `record.md` on the program side, with generated `data.json`, `verification.json` or certificate children on the output side.
   Parameter-labelled child data may distinguish mathematical scopes.
@@ -234,10 +222,9 @@ The root `.tmp/` is for disposable operational isolation, not a normal calculati
   Rewrite active references coherently while preserving truthful descriptions of historical execution.
   Use bounded checks of affected interfaces and recorded mathematical outputs; moving a certificate does not require rerunning every historical computation.
 - Verification scripts compare the mathematical payload, including scope-relevant inputs, range, tolerance and normalization.
-  Remove persistent input/program/output fingerprints, saved digest baselines, digest warnings and digest acceptance gates, including historical values and their writers/readers.
   Preserve exact mathematical checks; incidental time/path metadata or raw bytes are not the mathematical target.
-  For a concrete literature-source problem, use adequate reading, reacquisition or direct comparison under the [source-check rule](literature.md#selected-source-checks), without a literature fingerprint or source registry.
-  Necessary temporary byte comparisons, expected-content checks, locks and rollback retain their operation-local purpose.
+  For a concrete literature-source problem, use the [selected source check](literature.md#selected-source-checks).
+  Use temporary byte comparisons for selected inputs when needed, inspect the current destination before editing and preserve unrelated work when recovering from an interrupted write.
 
 ## Evidence and Limits
 
@@ -251,7 +238,8 @@ Floating-point scans, truncated expansions, and random trials are observations u
 
 Use checks relevant to the mathematical property: known identities, small exact cases, an independent calculation, or justified error bounds.
 Preserve counterexamples and discrepancies with their parameter settings.
-Reviews of computations supporting a project argument belong in [proof audits](../../mathematics/audits/reviews); the [Claim index](../../mathematics/claims/index.md) links the applicable review evidence.
+Reviews of computations supporting a project argument belong in [proof audits](../../mathematics/audits/reviews/readme.md).
+The [Claim index](../../mathematics/claims/index.md) links the applicable review evidence.
 Consequential outcomes belong in the responsible Task, Claim or route; the stable mathematics entrance carries no progress narrative.
 
 <a id="counterexample-validation"></a>

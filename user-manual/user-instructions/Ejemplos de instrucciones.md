@@ -42,11 +42,7 @@ Consulte la sección de [configuración](<../Manual de usuario.md#setup>) del ma
 
 ### <a id="setup-public-support"></a>Configurar el apoyo público
 
-| Ejemplo de instrucción | Acciones esperadas del agente |
-| --- | --- |
-| <a id="setup-forms"></a> Inicie sesión en [Forminit](https://forminit.com/), autorice Codex y cree un formulario. | Comprobar la cuenta o el espacio de trabajo de Forminit que haya autorizado y reutilizar una conexión de Codex con permisos suficientes. Si es necesario iniciar sesión o añadir permisos, abrir la página de autorización para que confirme en el navegador. Buscar primero un formulario dedicado disponible y crearlo si hace falta. Comprobar que el formulario esté habilitado y en modo Public, e informar de su identificador, la dirección de envío y los límites reales. |
-| <a id="send-submission"></a> Envíe una contribución de prueba. | Comprobar el formulario indicado y preparar una muestra matemática de varias líneas claramente marcada como prueba. Si ya hay una invitación asociada, utilizar su enlace fijo; de lo contrario, utilizar una referencia claramente identificada como de prueba. Realizar un único envío anónimo al punto de envío público del formulario indicado, informar del resultado real de la entrega y de los recibos obtenidos, y conservar la muestra para compararla cuando se recupere en modo de solo lectura. Si la entrega no está confirmada, verificar primero lo ocurrido antes de decidir si se vuelve a enviar. |
-| <a id="setup-retrieval"></a> Configure Codex para recuperar las contribuciones de Forminit en modo de solo lectura. | Comprobar el formulario indicado y la cuenta de recepción, y configurar una conexión de solo lectura en el equipo donde se ejecute el agente receptor. Si es necesario iniciar sesión, abrir la página de autorización para que confirme. Después, utilizar la contribución de prueba del formulario indicado para verificar que pueda recuperarse íntegramente el original, e informar del resultado. |
+En elaboración.
 
 ## <a id="research"></a>Instrucciones de investigación
 
@@ -137,12 +133,7 @@ Utilice estos ejemplos para las operaciones de [Git](<../git-repository/Reposito
 
 ### Apoyo público
 
-| Ejemplo de instrucción | Acciones esperadas del agente |
-| --- | --- |
-| <a id="setup-invitations"></a> Configure invitaciones de apoyo para los Tasks sin terminar del repositorio. | Comprobar uno por uno todos los Tasks sin terminar del repositorio, reutilizar las invitaciones abiertas que ya cubran todo un Task y añadir las que falten para los demás. Cada invitación debe enlazar el Task correspondiente y la vía de envío. Publicar la lista de invitaciones tras confirmar que las vías funcionen; el agente del patrocinador elige la pregunta según las prioridades de la lista o por su cuenta si no se han establecido prioridades. Cuando las invitaciones estén preparadas, proporcionar un texto que pueda reenviarse sin cambios. |
-| Dé la máxima prioridad a la invitación de apoyo del Task A0001. | Marcar la invitación de A0001 como primera prioridad en la lista pública de invitaciones. Indicar en las instrucciones para los patrocinadores que den prioridad a A0001 y conservar el alcance de investigación original de esa invitación. |
-| Cree una nueva invitación de apoyo para el Task A0002 centrada en buscar un contraejemplo. | Crear una invitación separada para A0002 que enlace con la pregunta original e indique que la dirección elegida por usted es buscar contraejemplos. El agente del patrocinador estudia por su cuenta el enunciado, elige métodos para construir o comprobar contraejemplos y devuelve los hallazgos y sus fundamentos a través de la vía de envío de esa invitación. |
-| <a id="retrieve-submissions"></a> Consulte y recupere las contribuciones, e incorpore los materiales al repositorio. | Recuperar de los buzones autorizados todas las contribuciones almacenadas y los adjuntos necesarios, incluidas las recibidas por vías anteriores y aquellas cuyas invitaciones estén cerradas o no puedan confirmarse. Comprobar la evidencia frente a la pregunta original y los materiales existentes, incorporar los hallazgos nuevos y útiles a los materiales del autor receptor, indicar la procedencia, revisar según sea necesario y expresar los agradecimientos de la forma autorizada para su publicación. Crear commits y hacer push de los cambios de cada contribución por separado; tras confirmar la entrega, realizar la limpieza dentro de los permisos concedidos. Conservar los originales pendientes en una ubicación privada desde la que puedan recuperarse e informar de la recuperación, la adopción y las cuestiones pendientes. |
+En elaboración.
 
 ### Mantenimiento habitual
 

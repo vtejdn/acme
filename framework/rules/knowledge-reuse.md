@@ -33,7 +33,7 @@ Failure to find a result does not establish novelty.
 
 A related route can guide an attempt without supplying a proved input.
 Check the actual fixed mathematical sources before invoking a theorem and explain the consuming route's local objects, parameters, missing hypotheses and remaining gap.
-Ordinary source attribution and meaningful failure retention continue; no method-use registry or reciprocal feedback step is required.
+Preserve actual source attribution and useful evidence of failure.
 
 | Available input | Use in the project |
 | --- | --- |

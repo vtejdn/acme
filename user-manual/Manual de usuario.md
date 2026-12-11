@@ -280,26 +280,13 @@ En elaboración.
 
 ## Apoyo público
 
-Los repositorios públicos de investigación pueden publicar invitaciones para que los patrocinadores participen en la investigación con sus propios [agentes](#notion-agent).
-Los patrocinadores pueden pasar el texto de la invitación a su agente para que, en su entorno de trabajo existente, utilice los materiales públicos del repositorio, investigue dentro del alcance de la invitación y envíe resultados o hallazgos parciales por la vía indicada.
-
-1. Prepare un buzón de recepción.
-   Puede utilizar un formulario de terceros o un servicio de recepción alojado por usted.
-   Consulte los ejemplos de [configuración del apoyo público](<user-instructions/Ejemplos de instrucciones.md#setup-public-support>).
-2. Pruebe el envío y la recuperación de las contribuciones.
-   [Envíe una contribución de prueba](<user-instructions/Ejemplos de instrucciones.md#send-submission>) y confirme que el agente encargado de la recepción puede recuperar íntegramente el texto.
-3. Prepare invitaciones que se puedan reenviar.
-   Una vez superada la prueba, pida al agente que configure invitaciones para los Tasks y proporcione un texto listo para reenviar; consulte los ejemplos de [configuración de invitaciones de apoyo](<user-instructions/Ejemplos de instrucciones.md#setup-invitations>).
-
-Una vez activado el apoyo público, el agente encargado de la recepción recogerá también las contribuciones al comprobar las actualizaciones remotas, por ejemplo, al comenzar o reanudar el trabajo o al preparar un push.
-También puede pedir directamente al agente que [recupere y organice las contribuciones](<user-instructions/Ejemplos de instrucciones.md#retrieve-submissions>).
-El agente comprueba el contenido matemático y la evidencia de las contribuciones, incorpora los resultados adoptados a los materiales de investigación del autor receptor, indica la procedencia y expresa los agradecimientos conforme a lo acordado.
+En elaboración.
 
 ## Información útil
 
 ### Versión del marco
 
-La versión actual del marco es 0.13.1.
+La versión actual del marco es 0.14.0.
 
 Cuando las comprobaciones automáticas estén activadas y se permita el acceso a la red,
 el [agente](#notion-agent) comprobará al comenzar el trabajo si hay una versión más reciente del [marco ACME oficial](https://github.com/vtejdn/acme), como máximo una vez por día UTC.

@@ -8,7 +8,7 @@ Use the [agent/tool responsibility](workflow.md#agent-and-tool-responsibilities)
 Optional structural checks and ordinary diffs do not make those judgments.
 Important independently reusable propositions and substantial complete arguments belong in adequate C materials; L retains exploration, comparison, synthesis, meaningful failure and unresolved directions.
 Formal project review findings belong in R for every actual agent relationship; ordinary checks needed within an argument or discussion need no separate R.
-Decide ownership from actual content and use, without a proof-length threshold, title classifier or automatic extraction.
+Decide ownership from actual content and use.
 
 <a id="substantive-mathematical-operations"></a>
 ## Which Mathematical Operations Must Be Recorded
@@ -26,7 +26,7 @@ Use the following cases to determine the responsible record, not as a requiremen
 | Create an alternative proof, assemble a proof, select a new current version, revert or abandon that selection | Actual proof/version artifact or exact failed step; old/new version map, reason, review scope and outcome, preserving an unaffected earlier proof |
 | Change substantive proof inputs or their required interfaces | The input and version used, the exact conclusion needed, hypothesis matching, replaced or unresolved obligations, and downstream effects; source review stays in its source audit |
 | Establish a useful reduction, proof mechanism, boundary case, obstruction or failed implication | Precise scope, decisive reasoning/evidence, consequence for the claim or route, and remaining obligation; an exploratory finding need not immediately receive a Claim ID |
-| Preserve a consequential defect, counterexample or substantive new validity finding | The challenged implication, affected scope, decisive evidence and remaining obligation at an adequate responsible home; an unverified objection stays a doubt, and pure repair alone requires no ledger entry |
+| Preserve a consequential defect, counterexample or substantive new validity finding | The challenged implication, affected scope, decisive evidence and remaining obligation at an adequate responsible home; an unverified objection stays a doubt, and record unique consequential mathematical findings |
 
 Ordinary use of an existing lemma in a new proof is recorded in that proof's dependency list; it needs no additional operation log unless the mathematical structure or an existing dependency interface is substantively changed.
 A review finding or an attempt already recorded adequately in its responsible claim, audit or exploration section does not need a duplicate narrative.
@@ -54,7 +54,7 @@ A record of an operation is not approval to perform it, and ordinary record keep
 Organize a research-operation record by its mathematical question, exploration mechanism, comparison, synthesis or useful failure.
 Retain necessary findings, mathematical before/after differences, version and consumer relations, adoption reasons and unresolved consequences at their responsible homes, linking adequate existing evidence.
 No separate dated-history section or entry for each work round is required.
-Actual new decisions, reversals or research-scope changes keep their genuine dates and effects; pure logical repair follows the [in-place boundary](records.md#in-place-maintenance-and-logical-repair) without a compulsory dated correction stream or misrepresenting earlier conclusions.
+Date genuine decisions and use the [fixed-version repair rule](records.md#in-place-maintenance-and-logical-repair) for changed arguments, preserving earlier evidence at its scope.
 Routine implementation edits need no separate narrative.
 Preserve unsuccessful reorganizations when they reveal a mathematical obstruction or explain why the old proof remains selected.
 
@@ -71,8 +71,9 @@ This may be a compact section in the existing responsible record.
 Use the questions below as a content guide, not a mandatory standalone form for each calculation; omit inapplicable fields and retain the uncertainty where the target is still developing.
 
 Use fixed `Author_L_F0001_v1.md` materials in mathematics/ledger/ for substantive attempts and preserved assessments, with the actual research line and dates in the body.
-Create one through ordinary authorized authoring or the optional `material.py create --kind L --line F --file note.md` writer; necessary research variants follow the [topic-family/version boundary](records.md#mathematical-topic-families-and-necessary-versions), while pure repair may remain in place.
-Either path maintains the existing material_next bound and necessary short-lock and exclusive-publication protections for fixed-family allocation under the [allocation rule](identity.md#allocation-and-concurrency).
+Reserve its family number and write the actual note.
+Version substantive changes under the [fixed-version repair rule](records.md#in-place-maintenance-and-logical-repair).
+Maintain the existing material_next bound and necessary short-lock and exclusive-publication protections for fixed-family allocation under the [allocation rule](identity.md#allocation-and-concurrency).
 All L materials, including source-specific reading supplements and cross-source syntheses, use this location and the same author/line L sequence.
 Link the relevant source-audit home when applicable; source-local U records retain their own identities and inspection scope.
 Dates identify actual findings, decisions, checks or necessary order; they do not require a continuing session, operation or result stream.
@@ -83,7 +84,6 @@ Retain a particular witness, certificate or input when it is necessary to reprod
 Keep needed historical inspection facts in a concise summary under the [computation rule](computations.md), separate from outputs and logs; a long J report may be condensed around those facts and its useful mathematics.
 Apply the [common content and maintenance boundary](records.md#substantive-material-retention): valid J edits and coherent output cleanup add no generic change reminder, acknowledgment or summary preservation gate; the agent retains needed facts and inspects relevant changes.
 Separately fixed mathematical reports and dated proof reviews keep their conclusions and actual scope.
-No per-run version, archive, fingerprint gate or classification registry is required.
 Record failed or incomplete runs truthfully, and publish canonical output only after the claimed calculation completes.
 
 An attempt record should answer:
@@ -96,7 +96,7 @@ An attempt record should answer:
 
 Move Claim arguments into their responsible fixed C materials and link them from the relevant mathematical discussion.
 Do not keep independent, diverging copies of a proof in a session log and a module.
-During [same-author transfer](intake.md#personal-import), suspected L overlap with C, R, J or another kind follows [subagent comparison and responsible-home selection](records.md#same-author-transfer-and-duplicate-comparison), preserving unique exploration, useful failures, analysis and actual limits before trimming duplication.
+During [same-author transfer](intake.md#personal-import), suspected L overlap with C, R, J or another kind follows [duplicate comparison and responsible-home selection](records.md#same-author-transfer-and-duplicate-comparison), preserving unique exploration, useful failures, analysis and actual limits before trimming duplication.
 Preserved original complete proofs and explicitly distinguished new versions follow the [proof-version rules](claims.md#proof-versions); their different historical or current roles must be visible.
 
 When a literature search materially affects an attempt, route, or novelty assessment, include a compact account using the [search evidence fields](literature-search.md#search-evidence): the question and trigger, date and search scope, decisive sources and findings, remaining uncertainty, and reason for stopping or expanding.
@@ -118,7 +118,8 @@ Keep all formal project-review findings in fixed R under `mathematics/audits/rev
 L does not carry a Claim argument; link the actual fixed C reasoning.
 An independent finding cannot be relabeled merely to keep it in L.
 
-When correcting a Claim, repair what can be repaired and check the actual changed reasoning, dependencies and consumers under the [repair rule](records.md#in-place-maintenance-and-logical-repair), without a new version or ledger entry merely because it was wrong.
+Use the next physical version for a substantive repair to a Claim under the [repair rule](records.md#in-place-maintenance-and-logical-repair).
+Check affected reasoning, dependencies and consumers.
 If repair is unavailable, retain truthful unresolved use or sufficient alternative support; preserve failed reasoning only when it has real mathematical or evidentiary value, reusing adequate C/R/J/L instead of a failure archive.
 Statement variants within one core topic use appropriate necessary versions rather than automatically receiving a new family; actual assessment changes keep their real decision and review obligations.
 Strategy changes should cite the evidence that caused them.
@@ -132,17 +133,19 @@ A template is neither authorization nor a completed record.
 
 For draft retirement, apply the [common content decision](records.md#substantive-material-retention) first: already fixed mathematics needs no new L or other successor for leftover setup, and genuinely continuing work remains.
 Update actual consumers before removing redundant content, with the kind-specific duties intact.
-In a personal transfer, complete family collection precedes duplicate reduction; a subagent compares concrete D/fixed-material overlap, and continuing or unresolved work remains even when completed portions are already adequately fixed.
+In a personal transfer, collect the selected family before reducing duplicates.
+The main agent can directly compare straightforward overlap between D and fixed material under the [same-author comparison rule](records.md#same-author-transfer-and-duplicate-comparison).
+Keep continuing or unresolved work even when completed portions are already adequately fixed.
 
-Keep unbound continuing mathematics in `mathematics/drafts/` using canonical rolling `Author_D_F0001.md` identities with the chosen line, through ordinary authorized authoring or the optional `material.py create --kind D --line F --file draft.md` writer.
-Both paths use exclusive creation at an available reusable D address, without a fixed-family counter, per-edit versions or a registry.
+Keep unbound continuing mathematics under `mathematics/drafts/` in a canonical rolling `Author_D_F0001.md` address on the chosen line.
+Use exclusive creation at an available D address under the draft rule.
 Fixed support and acceptance evidence must first be promoted to their permanent homes.
 Move actual Markdown links, manuscript source maps, program inputs and substantive prose dependencies to the responsible fixed home before removing a completed draft.
 Substantial Claim statements and arguments go to C, formal project reviews to R, exploration and ordinary in-discussion checks to L, source inspection to U and programs to J.
 A retired D address may be reused without inheriting earlier scope or authority; preserve continuing work and needed programs/data.
 Already fixed material never becomes freely editable by moving it into drafts.
 
-For delegated [Preparation](workflow.md#records-review-and-handoff), place concise ordinary prose after the Draft's identity header and before its research body, explaining useful results or methods, decisive conditions and limits, and actual remaining gaps.
+For delegated [Preparation](workflow.md#research-preparation), place concise ordinary prose after the Draft's identity header and before its research body, explaining useful results or methods, decisive conditions and limits, and actual remaining gaps.
 Put direct original-material locators beside the relevant judgments, using actual fixed material versions and anchors or source editions with theorem, section or page references as appropriate.
 Link adequate detailed materials and retain necessary new analysis in the Draft body or another responsible home, with the existing source and content-retention duties intact.
 Concrete unresolved literature work needing later handling in D or Preparation uses the [common maintenance entrance](records.md#pending-literature-work); keep necessary mathematical context, source facts and use limits in the Draft without leaving it as the only follow-up home.

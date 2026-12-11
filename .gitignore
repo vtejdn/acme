@@ -1,9 +1,8 @@
 /.tmp/
-/.generated/
+/.agents/
 /execution/
 /.vscode/
 /.codex/
-/.pytest_cache/
 /.venv/
 /repository/.lock
 /repository/framework-update-check.json
@@ -19,6 +18,3 @@ __pycache__/
 /mathematics/literature/**/*.pdf
 
 # Manuscript and presentation outputs use collection-local .gitignore rules.
-
-# Machine-local Windows cache artifacts.
-/%SystemDrive%/

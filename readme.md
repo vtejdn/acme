@@ -32,4 +32,4 @@ The [material format](framework/material-format.md) defines declarations and inp
 The [script documentation](scripts/readme.md) describes optional tools and their effects.
 The installed framework version is recorded in [framework/version.json](framework/version.json).
 
-Use [personal import](framework/rules/intake.md#personal-import) to transfer your own selected material and [external intake](framework/rules/intake.md#scope-and-routing) to receive other authors' selected mathematical material from a different research repository.
+Use [public same-human reuse](framework/rules/intake.md#public-same-human-reuse) for eligible materials from a fixed public commit, [personal import](framework/rules/intake.md#personal-import) for explicitly selected personal transfers and [external intake](framework/rules/intake.md#scope-and-routing) for other authors' selected mathematics.

@@ -280,26 +280,13 @@ En cours de rédaction.
 
 ## Soutien du public
 
-Les dépôts de recherche publics peuvent publier des invitations à contribuer pour que des sponsors participent à la recherche avec leurs propres [agents](#notion-agent).
-Les sponsors peuvent transmettre le texte d’une invitation à leur agent, qui utilise les documents publics du dépôt dans son environnement de travail existant, mène la recherche dans le périmètre de l’invitation et transmet les résultats ou les constats intermédiaires par le point de soumission indiqué.
-
-1. Préparez une boîte de réception.
-   Vous pouvez utiliser un formulaire tiers ou un service de réception auto-hébergé.
-   Voir les exemples [Configurer le soutien du public](<user-instructions/Exemples de consignes.md#setup-public-support>).
-2. Testez l’envoi et la récupération des contributions.
-   [Envoyez une contribution de test](<user-instructions/Exemples de consignes.md#send-submission>) et confirmez que l’agent chargé de la réception peut en récupérer le texte intégral.
-3. Préparez des invitations à transmettre.
-   Une fois le test réussi, demandez à l’agent de préparer des invitations pour les Tasks et de fournir un texte à transmettre tel quel ; voir l’exemple [Préparer des invitations à contribuer](<user-instructions/Exemples de consignes.md#setup-invitations>).
-
-Lorsque le soutien du public est activé, l’agent chargé de la réception relève aussi les contributions lors des vérifications des mises à jour distantes, par exemple au début du travail, à sa reprise ou avant un push.
-Vous pouvez aussi demander directement à l’agent de [récupérer et organiser les contributions](<user-instructions/Exemples de consignes.md#retrieve-submissions>).
-L’agent vérifie le contenu mathématique des contributions et les éléments qui l’étayent, intègre les résultats retenus aux documents de recherche dont l’auteur destinataire est responsable, indique leur provenance et formule des remerciements selon les modalités convenues.
+En cours de rédaction.
 
 ## Informations utiles
 
 ### Version du cadre
 
-La version actuelle du cadre est 0.13.1.
+La version actuelle du cadre est 0.14.0.
 
 Lorsque les vérifications automatiques sont activées et que l’accès au réseau est autorisé,
 l’[agent](#notion-agent) vérifie au début du travail, au plus une fois par jour UTC, si une nouvelle version du [cadre ACME officiel](https://github.com/vtejdn/acme) est disponible.

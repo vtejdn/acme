@@ -280,26 +280,13 @@ In Arbeit.
 
 ## Öffentliche Unterstützung
 
-Öffentliche Forschungsrepositorys können Einladungen zur Unterstützung veröffentlichen, damit Unterstützer mit ihren eigenen [Agenten](#notion-agent) an der Forschung mitwirken.
-Unterstützer können den Einladungstext ihrem Agenten übergeben; dieser verwendet in seiner bestehenden Arbeitsumgebung die öffentlichen Materialien des Repositorys, forscht im Rahmen der Einladung und reicht Ergebnisse oder Zwischenerkenntnisse über den angegebenen Einreichungskanal ein.
-
-1. Bereiten Sie ein Postfach vor.
-   Sie können ein Formular eines Drittanbieters oder einen selbst gehosteten Empfangsdienst verwenden.
-   Siehe die Beispiele [Öffentliche Unterstützung einrichten](user-instructions/Anweisungsbeispiele.md#setup-public-support).
-2. Testen Sie Einreichung und Abruf.
-   [Senden Sie einen Testbeitrag](user-instructions/Anweisungsbeispiele.md#send-submission) und bestätigen Sie, dass der für den Empfang zuständige Agent den vollständigen Text abrufen kann.
-3. Richten Sie weiterleitbare Einladungen ein.
-   Bitten Sie den Agenten nach erfolgreichem Test, Einladungen für Tasks einzurichten und einen unverändert weiterleitbaren Text bereitzustellen; siehe das Beispiel [Einladungen zur Unterstützung einrichten](user-instructions/Anweisungsbeispiele.md#setup-invitations).
-
-Nach der Aktivierung öffentlicher Unterstützung ruft der für den Empfang zuständige Agent bei der Prüfung auf Aktualisierungen im entfernten Repository auch eingegangene Beiträge ab, etwa zu Arbeitsbeginn, bei der Wiederaufnahme oder zur Vorbereitung eines Pushs.
-Sie können den Agenten auch direkt bitten, [eingegangene Beiträge abzurufen und aufzubereiten](user-instructions/Anweisungsbeispiele.md#retrieve-submissions).
-Der Agent prüft den mathematischen Inhalt und die Belege der Beiträge, arbeitet die übernommenen Ergebnisse in die Forschungsmaterialien des empfangenden Autors ein, nennt die Herkunft und nimmt eine Danksagung in der vereinbarten Form auf.
+In Arbeit.
 
 ## Nützliche Informationen
 
 ### Version des Rahmenwerks
 
-Die aktuelle Version des Rahmenwerks ist 0.13.1.
+Die aktuelle Version des Rahmenwerks ist 0.14.0.
 
 Wenn automatische Prüfungen aktiviert sind und Netzwerkzugriff erlaubt ist,
 prüft der [Agent](#notion-agent) zu Arbeitsbeginn höchstens einmal pro UTC-Tag, ob eine neuere Version des [offiziellen ACME-Rahmenwerks](https://github.com/vtejdn/acme) verfügbar ist.

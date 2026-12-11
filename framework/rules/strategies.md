@@ -29,7 +29,7 @@ Under the [collaboration rule for locator repairs](identity.md#collaboration-mai
 Keep the existing S, its author, provenance, evidence, route decisions, Task associations and actual reviews, and repair affected downstream references under that rule.
 A change to the mathematical input or the scope of adoption or review follows the responsible author's applicable revision, adoption and review rules.
 Publish a substantive contribution under its responsible human's own material identity with exact links, and apply the actual conflict procedure when needed.
-For a contribution from a public sponsor, apply the same ownership boundary to the receiving author's [adoption and successor strategy](public-support.md#review-adopt-and-deliver).
+For a contribution from a public sponsor, apply the same ownership boundary to the project agent's [strategy review and adoption](public-support.md#review-adopt-and-deliver).
 When deriving a local successor from a public source material, record the precise source revision or identifiable formulation and the obligations actually carried in the local successor.
 Do not change the source route's disposition, priority or history.
 A public source material is not writable for local feedback solely because its author key matches the operator.
@@ -78,7 +78,7 @@ Its value is one Markdown link to the exact writable local S and an existing sta
 Omit the row for a root; do not use an empty placeholder or root flag.
 Self-parenting, duplicate rows, cycles, another material kind and unresolved or ambiguous local identities are invalid.
 Examples in literal or excluded regions are not declarations.
-Reverse children and Task entrances are derived from the child declarations, not a separate manual registry.
+Derive reverse children and Task entrances from the child declarations.
 
 The parent is current organization; a predecessor is historical lineage.
 A historical split or matching title, Task, line or serial does not establish a parent.
@@ -104,7 +104,8 @@ Public source references remain explicit repository/revision/path locators; malf
 ## Identifiers and Files
 
 - Choose and author the rolling S under the [agent/tool responsibility](workflow.md#agent-and-tool-responsibilities).
-  The optional `material.py create --kind S --line F --file route.md` writer, or `--task PATH` inheriting only an actual Task's letter, allocates an independent author/origin/S/line numeric sequence, growing from F9999 to F10000.
+  Reserve a number in the author’s independent S sequence for the chosen line.
+  A Task-derived route uses that Task’s line letter.
   No global counter or index reservation owns allocation.
   Preserve the original author and never recycle an allocated identity.
 - Local routes use `Author_S_F0001.md`; public source Strategies retain their original repository, fixed revision, path and anchor in the reference.
@@ -129,7 +130,7 @@ At a consequential split or redirection record the date at its available precisi
 A predecessor is not the previous edit of the same S and does not assert that its current rolling body equals the earlier formulation.
 Preserve a cited historical location; if the actual formulation is unavailable, state that limitation.
 A concise account of the necessary formulation, reason and inherited obligations with precise evidence links normally suffices.
-Use an available Git revision or captured evidence when exact earlier bytes are needed; ordinary maintenance needs no snapshot, hash, receipt or per-edit archive.
+Use an available Git revision or captured evidence when exact earlier bytes are needed.
 Mathematical reliance cites fixed arguments with their actual hypotheses, not a rolling predecessor as proof support.
 
 Ordinary edits require no hash registration or separate maintenance report.

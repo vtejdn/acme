@@ -1,7 +1,7 @@
 # Claim Records and Proof Versions
 
 Choose the statement, responsible home, substantive revision and applicable review from actual mathematics under the [agent/tool responsibility](workflow.md#agent-and-tool-responsibilities).
-Optional writers/checks handle supplied fields and locators; they do not decide mathematical sameness or completeness.
+Edit the Claim and its decisions directly and use [check.py](../../scripts/readme.md#check-selected-files) for the applicable structural checks.
 
 <a id="record-kinds"></a>
 ## Ledger Record Kinds and Ownership
@@ -18,7 +18,7 @@ Optional writers/checks handle supplied fields and locators; they do not decide 
 Record kind describes function, separately from a Claim's ordinary human-specified use or display label.
 A material may contain clearly named sections with related functions.
 Its path/header identifies authorship and its main heading names the mathematics.
-Preserve actual dates, goal/Claim links and the location owning the selected assessment; do not create a side registry merely to classify text.
+Preserve actual dates, goal and Claim links, and the responsibility for the selected assessment.
 
 Use the numbered material paths in the [material format](../material-format.md), with physical `_vN` for fixed C/L and working paths for rolling D.
 Retire D only after retaining its useful content in the responsible fixed home and moving actual consumers; its address may then be reused without inheriting earlier scope or authority.
@@ -46,15 +46,15 @@ A completed proof, review or initial decision is not a registration prerequisite
 Once registered, the ordinary material, dependency and version rules apply; exploratory use does not permit silent changes to fixed mathematical decisions or support.
 
 - Complete the exact statement and actual author header before registering the Claim; no initial open decision, date or proof is fabricated for registration.
-  The optional `python scripts/material.py create --kind C --line F --file claim.md` writer, or `--task PATH` inheriting only a selected Task's line, allocates the next author/origin/C/line number and returns its canonical path.
+  Reserve the next author/origin/C/line number under the [allocation rule](identity.md#allocation-and-concurrency), then write the Claim at its canonical path.
 - Keep the statement, decision history and Current assessment in that C family.
   C/T JSON records and snapshots are not created.
   Derive navigation from those choices when the view is needed.
   Identity is independent of theorem numbering, priority and route.
 - Coordinate concurrent allocation and preserve all allocated identities, including refuted/historical Claims.
-  The optional writer provides exclusive allocation; examples reserve no numbers.
+  Use the allocator for a fresh reservation.
 - Follow the [core-topic family and necessary-version boundary](records.md#mathematical-topic-families-and-necessary-versions) for statement variants, retaining a suitable family within the same mathematical question.
-  Pure logical repair may remain in place under the [repair boundary](records.md#in-place-maintenance-and-logical-repair); preserve necessary mathematical/evidence facts and actual consumers without a compulsory correction history.
+  Use the [fixed-version repair rule](records.md#in-place-maintenance-and-logical-repair) and retain necessary evidence and actual consumer bindings.
 - Task and route paths use their separate T and S counters.
   Source units use author-owned rolling files such as Miy22/Alice_U001.md, with precise source edition, locators and applicability at the actual consumer.
   Definitions retain their own rules and do not automatically become Claims.
@@ -74,12 +74,10 @@ Add, change or remove a label through ordinary bounded edits, preserving the aut
 Keep Current assessment and its decision history unchanged; label maintenance creates no new decision, date, mathematical version, review or acquisition.
 Do not read or obtain proof/review evidence solely for a label edit, compare assessments to certify maintenance or require a Claim-wide check.
 Repair only actual affected direct references and inspect the changed text; genuine mathematical, input or assessment changes retain their existing revision and review obligations.
-No role writer, exemption predicate, label provenance record or mirrored navigation column is used.
 
 When a selected maintainable material still uses a decision role field, express its needed label as ordinary text under actual authority and remove that unsupported field without inventing an assessment or rewriting fixed sources.
 Preserve genuine status, date precision, decision anchors, exact relations and scope.
 Existing-decision reselection is a separate action under the [decision rule](records.md#existing-and-newly-made-mathematical-decisions), retaining its genuine evidence without a new adoption or retrospective bindings.
-This cleanup requires no bulk conversion or old-label reader.
 
 <a id="separate-assessment-fields"></a>
 ## Mathematical Assessment and Review Findings
@@ -120,12 +118,7 @@ A statement and argument may share a file only when the argument is explicitly s
 An open Claim can retain partial work or a formulation review without implying a completed proof.
 Intake preserves this distinction instead of fabricating support.
 
-Current local C decisions have no aggregate `review-status` field or inferred review grade.
-Each selected R finding owns its actual `self-reviewed`, `independently reviewed` or genuinely unestablished historical/source `unknown` relationship, exact reviewed inputs, scope, findings and limits.
-An absent declaration differs from an explicit unknown relationship; no selected review means only that this decision selects no review evidence.
-An unfinished check or negative finding remains at its responsible account, independently of the reviewer's relationship.
-Describe the actual agent arrangement, inputs and checked scope under the [review rules](proof-audits.md#review-arrangements); isolated development context is required for an actual independent relationship, while truthful self-review requires no isolation or new agent.
-Human authorship or advice is not a framework review, and R placement alone establishes no independence.
+Select the exact R evidence applicable to the Claim's statement and argument under the [finding-level review rule](proof-audits.md#finding-level-review-relationships).
 
 Use `proved` only with a completed self-review or independent review and no unresolved mathematical dependency.
 A review can correctly find an unresolved premise, incomplete argument or refutation; its relationship label supplies no mathematical promotion.
@@ -142,8 +135,6 @@ The descriptive label `Checked proof` corresponds to `proved` with recorded revi
 `Source-verified result` records source inspection and is managed at the source-unit level, without implying an independently checked source proof.
 
 Retain necessary past assessment wording and gaps as ordinary historical/source facts; all machine decisions use the same three current states and supported fields, with no historical-reading exception.
-Removing only that field from a current local decision is routine maintenance when the mathematical assessment and all selected relations/scopes stay unchanged; preserve any necessary factual objection or limitation at its actual home first.
-No new mathematical version, administrative decision or retrospective binding is needed solely for that removal.
 When an open conjecture is refuted, retain its original fixed statement and refuted result instead of replacing it with a negation or weaker conjecture.
 
 ## Dependencies and Corrections
@@ -182,12 +173,13 @@ The recorded boundaries of accepted external theorems need not be expanded into 
 When an input changes or fails, identify necessary direct and indirect consumers of the actual selected fixed version and use, and inspect the affected implications.
 Describe the exact failed or changed input, affected scope, applicable evidence and unresolved obligations in the existing consumer, argument or review finding, without a persistent invalidation graph or duplicate account.
 A newer available input version does not replace a consumer's selected older fixed input; reuse unaffected evidence only within its actual applicable scope.
-Pending reinspection is ordinary explanation of specific unfinished work, not an aggregate C/T `review-status`, correction flag or new assessment state; each R finding retains its actual relationship, findings, inputs and review limits.
+Record the specific pending reinspection and preserve each R finding at its actual relationship and scope.
 Retain `proved` only if a recorded unaffected or adequately reviewed repaired argument still supports it; otherwise select open or refuted according to the actual exact statement and evidence.
 Do not mechanically equate failure of one proof with falsity of its conclusion.
 
 Update the responsible argument/review evidence first, then the affected material decisions, selections and dependencies, with actual Task/route consequences.
-Research variants needing distinct retention follow the common version boundary; pure logical repair may stay in place with necessary actual review, while genuine unchanged-mathematics choices append a decision.
+Use the next physical version for substantive repair and apply the [review rules](proof-audits.md#corrections-and-reopening).
+Genuine unchanged-mathematics choices use a decision.
 Substantive changes to a completed Task's contract, selected support or dependencies follow its [existing reopening or new-completion rules](tasks.md#task-records); an unresolved check alone selects no blocked state and changes no [effective E conditions](tasks.md#execution-boundary).
 Check affected material/relationships and derive needed [Claim](../../mathematics/claims/index.md), Task or strategy navigation, optionally using `scripts/render-research-navigation.py` after the relevant batch settles.
 Never change status by editing a generated row.
@@ -219,7 +211,6 @@ Preserve historical designations, original proofs and reviews at their actual sc
 Main-theorem designation and changes to the assigned objective require their actual human authorization.
 Use existing applicable instructions; ask only for uncovered scope, with a concrete proposal.
 Internal extraction does not itself select a manuscript's main theorem.
-No separate approval registry or per-Claim report is required.
 
 For reuse, give a concise usable conclusion, hypotheses and material limitations in the Claim summary and link the Claim from its consuming argument or route.
 Consult existing navigation and targeted searches before repeating an argument.
@@ -236,7 +227,6 @@ Link both versions from the authoritative claim record.
 These proof labels are local to the claim and are not new Claim IDs or mathematical-status values.
 
 For a genuinely distinct research variant or proof approach needing separate retention, use an appropriate physical version within the [core mathematical topic](records.md#mathematical-topic-families-and-necessary-versions), preserving necessary arguments, dependencies and evidence scope.
-Pure logical repair may maintain current or older C in place under the [repair rule](records.md#in-place-maintenance-and-logical-repair), without weakening the intended statement or claiming old review covers changed reasoning.
 Keep meaningful failed and alternative versions available even without a current consumer.
 Meaning-preserving maintenance follows the separate in-place rule; byte changes alone do not create a new review obligation.
 For [same-author transfer](intake.md#task-and-manuscript-collection), first collect all extant selected-family versions and their actual inputs, then apply the [concrete duplicate-comparison rule](records.md#same-author-transfer-and-duplicate-comparison) before reducing any repeated content.
@@ -267,11 +257,8 @@ Explain adequate verified background or independent support in the consumer's ex
 
 ## Revised proofs and review continuity
 
-A complete revised proof with resolved dependencies and an adequate actual agent self-review may support `proved`, with that finding's relationship recorded in R.
-Maintain the actual repaired argument or necessary research version and exact finding bindings under the common repair/version boundary; an old independent review does not transfer to changed inputs.
-Changing a review label alone supplies no independent inspection.
-Later independent adoption selects the actual separately organized finding without requiring another mathematical version merely for that review.
-Key proof points and the full logical chain after Task completion require separately organized independent review through the existing Task workflow; this is not a per-Claim approval gate.
+A substantively repaired argument uses its next physical version and applicable R for the exact repaired input.
+Use the [review continuity rule](proof-audits.md#corrections-and-reopening) and [independent review obligations](proof-audits.md#independent-review-obligations) for changed proofs, uncovered uses and key Task steps.
 
 ## Claim navigation
 
@@ -281,8 +268,18 @@ The same index shows each selected finding's own declared relationship, exact in
 The responsible agent maintains affected navigation after relevant material changes, through ordinary bounded edits or the optional renderer, including populated generated rows.
 Preserve exact selections, source facts, other row values and necessary history; an index edit cannot establish a Claim assessment or review conclusion.
 
-Fixing a result requires its complete argument or counterexample, actual source/compute inputs and truthful review relationship at the selected scope.
-Reuse applicable checked evidence; a new commit does not itself create new review obligations.
-A changed proof or uncovered use requires the relevant additional review.
-After an independent review identifies a gap and the proof is repaired, a reviewer meeting the [independent-context conditions](proof-audits.md#review-arrangements) must independently review the correction and affected logical chain again; an already qualified current reviewer may act directly.
-The repairer's self-check does not discharge that obligation, and a reviewer who contributes the repair cannot independently review that contribution.
+## Evidential labels
+
+Use explicit wording for the actual evidential status of a result.
+
+| Label | Meaning |
+| --- | --- |
+| Source-verified result | A statement checked in an identified source, with a precise locator and the relevant hypotheses. This does not imply that its proof has been independently checked. |
+| Conjecture | A precise statement whose truth remains open in the current investigation. |
+| Proof draft | A proposed argument awaiting review or containing explicitly identified gaps. |
+| Checked proof | A complete argument whose recorded review found no unresolved gaps under the stated hypotheses. Record who or what performed the check and its scope; this is not a claim of formal verification. |
+| Computational observation | Evidence from a specified computation, with its parameters and limitations. |
+| Refuted claim | A statement contradicted by a verified counterexample or argument, with the evidence linked. |
+
+An incomplete argument remains a proof draft even when experiments support its conclusion.
+Reserve "formally verified" for claims actually checked by an identified proof assistant, with the artifact, environment, and successful check recorded.

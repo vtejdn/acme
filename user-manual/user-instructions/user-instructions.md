@@ -42,11 +42,7 @@ See the manual's [setup](../user-manual.md#setup) section for the sequence of in
 
 ### <a id="setup-public-support"></a>Set up public support
 
-| Example instruction | Expected agent actions |
-| --- | --- |
-| <a id="setup-forms"></a> Sign in to [Forminit](https://forminit.com/), authorize Codex and create a form. | Check the Forminit account or workspace you have authorized and reuse a Codex connection with sufficient permissions. If sign-in or additional permissions are needed, open the authorization page for you to confirm in the browser. First look for an available dedicated form; create one if needed. Check that the form is enabled and in Public mode, and report its form ID, submission URL and actual limits. |
-| <a id="send-submission"></a> Send a test submission. | Check the selected form and prepare a multiline mathematical sample clearly marked as a test. Use the invitation's fixed link when one is associated; otherwise use an explicit test locator. Send it anonymously once to the selected form's public endpoint, report the actual delivery outcome and any receipt, and retain the sample for comparison during read-only retrieval. If delivery is unconfirmed, verify what happened before deciding whether to resend. |
-| <a id="setup-retrieval"></a> Configure read-only retrieval from Forminit for Codex. | Check the selected form and receiving account, and configure a read-only connection on the host running the receiving agent. If sign-in is needed, open the authorization page for you to confirm. Then use the selected form's test submission to verify that its full original text can be retrieved, and report the result. |
+Under construction.
 
 ## <a id="research"></a>Research instructions
 
@@ -137,12 +133,7 @@ Use these examples for [Git](../git-repository/git-repository.md#notion-git) ope
 
 ### Public support
 
-| Example instruction | Expected agent actions |
-| --- | --- |
-| <a id="setup-invitations"></a> Set up support invitations for unfinished Tasks in the repository. | Check every unfinished Task in the repository, reuse open invitations already covering each Task in full, and add invitations for the remaining Tasks. Point each invitation to the corresponding Task and submission route. Publish the invitation list after confirming that the routes are available; sponsors' agents choose topics according to the list's priorities, or choose for themselves when no priorities are set. Once the invitations are ready, provide text that can be forwarded unchanged. |
-| Make Task A0001's support invitation the highest priority. | Mark A0001's invitation as the top priority in the public invitation list. State in the instructions for sponsors that A0001 should be pursued first, retaining this invitation's existing research scope. |
-| Create a new counterexample-search support invitation for Task A0002. | Create a separate invitation for A0002 pointing to the original question and stating that the direction you selected is to look for a counterexample. The sponsor's agent studies the question, chooses how to construct or test counterexamples, and returns findings and evidence through that invitation's submission route. |
-| <a id="retrieve-submissions"></a> Check and collect submissions, and organize their materials in the repository. | Retrieve all stored submissions and necessary attachments from authorized inboxes, including those from former routes and those whose invitations are closed or cannot be confirmed. Check the evidence against the original question and existing materials, incorporate useful new findings into the receiving author's materials, record their sources, arrange review as needed and acknowledge contributions in the manner authorized for publication. Commit and push each submission's changes separately, and clean up within authority after confirming Git delivery. Keep pending originals in a retrievable private location and report retrieval, adoption and unresolved matters. |
+Under construction.
 
 ### Routine maintenance
 

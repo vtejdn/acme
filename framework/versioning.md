@@ -54,7 +54,9 @@ This contract grants no commit, tagging or remote-publication authority by itsel
 
 ### Contents of an upgrade note
 
-Each new official version ships `framework/upgrade/<target-version>.md` for the existing installations that can take that upgrade.
+Each new official version ships `framework/upgrade/<target-version>.md` for the transition to that version.
+A 0.x distribution carries its active transition note.
+Retrieve older 0.x transitions at their official Git tags when needed.
 Identify the target version, actual preceding published version, its fixed official source and any restriction on which installations can take the upgrade at the start of the note.
 A draft identifies its working baseline and any pending scope until the target and shipped changes are verified at closeout.
 The body covers two subjects.
@@ -70,9 +72,42 @@ The body covers two subjects.
    A duty first triggered during subsequent research belongs in the change summary.
 
 Ongoing research and operating instructions belong in the responsible rules and tool documentation, and design rationale, construction tests and acceptance cases belong in development materials.
-Keep the notes for offered upgrade paths together, with references usable from the distributed framework. [Upgrade notes](upgrade/)
-When an editorial cleanup of retained notes is in scope for a later distribution, preserve each original version transition, its source facts, compatibility limits and all still-needed migration actions and dependencies.
-Clarify later general handling in the selected target's common rules or a later note, keeping each earlier note about its own release.
+Read each needed transition note in `framework/upgrade/` from its fixed release tree so links resolve to the corresponding files.
+
+## First installation
+
+Select the actual project root and purpose before retrieval or setup.
+Existing installed projects follow the [upgrade procedure](#upgrading-an-installed-framework) under an explicit upgrade assignment.
+When joining a project, preserve its history, identity and materials and apply the [checkout and identity rules](rules/identity.md#stable-keys-and-local-attribution).
+
+### Empty target
+
+Before ordinary first installation, confirm that the local project root and any specified target remote are empty of project content and history.
+Existing empty Git administration may remain.
+Check local entries including untracked and ignored files, the index and Git history.
+For a target project remote, use a read-only query under the [connection rules](rules/identity.md#git-and-github-connection-checks) to check actual remote refs and history.
+This applies also when the local root has no Git setup.
+A source or reference-only remote does not take part in the target check.
+If a target is nonempty or a necessary check is unresolved, preserve it and report the concrete condition before installing.
+With all applicable conditions confirmed, use the chosen project root and keep its existing Git setup.
+
+### Copy and set up
+
+1.
+   Obtain the selected fixed version of the [official files](https://github.com/vtejdn/acme).
+   Reuse available fixed content or stage it if needed in a creator-owned child of `.tmp/`.
+2.
+   Copy the common public framework files, including its entrances and complete LICENSE, to the actual project root.
+   Retain the target Git setup and omit the source Git administration and history.
+   Exclude source execution state, environments, personal and private profiles, local originals, temporary files, live mathematical worklists, development materials and project research.
+   Apply the copying and source boundaries. [Private setup and local originals](rules/organization.md#machine-local-locators) · [Runtime and environments](rules/organization.md#machine-local-runtime) · [Worklists](rules/organization.md#material-maintenance-worklist) · [Temporary storage](rules/organization.md#temporary-storage)
+3.
+   For a new project, prepare `repository`, `repository_display_name` and `repository_abbr` as confirmed project values or null.
+   Complete [identity and checkout setup](agent-actions.md#set-up-repository-or-human-identity) within the actual assignment.
+4.
+   Verify the selected version, files and entrances in the actual target and preservation of its Git setup.
+   Report incomplete setup and clean up the operation's temporary source.
+   Delivery uses the [ordinary scoped action](agent-actions.md#commit-or-push-requested-work) when authorized.
 
 ## Upgrading an installed framework
 
@@ -84,7 +119,10 @@ One explicit upgrade assignment covers ordinary retrieval, agent-selected adapta
    Without Git, use available public tag/commit evidence and an archive or selected fixed-source files through ordinary authorized reads and copying, without Git initialization or a required local clone.
    For Git retrieval, acquire only the history and tags useful for that comparison; a shallow checkout does not establish availability of older contents.
    Unavailable necessary source or migration facts remain explicit limitations, without marking the target installed.
-2. Read the applicable notes between installed and target versions, combine their affected paths and inspect the local files and necessary direct consumers.
+2.
+   Read the applicable notes between installed and target versions, retrieving earlier 0.x notes from their official tags.
+   Combine the affected paths and inspect the local files and necessary direct consumers.
+   Resolve references within each note's fixed release source when the current candidate has moved or retired the referenced interface.
    The upgrade includes synchronizing the selected official target's user manuals, human request guides and instruction examples in all actually affected existing languages, including body changes rather than only version literals and links.
    Where there is no local adaptation, use the target's actual content without rewriting unchanged parts, inventing missing translations or executing installed examples.
    When using earlier notes, apply the selected target's common contract to ordinary human-document handling and carry forward the concrete adaptations required by each original transition.
@@ -99,9 +137,13 @@ One explicit upgrade assignment covers ordinary retrieval, agent-selected adapta
    An unavailable earlier baseline alone does not prevent adequate judgment from available facts; if a concrete missing fact or decisive intent conflict prevents a necessary merge, preserve that content, report the gap and finish independent authorized work without claiming a complete upgrade.
    Local adaptation does not freeze the whole file or require keeping obsolete framework usage; make necessary bounded command, path, rule-reference and explanation updates within upgrade authority while preserving the local purpose and choices.
    Preserve the actual named or unnamed configuration, human identities, allocation bounds, profiles, bibliography, source holdings, mathematics, manuscripts and effective Task/E conditions, without initializing empty state over them.
-   Exclude source `profiles/*/secrets/` trees and retained `profiles/*/secrets.md` files while preserving destination private setup under the [common private-setup rule](rules/organization.md#machine-local-locators).
+   Exclude source private settings and preserve destination private setup under the [common private-setup rule](rules/organization.md#machine-local-locators).
    If relevant private paths are already tracked or staged, apply that rule's exact-path native Git handling without deleting local files or resetting unrelated index entries.
-   Preserve an opted-in project's public participation setting and entrance, invitation list and fixed locators, project and author forwarding text, assigned routes, shared sponsor record and issued-number bound. [Public support rules](rules/public-support.md)
+   Preserve the public participation settings and entrances that remain applicable under the selected upgrade note.
+   Complete required collection, evidence preservation and handoff while authorized retrieval from the retiring route remains available.
+   Preserve issued invitation numbers and their fixed Git locators when updating or withdrawing the offers.
+   Consolidate applicable forwarding content in the project board guide.
+   Preserve numbered sponsor credits, the `sponsor_next` bound, adopted mathematics and any active board worklist. [Public support rules](rules/public-support.md)
    Inspect mixed README, AGENTS, ignore and License contents before merging; retire a framework file only after judging its local role and necessary consumers, preserving authorship, original-source facts and actual decisions/review scope under existing rules.
    Read each affected publication page and its necessary entrances to determine whether it remains an example, presents local results or contains mixed content; filename, directory and upstream distribution role do not determine replacement.
    Preserve user-authored results, attribution, publication links and chosen page entrances, even when the page remains at `user-manual/publication-example.md`.
@@ -132,61 +174,31 @@ An authorized personal-folder upgrade works without a Git executable, never init
 <a id="official-version-check"></a>
 ## Official version check and upgrade choice
 
-The common [version module](../scripts/acme/framework/version.py) owns the official repository address, published ref and version-metadata URL.
-The official source is the ACME starting repository; its published main-branch framework/version.json supplies public release-version metadata.
-Neither GitHub Releases, a research repository's origin nor development materials are required.
-Validate the one-field metadata and existing three-integer release format, then compare integer tuples with the installed framework_version.
-The official repository and fixed selected revision establish the retrieval source; version metadata supplies no authorship, source applicability or review verdict.
-The retired metadata address has no automatic fallback; an older checker may report unavailable until explicitly upgraded.
-Equal or older public versions cause no reminder or downgrade.
-The [current-rule reading duty](rules/workflow.md#proportionate-execution) applies independently of whether the public-version query runs or succeeds; an available official version does not replace the installed governing text.
+The official starting repository's published main-branch `framework/version.json` supplies public release metadata.
+Use [version-check.py](../scripts/readme.md#official-framework-version-check) or perform the same bounded GET to `https://raw.githubusercontent.com/vtejdn/acme/main/framework/version.json`.
+Require that exact final URL, refuse redirects, use a ten-second timeout and read at most 256 KiB.
+Validate the single `framework_version` field as a three-integer release and compare it with the installed version.
+The [current-rule duty](rules/workflow.md#proportionate-execution) applies before affected work regardless of query outcome.
+Continue using the installed rules.
 
-At the [start of a work round](agent-actions.md#start-a-work-round), read the repository's framework_update_check setting and current local daily cache.
-The absent setting defaults to true; only Boolean false disables the check, and an invalid configured value is reported without interpreting it as permission.
-An explicit offline instruction also prevents the request.
-Use one bounded metadata request on a new UTC day; a same-day success, unavailable result or interrupted attempt is reused without an automatic retry.
-An explicit human recheck or the permission-granted recheck below may retry that day.
-Subagents reuse the responsible main agent's daily result.
-The bounded public HTTPS read needs no GitHub CLI authentication, Git remote or optional local skill; the agent applies actual network permissions and the [connection responsibilities](rules/identity.md#git-and-github-connection-checks).
+At the [start of a work round](agent-actions.md#start-a-work-round), honor the repository Boolean `framework_update_check`, default true, and any explicit offline instruction.
+An invalid setting is reported as a configuration error.
+Reuse a valid same-UTC-day success or unavailable result without another request.
+A main agent shares the actual result with subagents.
+An explicit human recheck or the permission-granted recheck can force a new bounded read.
+If host permissions prevent an enabled, non-offline metadata read, request the minimum network access and recheck once after it is granted.
+If the request remains unavailable, report the limitation and continue independent authorized work.
 
-If execution permissions deny an enabled, non-offline official metadata read, request the minimum network permission needed for that read through the host's normal permission mechanism.
-After permission is granted, explicitly recheck once, using the existing `--force` if today's cached `unavailable` result would suppress that request.
-If permission is not granted or the recheck fails, report the actual limitation and continue independent authorized work without inferring that no update exists.
-Other same-day calls retain the reuse rule, and offline or disabled settings continue to prevent a request.
-The agent handles permissions; reuse the checker's existing bounded request, cache and concurrency mechanism without script self-elevation or new cache fields.
-
-The ignored repository/framework-update-check.json is a replaceable four-field cache:
-last_attempt_on is the UTC date bucket, result is success or unavailable, latest_version is the version verified by that attempt or null, and notified_version is the last version actually presented to the human or null.
-It is neither identity nor an installed-version authority, acquisition record, approval or research history.
+The ignored `repository/framework-update-check.json` cache holds four fields.
+`last_attempt_on` gives the UTC day of the attempt, `result` is `success` or `unavailable`, and `latest_version` is the verified version or null.
+`notified_version` gives the last version actually presented to the human or null.
+Publish the actual query result by atomic replacement under the short repository lock and preserve the notification field.
+Run network access outside the lock.
 A missing or malformed cache is unchecked.
-Begin the attempt by safely recording today's unavailable placeholder, release the short write lock before the network request, then publish its actual result while preserving an intervening notification.
-The latest started fresh request owns publication through one disposable opaque claim under root .tmp, prepared with the placeholder under the same short lock.
-Same-day reuse makes no request and takes no ownership.
-Before claiming, reread the cache under that first lock and preserve a valid later UTC-day bucket, even for a forced call with an older captured clock.
-The production clock is refreshed inside the claim lock; a preclaim refusal returns superseded with attempted false and cache_saved false without a request, placeholder or owner write or another owner's cleanup.
-A later fresh request supersedes an earlier one even when the later result is unavailable and its four cache fields equal the earlier placeholder.
-Publication checks the current owner and UTC-day cache under that lock; an older caller returns superseded with cache_saved false and preserves the later result and notification.
-An already claimed caller reports attempted true when superseded at publication.
-Only the matching owner releases its claim on completion; a later eligible attempt may replace an abandoned claim.
-The claim coordinates processes and is cleaned under the creator-owned temporary-storage rule, without adding cache fields or retaining request history.
-An interrupted attempt remains unavailable; a cache-write failure is reported without pretending the fact was saved.
-No background process or scheduler is installed.
+Read or publish these same four fields directly when suitable under the same coordination.
 
-When a verified public version is newer and has not already been presented, give the human the installed and available versions and the official repository link, and ask whether to arrange an upgrade while continuing the current assignment.
-Only after actually presenting that reminder record its notified_version; a query's reminder_due result does not itself establish notification.
-The agent establishes the actual presentation and its order relative to known facts, rather than inferring order from command arrival, numeric version magnitude or query completion.
-The optional notification helper requires an explicit expected_notified_version taken from a valid observed cache or its captured query result; an actually observed null differs from omitted input or an invalid cache.
-Under the existing short lock, reread the valid cache and compare only notified_version with that premise, preserving independent changes to the attempt date, result and latest verified version.
-If the premise is stale, return superseded with cache_saved false and the current notified_version without writing; missing valid cache or malformed input is refused.
-Do not automatically retry a stale write, take a numeric maximum or repeat a reminder merely to obtain a saved marker.
-Field equality alone establishes no presentation order; the agent preserves the known current fact and reports any unsaved or uncertain fact while continuing authorized work.
-A genuinely later presentation of a lower version may be recorded with the explicit current premise, subject to the existing requirement that the presented version be newer than installed.
-Adequate ordinary bounded cache maintenance remains available under the same actual-fact and concurrency responsibilities, without a compulsory helper sequence or another approval.
-Retain the four fields without notification timestamps, counters, ownership claims, history, receipts or services; the query's existing ownership and UTC-day protections remain separate and unchanged.
-Refreshes and failures preserve the actual notification fact.
-An unanswered reminder, deferral or successful query grants no upgrade permission.
-
-An explicitly authorized upgrade follows the [installed-framework procedure](#upgrading-an-installed-framework) for its selected official version, affected local framework/configuration and actual material-migration scope.
-Apply the [current-rule reading duty](rules/workflow.md#proportionate-execution) before affected work resumes, preserving actual assignment authority and Task/E stopped conditions.
-First framework installation and upgrading an existing research project retain their separate setup and preservation responsibilities under the installation and upgrade actions.
-Metadata-query failure leaves the public version unconfirmed and does not block unrelated authorized work.
+When a verified newer version has not yet been presented, tell the human the installed and available versions and link the official repository.
+Ask whether to arrange the upgrade and continue the current assignment.
+Record the actual presented version afterward, using `--notified VERSION` or an ordinary scoped cache update that preserves the other three fields.
+A reminder leaves upgrade authorization with the human.
+An authorized upgrade keeps its selected fixed target and follows the [installed-framework procedure](#upgrading-an-installed-framework).

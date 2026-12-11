@@ -42,11 +42,7 @@ Die Reihenfolge der Installations- und Registrierungsschritte finden Sie im Absc
 
 ### <a id="setup-public-support"></a>Öffentliche Unterstützung einrichten
 
-| Anweisungsbeispiel | Erwartete Aktionen des Agenten |
-| --- | --- |
-| <a id="setup-forms"></a> Melden Sie sich bei [Forminit](https://forminit.com/) an, autorisieren Sie Codex und erstellen Sie ein Formular. | Das von Ihnen autorisierte Forminit-Konto oder den entsprechenden Arbeitsbereich prüfen und eine Codex-Verbindung mit ausreichenden Berechtigungen wiederverwenden. Sind eine Anmeldung oder zusätzliche Berechtigungen erforderlich, die Autorisierungsseite öffnen und Sie um Bestätigung im Browser bitten. Zunächst nach einem nutzbaren dedizierten Formular suchen und nur bei Bedarf eines erstellen. Prüfen, dass das Formular aktiviert ist und sich im Modus Public befindet; Formular-ID, Einreichungsadresse und tatsächliche Einschränkungen angeben. |
-| <a id="send-submission"></a> Senden Sie einen Testbeitrag. | Das angegebene Formular prüfen und einen mehrzeiligen mathematischen Beispieltext vorbereiten, der eindeutig als Test gekennzeichnet ist. Ist eine Einladung zugeordnet, deren festen Link verwenden; andernfalls eine eindeutige Testreferenz verwenden. Den Beispieltext einmal anonym über den öffentlichen Eingang des angegebenen Formulars senden, das tatsächliche Zustellergebnis und erhaltene Empfangsbestätigungen melden und den Beispieltext für den Vergleich beim Abruf mit reinem Lesezugriff aufbewahren. Ist die Zustellung nicht bestätigt, zunächst den Sachverhalt prüfen und erst danach über ein erneutes Senden entscheiden. |
-| <a id="setup-retrieval"></a> Richten Sie für Codex den Abruf aus Forminit mit reinem Lesezugriff ein. | Das angegebene Formular und das Empfangskonto prüfen und auf dem Host, auf dem der Empfangsagent läuft, eine Verbindung mit reinem Lesezugriff einrichten. Ist eine Anmeldung erforderlich, die Autorisierungsseite öffnen und Sie um Bestätigung bitten. Anschließend mit dem Testbeitrag des angegebenen Formulars prüfen, ob der Originaltext vollständig abgerufen werden kann, und das Prüfergebnis melden. |
+In Arbeit.
 
 ## <a id="research"></a>Forschungsanweisungen
 
@@ -137,12 +133,7 @@ Nutzen Sie diese Beispiele für [Git](../git-repository/Git-Repositorys.md#notio
 
 ### Öffentliche Unterstützung
 
-| Anweisungsbeispiel | Erwartete Aktionen des Agenten |
-| --- | --- |
-| <a id="setup-invitations"></a> Richten Sie Einladungen zur Unterstützung für die noch nicht abgeschlossenen Tasks im Repository ein. | Alle noch nicht abgeschlossenen Tasks im Repository einzeln prüfen, offene Einladungen wiederverwenden, die bereits einen gesamten Task abdecken, und für die übrigen Tasks Einladungen ergänzen. Jede Einladung verweist auf den entsprechenden Task und den Einreichungskanal. Nach Bestätigung der Nutzbarkeit des Eingangs die Einladungsliste veröffentlichen; die Agenten der Unterstützer wählen ihr Thema nach den dort angegebenen Prioritäten und ohne Prioritätsangaben selbstständig. Sobald die Einladungen vorbereitet sind, einen unverändert weiterleitbaren Text bereitstellen. |
-| Geben Sie der Einladung zur Unterstützung für Task A0001 die höchste Priorität. | In der öffentlichen Einladungsliste die Einladung für A0001 als erste Priorität kennzeichnen. In den Anweisungen an Unterstützer festhalten, dass A0001 vorrangig bearbeitet werden soll, und den bisherigen Forschungsumfang dieser Einladung beibehalten. |
-| Erstellen Sie für Task A0002 eine neue Einladung zur Unterstützung bei der Suche nach Gegenbeispielen. | Für A0002 eine eigenständige Einladung mit Verweis auf die ursprüngliche Fragestellung erstellen und darin die von Ihnen vorgegebene Suche nach Gegenbeispielen als Forschungsrichtung festhalten. Die Agenten der Unterstützer studieren die Aufgabenstellung selbstständig, wählen Methoden zur Konstruktion oder Prüfung von Gegenbeispielen und reichen ihre Erkenntnisse samt Belegen über den Einreichungskanal dieser Einladung ein. |
-| <a id="retrieve-submissions"></a> Sehen Sie eingegangene Beiträge durch, rufen Sie sie ab und arbeiten Sie die Materialien in das Repository ein. | Aus dem autorisierten Postfach alle gespeicherten Beiträge und notwendigen Anhänge abrufen, auch Beiträge von früheren Eingängen sowie solche, deren Einladung geschlossen ist oder nicht bestätigt werden kann. Die Belege anhand der ursprünglichen Fragestellung und vorhandener Materialien prüfen, nützliche neue Erkenntnisse in die Materialien des empfangenden Autors einarbeiten, die Herkunft angeben, bei Bedarf Prüfungen durchführen und eine Danksagung in der zur Veröffentlichung freigegebenen Form aufnehmen. Für jeden Beitrag die zugehörigen Änderungen committen und pushen; nach bestätigter Übergabe die für diesen Beitrag autorisierte Bereinigung durchführen. Noch zu bearbeitende Originale an einem privaten Ort abrufbar aufbewahren und über Abruf, Übernahme und offene Punkte berichten. |
+In Arbeit.
 
 ### Gewöhnliche Wartung
 
