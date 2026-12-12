@@ -194,10 +194,10 @@ Preserve the exact conditions of a failed argument and distinguish them from a r
 
 <a id="research-coordination"></a>
 
-The responsible main agent maintains an understanding of the original objective, decisive gaps, contributions and interfaces.
+The responsible main agent steers the overall route to a complete answer to the original Task, checking how the full chain fits together, combining results from branches and addressing decisive bottlenecks.
 Check the actual Task and [effective shared limits](execution.md#main-agent-responsibility-and-exact-maintenance) when choosing direct work or delegation.
-Assign exact questions, necessary inputs and scoped writes to each delegate and describe what its result could change.
-Use [agent-S](agent-S.md#when-to-delegate-and-assignment-boundaries) for alternative mechanisms and ordinary delegates for concrete investigations.
+Give each delegate an exact discriminating question, the necessary inputs and scoped writes, and explain how each possible outcome would change the route to the Task objective.
+Use [agent-S](agent-S.md#when-to-delegate-and-assignment-boundaries) proactively for delegated exploration of substantively new mechanisms for the whole Task and ordinary delegates for concrete investigations.
 Coordinate shared resources, dependencies, overlapping edits, retention and review.
 A delegate can continue a Draft within its actual assignment and request additional parallel work through the main agent.
 
@@ -206,8 +206,9 @@ Delegate auxiliary work where the interface is known.
 Independent mechanisms may proceed in parallel under their shared limits.
 Choose an available model and reasoning effort suited to the decisive mathematical judgments.
 
-Redirect or stop allocations when a premise fails, a result is already available or the assigned work can no longer inform the decision.
-Coordinate effective cessation of affected processes and retain useful partial results, failures, necessary review work and restart conditions.
+Immediately redirect or curtail work when a premise fails, a result is already available, the assigned work can no longer inform the global decision or a branch enters diminishing returns.
+Invest main-agent or delegate effort in sharpening constants or exponents, resolving restricted cases or strengthening one-sided necessary conditions only when the gain has a credible way past the downstream barrier to the Task objective.
+Coordinate effective cessation of affected processes and retain useful partial results, exact diagnoses of blocking barriers, failures, necessary review work and concrete restart conditions.
 Keep S current and respect separate Task and E decisions. [Effective execution](execution.md#current-contents-and-retained-limits)
 
 For decisive combined results, repeated gaps or a major allocation change, try the complete candidate chain from the original hypotheses to the objective.
@@ -236,6 +237,8 @@ Reuse adequate Preparation and update it for actual changes.
 
 Compare the round with the original Task and state the actual advance, exclusion or remaining gap.
 Explain how branch results fit the original inputs and which links remain conditional.
+Distinguish a reduction of the Task's central obstruction from gains within a mechanism whose decisive bridge remains open.
+If the round yields only local refinements around an unchanged barrier, pause or narrow the branch in S and choose a falsification probe, an unexcluded global mechanism or a different route before the next round, subject to the human's fixed scope and priorities.
 For a stopped or completed Task, give the actual result or effective stop condition.
 Maintain the current S decision and continuation point under the [strategy rule](strategies.md#choosing-and-revising-a-route).
 

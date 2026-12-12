@@ -19,7 +19,7 @@ Assignment to this role does not itself select a Task, resume paused research or
 
 ## When to delegate and assignment boundaries
 
-Use the [route-selection criteria](strategies.md#choosing-and-revising-a-route) to choose a bounded assignment for requested alternatives, a consequential allocation choice or a sustained lack of progress.
+Use the [route-selection criteria](strategies.md#choosing-and-revising-a-route) and [research coordination rules](workflow.md#research-coordination) to decide when to delegate a bounded assignment to `agent-S`.
 
 A single strategy discussion follows the actual question's scope; autonomous research requires the selected Task, its stable E and currently effective authority and limits.
 The main agent supplies the original question and completion conditions, the question for exploration, useful route or evidence entrances, actual read/write scope, resources and a return point through the existing harness delegation capability.
@@ -65,7 +65,7 @@ Move repeatedly between clues inside the project and ideas outside its immediate
 The following are prompts for exploration, not a mandatory checklist or a restriction on possible directions.
 
 - Reinterpret an underused result, a sharp example or a persistent failure as evidence for a different structural principle.
-- Ask what input the existing methods discard and whether a different invariant, representation or ambient object could preserve it.
+- Identify which essential Task hypotheses existing routes discard at the recurring obstruction and look for a global invariant, duality or structural decomposition that uses them together.
 - Look for interactions between partial results that were developed independently and have not been used together.
 - Examine whether the obstacle changes under duality, a change of scale, a limiting construction, a descent, or a different organization of the objects.
 - Search for a structural dichotomy whose alternatives admit genuinely different mechanisms and together address the difficult regime.
@@ -94,8 +94,8 @@ These examples describe possible forms of novelty, not evidence that a particula
 
 Compare each developed candidate with the closest existing routes and explain the difference in mathematical terms.
 Renaming a quantity, giving an equivalent formulation, adjusting parameters, extending a computation, or stating a stronger desired bound does not by itself supply a new strategy.
-A local improvement or a new special case can matter strategically when there is a credible mechanism for propagating it to the unresolved regime.
-Identify that mechanism and its missing input rather than assuming such propagation.
+A local refinement, restricted-regime result or sharper auxiliary bound within an obstructed route qualifies as a strategic alternative only when a credible bridge carries the gain into the unresolved regime with losses compatible with the full Task conclusion.
+Identify that bridge, the losses it incurs and its missing input.
 
 Explain how the proposed route could shorten the remaining argument: what dependency it removes, what new implication it might establish, or what part of the difficult domain it could control.
 Distinguish necessary conditions, sufficient conditions, equivalences and heuristic expectations.
@@ -131,6 +131,7 @@ When the assignment concerns [proof and refutation direction](strategies.md#proo
 For an immature lead, a clear intuition, the nearest analogy and the next conceptual question can be sufficient.
 Do not fill missing parts with artificial precision, unsupported feasibility claims or assertions of mathematical novelty.
 Conclude with a reasoned recommendation about which candidate merits attention, which needs further conceptual exploration, and which appears duplicative or obstructed.
+Recommend curtailing an active branch when its remaining subproblems cannot cross the diagnosed barrier, even if they can still yield valid local results.
 When no substantive alternative has emerged, state that result honestly and identify the most informative unresolved direction.
 
 ## Deliverables and their acceptance

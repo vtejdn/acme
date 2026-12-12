@@ -45,6 +45,7 @@ Route an inquiry or proposal through the [preliminary lookup and approval rule](
 Use the actual Task and effective execution boundary, or the applicable joint arrangement. [Task decisions](rules/tasks.md#task-records) · [Execution](rules/execution.md#responsibility-and-version-boundary) · [Joint Tasks](rules/tasks.md#joint-tasks-and-participation)
 For an authorized start or continuation under effective limits, use the [host-supported continuous execution rule](rules/execution.md#host-supported-continuous-execution).
 To resume, read the current decision, necessary inputs and continued authority. [Starting and continuing work](rules/workflow.md#starting-and-continuing-work)
+Direct work toward the Task's decisive bottlenecks and curtail branches with diminishing returns. [Research coordination](rules/workflow.md#research-coordination) · [Route selection](rules/strategies.md#choosing-and-revising-a-route)
 
 ## Develop, register or reorganize mathematics
 
@@ -54,7 +55,7 @@ Inspect affected inputs and consumers before changing their actual selections.
 
 ## Close a round
 
-Follow the [round-closeout rule](rules/workflow.md#exploration-round-closeout) for useful progress, findings and limits.
+Follow the [round-closeout rule](rules/workflow.md#exploration-round-closeout) to assess progress on the Task's central obstruction, curtail branches with diminishing returns and record findings and remaining limits.
 Retain necessary mathematics and clear only the settled portions of rolling worklists under their [disposition rule](rules/records.md#sole-rolling-worklist-and-current-edits).
 
 ## Enable public research contributions

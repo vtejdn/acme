@@ -155,8 +155,9 @@ Explain consequential reuse at the consuming route: local objects and parameters
 Preserve losses and order of choices when they matter.
 A simple application can need only one sentence; no separate application record or reciprocal feedback workflow is required.
 
-Before substantial investment in an uncertain new conjecture, a widened assertion or a consequential bridge, consider an inexpensive counterexample or feasibility probe whose outcome could change the research decision.
-Choose the test and its necessary precision from the problem, such as a minimal object, degenerate case, scaling, quantifier order, uniformity or compatibility of conditions.
+Before substantial investment in an uncertain conjecture or intermediate target, a widened assertion or a consequential bridge, use applicable inexpensive tests whose outcomes could change the research decision.
+Where relaxing an essential global hypothesis of the Task yields a known or cheaply constructible countermodel, identify and check the concrete step of the proposed proof that fails on it before committing sustained effort.
+When an intermediate bound or assertion is uncertain on genuine Task inputs, run a direct falsification probe on extreme or boundary admissible families before multi-round derivation.
 For example, if the route needs an estimate uniform in dimension, first check whether a simple family forces the constant to grow with dimension.
 Use adequate existing evidence, a direct argument or an optional computation at the actual scope.
 Continue with reliable established inputs or short direct work when a probe would add little, and proceed with a justified approach when no suitable low-cost test is available.
@@ -189,10 +190,16 @@ A construction derived assuming the target remains conditional; an independent c
 Choose the number of branches and resources from their mathematical dependencies, distinguishable next steps and actual available limits.
 Apply [research coordination](workflow.md#research-coordination) as returns change the allocation and its remaining uses.
 
-When sustained work leaves representative results accumulating without a discernible reduction of the original Task's key gap or a useful next approach, the main agent should delegate a bounded [agent-S exploration](agent-S.md#when-to-delegate-and-assignment-boundaries) within existing authority and resources.
-Supply the original question, representative results and their applicability even when no precise bottleneck or alternative is yet known.
+Curtail a branch promptly when its local results enter diminishing returns.
+Look for successive arguments that run into the same structural, scaling or uniformity loss or the same failure to couple required constraints.
+Other signs include accumulating one-sided necessary conditions, restricted-regime refinements or fixed-complexity exclusions with no executable bridge to the unrestricted Task, and sharper constants, exponents or auxiliary bounds whose gains are absorbed by a downstream barrier.
+A missing local case or clear next calculation on such a branch merits work only when its result could resolve the barrier or decide whether the route can cross it.
+
+Within the human's fixed scope and priorities, pause the branch or narrow it to one test that could decide whether the route crosses the barrier.
+Record the exact barrier and the condition for reconsidering the route in S.
+Reallocate effort to an unexcluded global mechanism, a falsification probe or a bounded [agent-S exploration](agent-S.md#when-to-delegate-and-assignment-boundaries) within existing authority and resources.
+Give that exploration the original question, the shared barrier, representative evidence and the essential hypotheses the current routes fail to combine.
 User-requested alternatives, consequential allocation choices or new leads can also justify that delegation; neither result counts nor elapsed research time are thresholds.
-Progress covering a previously missing case or a clear next proof, calculation or check may instead justify continuing ordinary research assignments.
 Reuse still-applicable strategy exploration rather than repeat it merely because more C materials exist.
 
 When several families repeat the same realization or normalization problem, compare a concrete shared construction with the family-specific obligations before allocating work.
@@ -229,10 +236,10 @@ Routine actions need no retrospective, and failure of a sufficient construction 
 
 ### Proof and Refutation Direction
 
-After sustained substantive work on an unresolved proposition, reassess the main direction when representative results have not discernibly reduced the central gap, attempts return to the same difficulty and no executable new mechanism offers a way past it.
-The main agent gives priority consideration to refuting the original proposition, constructing a counterexample or establishing impossibility.
-Judge the direction by actual mathematical progress, grounds for the proposition and the value of the next discriminating investigation, using time and counts only as background.
-If proof remains the main direction, identify the mathematical reason, the progress underway or a bounded next investigation that could change the judgment, and carry that choice into the assignments.
+Reassess the main direction as soon as structural analysis reveals a recurring global barrier across active routes, and whenever sustained work continues to return to the same central gap.
+Judge the direction by whether the next investigation could overcome the central obstruction or establish why a proposed route breaks down there, regardless of accumulated Claims or effort already spent.
+Give priority to refuting the original proposition or an uncertain assertion at the bottleneck, constructing a counterexample, establishing impossibility or developing a global mechanism that uses the essential hypotheses together.
+If proof remains primary, identify the mechanism that could avoid the diagnosed loss and carry a bounded discriminating test of that mechanism into the assignments.
 For reproduction of a reliable existing proof or work under a human restriction, choose investigations that serve the stated purpose and scope.
 
 An ordinary assignment to prove a proposition permits testing that proposition by counterexample or refutation within the existing method authority and human limits.
@@ -242,6 +249,9 @@ For a proof-only contract, deliver any reliable refutation with its effect on th
 
 If refutation becomes the main direction, first adjust the selected Task's route use and resource allocation and select or establish the responsible S under the [existing route identity rules](#strategy-hierarchy).
 Focus the main effort on a concrete candidate, extreme parameters, a negative argument or counterexample validation, and reduce or defer stalled proof work with its reason and resumption conditions.
+Use proved structural bounds to identify the unexcluded regime and direct counterexample constructions there.
+For example, the remaining regime may require growing complexity, interacting scales or coupled global constraints.
+Suspend scans of fixed-complexity templates that those results have already excluded.
 Adjust actual delegations, computations and dependencies within the same Task and its effective E limits and stops.
 Assign each selected [next investigation](workflow.md#candidate-research-follow-up) to an executor with a discriminating question and a point for returning the result.
 For a shared S, record each Task's use, allocation, deferral scope and resumption conditions in its [Task associations](../material-format.md#route-and-feedback-tables) `Scope` and necessary prose.
