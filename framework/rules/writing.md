@@ -349,6 +349,7 @@ Judge each applicable finding against the current text and rules and make the au
 Reread changed text and direct effects under the common checks below.
 Complete any authorized preference update under the [personal guidance rule](preferences.md#active-summarization-and-rolling-maintenance).
 
+Route authorized corrections by their object and mathematical effect. [Mathematical content and manuscript review](#mathematical-content-and-manuscript-review)
 Maintain affected mathematics, source evidence and document records before adopting a substantive change.
 Report the completed work and any specific unresolved writing, mathematical, citation or build gap.
 Report corrections to reviewer-owned items for the assigned review. [Revision opinions](#manuscript-revisions)
@@ -388,6 +389,7 @@ For mathematical scrutiny, record unresolved reasoning, scope and grounds in `re
 Link a proof finding from its revision opinion when both apply.
 With review-only authority, write the selected review records and report needed changes at their locators.
 Apply the writing rules when actual correction is also assigned.
+Route an authorized correction by its object and mathematical effect. [Mathematical content and manuscript review](#mathematical-content-and-manuscript-review)
 
 <a id="manuscript-revisions"></a>
 ### Current manuscript revision opinions
@@ -487,7 +489,9 @@ The agent creating, retiring or changing a document updates only its affected na
 Write a coherent reader-facing argument with its actual definitions, hypotheses, proof or precise citations and result limits.
 Use the effective writing choices for terminology developed during exploration.
 Preserve mathematical and source attribution.
-For changed or defective mathematics, update its responsible evidence and assessments before manuscript adoption. [Problem routing](records.md#mathematical-issues-and-reliance)
+When a typo occurs only in the manuscript TeX and the backing C is accurate, limit the correction to the manuscript.
+For a genuinely minor local slip in a backing fixed C or L, the responsible author corrects the existing version under the [in-place boundary](records.md#in-place-maintenance-and-logical-repair) without a new physical `vN`, decision or replacement `R` for that edit.
+For a substantive mathematical defect or change in the backing material, update its responsible version, assessment and review evidence before manuscript adoption. [Problem routing](records.md#mathematical-issues-and-reliance) · [Corrections and reopening](proof-audits.md#corrections-and-reopening)
 
 Use [Claim organization](claims.md#lemma-extraction-and-approval) for internal extraction and the actual authority for main-theorem designation or an objective change.
 Preserve the complete original argument if a lemma-based proof is developed and map the manuscript to the version actually used.

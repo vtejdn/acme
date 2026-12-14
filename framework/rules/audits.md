@@ -29,8 +29,9 @@ Check whether the review covers the version now being used.
   Framework review is agent inspection; human authorship, advice and authorization remain separate facts.
   Agreement between agents is not evidence in place of an argument.
   For project proof reviews, apply the [review arrangements and input disclosure](proof-audits.md#review-arrangements).
-- A material correction must identify the affected source units and project claims, review their downstream dependencies, and update the affected source or Claim assessments in their responsible records.
-  Bind a new formal recheck under the [fixed finding correction rule](proof-audits.md#corrections-and-reopening).
+- For a substantive material correction, identify the affected source units and project claims, check their downstream dependencies, and update the affected source or Claim assessments in their responsible records.
+  Bind a new formal recheck for that correction under the [fixed finding correction rule](proof-audits.md#corrections-and-reopening).
+  Administrative maintenance and genuinely minor local slips within the [in-place boundary](records.md#in-place-maintenance-and-logical-repair) require no assessment update, new decision or formal `R` recheck for that edit.
 
 Manuscript-specific review belongs with its document under the [manuscript review rules](writing.md#manuscript-review-and-mathematical-provenance).
 Project-mathematics R findings retain their actual C/T/computation targets and coverage.

@@ -228,7 +228,8 @@ These proof labels are local to the claim and are not new Claim IDs or mathemati
 
 For a genuinely distinct research variant or proof approach needing separate retention, use an appropriate physical version within the [core mathematical topic](records.md#mathematical-topic-families-and-necessary-versions), preserving necessary arguments, dependencies and evidence scope.
 Keep meaningful failed and alternative versions available even without a current consumer.
-Meaning-preserving maintenance follows the separate in-place rule; byte changes alone do not create a new review obligation.
+Use the [in-place boundary](records.md#in-place-maintenance-and-logical-repair) for administrative maintenance and genuinely minor local slips.
+Byte changes alone create no new physical `vN` or review obligation.
 For [same-author transfer](intake.md#task-and-manuscript-collection), first collect all extant selected-family versions and their actual inputs, then apply the [concrete duplicate-comparison rule](records.md#same-author-transfer-and-duplicate-comparison) before reducing any repeated content.
 An adequate C retains its complete necessary statement and argument; overlap with L or another kind does not erase meaningful alternative proofs, failed versions, exact decisions or their actual evidence roles.
 

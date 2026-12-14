@@ -80,7 +80,8 @@ Use the [shared handoff](rules/public-support.md#research-board-worklist-and-han
 
 ## Complete, pause or stop a Task
 
-Apply the actual Task decision and effective execution conditions. [Task decisions](rules/tasks.md#task-records) · [Execution limits](rules/execution.md#current-contents-and-retained-limits)
+Apply the actual Task decision and effective execution conditions. [Task decisions](rules/tasks.md#task-records) · [Task and execution responsibility](rules/execution.md#responsibility-and-version-boundary) · [Execution limits](rules/execution.md#current-contents-and-retained-limits)
+Apply the [host stop safeguards](rules/execution.md#host-supported-continuous-execution) when an effective stop applies to a host run.
 Complete the [required independent full-chain review](rules/proof-audits.md#independent-review-obligations) before recording proof Task completion.
 Retain active status and report the review obligation when independence is unavailable.
 
@@ -125,15 +126,19 @@ Use the [common repair and disposition rules](rules/records.md#material-error-ha
 
 ## Inspect local mathematical materials under current rules
 
-Use the [inspection rule](rules/records.md#inspect-local-materials) at the assigned scope.
+Apply the [explicit maintenance entry](rules/records.md#local-material-maintenance) and the [inspection rule](rules/records.md#inspect-local-materials) at the assigned scope.
+Classify issues under [common problem handling](rules/records.md#material-error-handling) and use the [rolling worklist rules](rules/records.md#sole-rolling-worklist-and-current-edits) for authorized updates.
 
 ## Repair local mathematical materials
 
-Use the [repair and self-check rule](rules/records.md#repair-local-materials), with further verification as warranted by the actual issue or assignment.
+Apply the [explicit maintenance entry](rules/records.md#local-material-maintenance) and the [repair and self-check rule](rules/records.md#repair-local-materials).
+Use the [in-place and next-version boundary](rules/records.md#in-place-maintenance-and-logical-repair) and determine further verification under [common problem handling](rules/records.md#material-error-handling).
+Apply the [rolling worklist rules](rules/records.md#sole-rolling-worklist-and-current-edits) when recording or clearing an issue.
 
 ## Accept repairs to local mathematical materials
 
-For an assigned acceptance, use the [checked-scope rule](rules/records.md#accept-local-material-repairs) and the [review arrangement](rules/workflow.md#material-maintenance-contexts).
+For an assigned acceptance, apply the [explicit maintenance entry](rules/records.md#local-material-maintenance), the [checked-scope rule](rules/records.md#accept-local-material-repairs) and the [review arrangement](rules/workflow.md#material-maintenance-contexts).
+Apply [common problem handling](rules/records.md#material-error-handling) and the [rolling worklist rules](rules/records.md#sole-rolling-worklist-and-current-edits) within the checked scope.
 
 ## Maintain shared materials or resolve a conflict
 

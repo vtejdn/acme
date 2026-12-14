@@ -122,8 +122,12 @@ Check actual applicability and assess the actual inherited review applicability 
 <a id="navigation-maintenance"></a>
 ## Navigation and Artifact Maintenance
 
-The same established human may update links, nearby ownership labels, layout, spelling and wording in that human's reviewed documents in place when the mathematical content, dependency use and review conclusions are unchanged; this maintenance needs no new material or C/T version, mathematical review, or formal correspondence artifact solely for the edit.
-Check actual meaning: a sign, quantifier or hypothesis correction, or a link invoking a different statement, edition, supporting argument, adoption scope or later check, follows the substantive-change rules.
+The same established human may correct genuinely minor local slips and maintain links, nearby ownership labels, layout, spelling and wording in place in their own reviewed documents. [In-place boundary](records.md#in-place-maintenance-and-logical-repair)
+Preserve the intended mathematics, proof structure, dependency use and review conclusions.
+Such edits alone require no new material or C/T version, decision, mathematical review or formal correspondence artifact.
+Judge sign, quantifier and hypothesis corrections by their actual mathematical effect.
+Apply the substantive-change rules when a correction changes the intended statement, hypotheses, quantifiers, domain, reasoning or dependencies, or invalidates prior review coverage.
+A link invoking a different statement, edition, supporting argument, adoption scope or later check follows the substantive-change rules.
 Under the [collaboration boundary](identity.md#collaboration-maintenance-and-conflicts), locator-only repair preserving the actual object, mathematical meaning and adoption/review scope is shared maintenance within actual authority, including corresponding exact input references in another human's reviewed material.
 Keep the actual reviewed input and review scope when repairing its locator.
 A different human's other substantive corrections and general body or layout changes belong in the correcting human's own suitable material with exact references.
@@ -215,6 +219,7 @@ Preserve earlier adopted finding rows and scopes.
 
 A review outcome remains open to concrete objections.
 Identify the failed implication, quantifiers, affected material and downstream uses.
+The responsible author corrects genuinely minor local slips in place under the [in-place boundary](records.md#in-place-maintenance-and-logical-repair) without creating a new physical `vN`, adding a decision or requiring a new `R` finding.
 Place substantive mathematical repairs in the next physical version under the [version and repair boundary](records.md#in-place-maintenance-and-logical-repair).
 Update necessary consumers to adopt exact repaired inputs and applicable reviews.
 Check the actual changed interfaces and derive navigation when needed, optionally using `python scripts/render-research-navigation.py` after the relevant batch settles.

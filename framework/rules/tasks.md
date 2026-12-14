@@ -56,7 +56,7 @@ Retirement preserves unfinished obligations; contract variants within the same c
 
 An unchanged contract can retain its selected decision while substantive findings or necessary current conditions are updated.
 A completed Task with a substantive contract, supporting-selection or dependency change requires explicit reopening or a new applicable completion decision and review.
-Harmless locator/layout maintenance retains its existing mathematics and completion scope.
+For fixed T, administrative maintenance and genuinely minor local slips within the [in-place boundary](records.md#in-place-maintenance-and-logical-repair) retain the existing mathematics and completion scope without a new physical version, decision or review.
 
 A new completed decision selects its exact contract, actual fixed support/dependencies and applicable fixed R findings.
 The review must explicitly bind the checked contract and every selected support/dependency using [Review bindings](../material-format.md#review-bindings-for-new-accepted-decisions).

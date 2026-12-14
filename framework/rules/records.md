@@ -47,7 +47,7 @@ Whole-container copying and passing parsers/links establish neither.
 Keep ranges, dates and source revisions when they identify the mathematical scope, evidence or actual decision under the common retention rule.
 Do not replace retired hashes with invented inspection history.
 
-Meaning-preserving wrapper, title-depth and relative-link maintenance can remain in place only while the actual argument, targets, hypotheses, decisions, verdicts and provenance keep their meaning.
+Apply the [in-place boundary](#in-place-maintenance-and-logical-repair) to administrative maintenance and genuinely minor local slips, preserving actual decisions, verdicts and provenance.
 A changed mathematical argument or dependency follows revision/adoption rules; later changes to authored bodies follow the same-human and separate-correction boundary below.
 Run checks relevant to changed behavior after inspecting content.
 
@@ -128,9 +128,16 @@ Maintain essential J inputs and distinct evidence in the numbered group, using `
 
 ### In-place maintenance and logical repair
 
-Limit in-place changes to fixed C/T/R/L, including older C, to administrative maintenance and genuinely minor local slips that preserve the proof structure, mathematical scope and applicability of existing reviews.
+Within the responsible author's authority, limit in-place changes to fixed C/T/R/L, including older C, to administrative maintenance and genuinely minor local slips.
+Preserve the intended mathematics, proof structure, mathematical scope, dependency interfaces and applicability of existing reviews.
+Minor local slips include obvious local spelling, symbol, index, sign or constant typos whose intended mathematics is clear in context.
 Check what the edit changes for its actual inputs, consumers and reviews.
-A substantive repair to reasoning, dependencies, scope, auxiliary constructions or domains, including retirement of erroneous L reasoning, requires the next physical vN of the same family when the topic is unchanged.
+An edit within this boundary needs no new physical `vN`, new decision or new or repeated `R` review.
+
+A repair is substantive when it changes the actual statement, hypotheses, quantifiers, domain, dependencies, auxiliary constructions or reasoning, or invalidates prior review coverage.
+This includes correcting a sign, index or quantifier error that changes the mathematical conclusion or the validity of the argument, and retiring erroneous L reasoning.
+For a substantive repair on the same topic, use the next physical `vN` of the same family.
+Obtain the applicable re-review of the repaired version. [Corrections and reopening](proof-audits.md#corrections-and-reopening)
 Bind any new adoption to the actual version, evidence and review. [Claim correction rules](claims.md#dependencies-and-corrections)
 
 Preserve every adopted R finding's reasoning, binding, relationship, verdict and recorded time at its original scope.
@@ -291,7 +298,8 @@ Would this conditional reduction help your current argument?
 ## Common handling of material problems
 
 Identify the object, applicable rules, actual issue, affected consumers and author authority.
-Use [maintenance](#pending-literature-work) for conformity and outstanding literature preparation and [erratum](#mathematical-issues-and-reliance) for substantive local defects.
+Use the [maintenance worklist](organization.md#material-maintenance-worklist) for continuing conformity issues under the [rolling worklist rules](#sole-rolling-worklist-and-current-edits).
+Use that worklist for [outstanding literature preparation](#pending-literature-work) and use [erratum](#mathematical-issues-and-reliance) for substantive local defects.
 An incorrect reference affecting assumptions, the theorem used or the logical chain follows the mathematical [repair and version boundary](#in-place-maintenance-and-logical-repair), [Claim correction rules](claims.md#dependencies-and-corrections) and [required reviews](proof-audits.md#independent-review-obligations).
 Manuscript writing and writing-rule reviews follow the [document rule](writing.md#document-choices-and-final-review).
 
@@ -311,27 +319,30 @@ Select research, changes to T/E and any expanded scope through their own authori
 <a id="inspect-local-materials"></a>
 ### Inspect without repairing
 
-Inspect the selected materials and necessary inputs and consumers against current applicable rules at the requested depth.
+Inspect the selected materials and necessary inputs and consumers against current applicable rules at the requested depth. [Explicit maintenance entry](#local-material-maintenance)
+Classify issues and determine any escalation under the [common problem handling rule](#material-error-handling).
 Report specific issues with their scope, rule and locator, along with any unchecked scope.
-Record continuing issues in the responsible worklist within authorized writing scope.
+Record continuing issues in the responsible worklist within authorized writing scope. [Worklist updates and clearing](#sole-rolling-worklist-and-current-edits)
 Preserve separate references with distinct purposes or review scope, even when their URLs coincide.
 
 <a id="repair-local-materials"></a>
 ### Repair and self-check
 
-Verify the problem and actual requirements before editing.
-Check the repair against them and read its affected consumers.
-Record only what remains to be done, including specifically required audits and their scope.
+Verify the problem and actual requirements before editing. [Explicit maintenance entry](#local-material-maintenance) · [Problem handling and verification](#material-error-handling)
+Apply the [in-place and next-version boundary](#in-place-maintenance-and-logical-repair) to the correction.
+Check the repair against those requirements and read its affected consumers.
+Record only what remains to be done, including specifically required audits and their scope. [Worklist updates and clearing](#sole-rolling-worklist-and-current-edits)
 A disproved report can be cleared with its actual reason under the same affected-author rule.
 
 <a id="accept-local-material-repairs"></a>
 ### Accept and clear only the checked scope
 
-When assigned an audit, inspect the original issue, requirements, actual changes and necessary consumers.
+When assigned an audit, inspect the original issue, requirements, actual changes and necessary consumers. [Explicit maintenance entry](#local-material-maintenance) · [Common problem handling](#material-error-handling)
 Report concrete findings and unchecked scope.
 Repair stays a separate assignment.
 For another participating author's material, provide the finding for that author's agent to confirm and clear.
 For external originals, apply the [receiving-side rule](#receiving-side-local-disposition).
+Apply the [worklist clearing rules](#sole-rolling-worklist-and-current-edits) within the assigned scope.
 
 ### Sole rolling worklist and current edits
 
