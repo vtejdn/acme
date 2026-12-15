@@ -219,6 +219,8 @@ For an authorized internal reorganization use the [Claim rules](claims.md#lemma-
 
 Maintain separate rolling lists for unresolved conformity or literature preparation, substantive local mathematical issues and messages. [Locations](organization.md#material-maintenance-worklist)
 Keep each item once with relevant version or source locator, concrete issue or addressee, actual human attribution and next action.
+Use the [common work-start checks](workflow.md#shared-repository-work-starts) for pre-work erratum inspection and daily or incoming-update maintenance and message checks.
+Identify the affected human author on the maintenance or erratum item itself and treat that entry as the sole notice for the issue.
 Use the true sending time for messages.
 Link supporting mathematics and evidence from their own responsible homes.
 

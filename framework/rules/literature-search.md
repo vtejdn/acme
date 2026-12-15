@@ -4,7 +4,7 @@
 
 Research in a Git working repository with a configured remote follows the [common work-start update](workflow.md#shared-repository-work-starts) in every actual exploration round, independently of the conditional external-search triggers below and without repeating an already adequate literature search.
 Reuse adequate local knowledge first under [common source preparation](literature.md#source-preparation).
-When adequate evidence is missing, use [searchable contents](literature.md#searchable-contents) and [progressive reading](literature.md#progressive-reading) to look for the needed edition and passages locally before any necessary external search.
+When adequate evidence is missing, search local ingestion overviews in `mathematics/audits/literature/` alongside U and [searchable contents](literature.md#searchable-contents), and use [progressive reading](literature.md#progressive-reading) to locate the needed edition and passages before any necessary external search.
 Respect the [material-access rules](literature.md#unpublished-material) before external searches or transfers.
 
 For an initial mathematical inquiry, apply the [common inquiry-to-research boundary](workflow.md#from-an-inquiry-to-approved-research).

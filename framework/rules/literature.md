@@ -4,7 +4,8 @@ All fixed L reading notes and mathematical supplements belong in mathematics/led
 Source audits contain author-owned rolling U and source navigation, reusing adequate C/U/L rather than duplicating inspections.
 Bibliographic identity belongs to references.bib; concise useful edition/source explanations belong to the source-specific README, and inspected mathematics and limits belong to U or an adequate existing responsible material.
 Under the [agent/tool responsibility](workflow.md#agent-and-tool-responsibilities), the agent judges work identity, reference value, edition suitability and completeness, mathematical applicability, evidence adequacy, necessary acquisition and unresolved scope.
-Literature preparation and source audits exclude associated Lean code unless its audit is explicitly requested under the [default audit scope](literature-audits.md#default-audit-scope).
+Companion proof-assistant code requires an explicit audit request under the [default audit scope](literature-audits.md#default-audit-scope).
+That rule permits preparing and inspecting formalization code as primary literature when the needed mathematics lacks adequate natural-language exposition.
 
 <a id="source-preparation"></a>
 ## Common source preparation
@@ -35,6 +36,7 @@ For source reading, verify the selected edition and inspect the passages require
 Register complete definitions, terminology and symbols through the [definition index](definitions.md#complete-content-and-registration), preserving source conventions and application limits.
 Reuse adequate inspection without a full-paper audit merely for a bibliographic or stylistic use.
 Prepare or reuse [searchable contents](#searchable-contents) when the selected source actually supplies a contents list.
+For active ingestion, create or update the [discovery overview and index entry](#discovery-overviews-on-active-ingestion).
 Use [progressive reading](#progressive-reading) and the [source-audit rules](literature-audits.md) at the needed depth.
 Reuse adequate, locatable evidence of a source problem at its existing U/C/L and use a suitable U when evidence needs supplementation or a distinct finding needs its own record.
 See [Mathematical issues and reliance](records.md#mathematical-issues-and-reliance).
@@ -54,8 +56,8 @@ For standalone updates, selected intake and explicit key renaming, check the ord
 <a id="local-pdf-storage"></a>
 ## Local Source Storage
 
-Original PDFs, HTML and selected related resources use the Git-ignored logical entrance mathematics/literature/pdf/.
-PDFs retain flat filenames; HTML and related resources use a directory named by the established work key.
+Original PDFs, HTML, retained formalization files and selected related resources use the Git-ignored logical entrance `mathematics/literature/pdf/`.
+Keep PDFs flat and place HTML, formalization files and related resources in `mathematics/literature/pdf/<key>/` using the established work key.
 The entrance is an ordinary ignored directory or one top-level directory junction to an authorized private directory outside the checkout.
 Symbolic links and nested linked paths are unsupported.
 Original files stay local and outside Git/GitHub, framework copying and authored-material intake, even when publicly available elsewhere.
@@ -96,13 +98,30 @@ Report the actual access failure, invalid format, changed input or missing mathe
 A source-specific mathematics/audits/literature/SourceKey/readme.md may contain concise sections for actual human authors.
 Record useful preprint/publication editions, public addresses, logical original links, page correspondences, edition differences and use limitations, with navigation to that author's U.
 Reuse shared facts by reference and keep canonical bibliographic fields in references.bib; require no per-author fields, empty sections or per-file registration.
-A retained file alone requires neither a README entry nor an empty U.
+Passive retention of an original remains outside source-note and U registration.
 Respect actual disclosure restrictions; author sections do not grant permission to expose restricted notes or private setup.
 
 U identifies the edition explanation actually inspected and its precise passage and scope.
 Changing a current source link does not change the edition inspected by an existing U; keep still-needed earlier-edition explanations locatable.
 Compare affected statements, hypotheses and proof interfaces before changing applicability or carrying a check forward.
 Keep necessary real dates at their known precision, without mandatory acquisition dates, invented events or a complete download/version history.
+
+#### Discovery overviews on active ingestion
+
+Within actual writing and disclosure authority, create or update a concise shared top-level overview section in `mathematics/audits/literature/<SourceKey>/readme.md` on active ingestion, even for work that needs no U audit.
+This applies when obtaining an original for research, ingesting a supplied source at the human's instruction or registering and inspecting a primary formalization source.
+Mark the overview as unaudited discovery material and add a brief link with that label to `mathematics/audits/literature/index.md` if the overview is not already listed.
+
+State the inspected edition or commit and reading scope.
+Describe the key objects and searchable terms, including common aliases, the main results and properties with precise locators, the main proof ideas and the relevant hypotheses and limits visible in the inspected parts.
+For a paper or preprint, use the abstract, introduction, main theorem statements and proof overview to the depth the source and use warrant.
+For a book or monograph, prepare or reuse its [searchable contents](#searchable-contents), link them from the overview and use the preface, introduction and contents to describe its scope, main chapter topics, methods and keywords.
+For a primary formalization source, summarize the inspected module's main declarations, definitions and proof strategy.
+
+Base the mathematical summary on passages actually inspected and use titles and metadata for identification.
+Write concise original prose within copyright and [unpublished and restricted material](#unpublished-material) limits.
+Keep the work scoped to actively ingested sources, with bare bibliographic registration, passively retained originals and unselected older holdings outside this step.
+Use the overview to locate the exact passage or adequate existing inspection and apply the [external-input acceptance rules](literature-audits.md#accepted-external-inputs) before relying on a theorem.
 
 <a id="actual-source-holdings"></a>
 ### Complete contributions and partial sources
@@ -166,6 +185,7 @@ Check the actual final URL and bytes against the intended work and edition.
 Inspect a response's intended format, readable content, title, authors and edition before using it as the selected original.
 HTTP success or a filename suffix does not establish that a response is the intended paper.
 Keep useful original locators and edition/use restrictions in concise author source notes.
+When retaining an original on active ingestion, complete the [discovery overview and index entry](#discovery-overviews-on-active-ingestion) from the material actually inspected.
 
 When a necessary original cannot be obtained from permitted public sources, tell the human author directly which work is needed, any known edition and public address, the actual barrier and the resulting use limitation.
 Retain a continuing useful limitation in the corresponding author's source notes or actual consumer.
@@ -219,12 +239,12 @@ Read or audit the source when the actual mathematical use requires it.
 
 ## Progressive Reading and Audit Triggers
 
-These rules cover monographs, papers, and unpublished manuscripts.
+These rules cover monographs, papers, unpublished manuscripts and formalization sources selected as primary literature.
 Adding a source does not assign a full audit.
 During actual source preparation, establish the work, edition, publication status, access restrictions and intended use from the source facts.
 Keep useful edition and access limitations in concise author-owned source notes, without mandatory fields, acquisition dates or an exception account.
-Inspect the title page and, as useful, the abstract, contents, index, or preface; label subject tags as provisional.
-User-supplied sources may be retained for future research without an active goal, an empty U or a source-note entry.
+Inspect the title page and useful front matter, or the repository and declaration locators for a primary formalization source, and label provisional subject tags accordingly.
+For an actively ingested original, use the [discovery-overview rule](#discovery-overviews-on-active-ingestion) at the actual reading scope.
 Do not invent a research objective or claim that unread chapters have been reviewed.
 
 For each research task, follow this sequence.
@@ -233,7 +253,7 @@ Stop advancing when enough evidence is available; do not wait until a proof atte
 
 1. State the question and identify the definition, result, method, or decision that needs evidence.
    Reuse adequate U/C/L and source notes, checking their inspected editions, exact passages, actual grounds and unchecked dependencies.
-2. If reviewed material is insufficient, search unaudited local sources: use the [searchable contents route](#searchable-contents) and source indexes, then relevant terminology, equivalent formulations, theorem names, and citation leads.
+2. If reviewed material is insufficient, search [ingestion overviews](#discovery-overviews-on-active-ingestion) in `<SourceKey>/readme.md` alongside U, [searchable contents](#searchable-contents), source indexes and `references.bib`, using relevant terminology, equivalent formulations, theorem names and citation leads.
    Trigger this step for a missing input, unclear convention, new mathematical lead, suspected conflict, or changed source version.
    Do not wait for a whole-source audit.
 3. Read a promising passage with enough surrounding material to resolve notation and hypotheses.
@@ -260,7 +280,7 @@ Existing full-source audits retain their documented scope; this policy neither d
 
 ## Unpublished and Restricted Material
 
-Distinguish in the responsible source explanation the actual source type (for example, paper, monograph, or lecture notes), publication status (`published`, `preprint`, `draft`, or `unknown`), and access classification (`public`, `restricted`, or `unknown`).
+Distinguish in the responsible source explanation the actual source type (for example, paper, monograph, lecture notes or formalization repository), publication status (`published`, `preprint`, `draft`, or `unknown`), and access classification (`public`, `restricted`, or `unknown`).
 Apply those facts to the exact source edition; no fixed field table is required.
 A preprint whose public release has been verified follows the public-literature rules even if it has not appeared in a journal.
 Private revisions, annotations, and accompanying communications do not inherit that public classification.
@@ -349,6 +369,7 @@ Do not overwrite a U's inspected edition with a different canonical primary edit
 ## 3. Citations Elsewhere in the Repository
 
 Use the canonical key with the actual source edition and exact theorem/definition/equation/section or page locator needed for the claim.
+For primary formalization sources, cite the pinned release or commit, file path and declaration name.
 The first substantive use may link an original, an explicit edition explanation or adequate exact inspection evidence at its responsible U/C/L home.
 A rolling U supplies current reusable source understanding; it is not a frozen whole-body proof input or a certificate of past R coverage.
 The consuming argument retains sufficiently precise external statements, hypotheses, edition, locators and adopted scope.
@@ -370,10 +391,11 @@ Keep actual source, applicability and inspection gaps explicit at the affected u
 2. Establish true bibliographic and access facts and respect disclosure restrictions.
 3. Maintain the stable canonical key and necessary bibliographic fields for a confirmed work, with only useful author-specific edition notes and real use limitations.
 4. For a necessary original, follow the local-first order, verify the selected edition, format and content, and complete preparation by reuse, acquisition or a [reported failure](#literature-acquisition).
-5. Keep actual inspected mathematics and limits in U or adequate C/L.
+5. For active ingestion, maintain the [discovery overview and its index link](#discovery-overviews-on-active-ingestion).
+6. Keep actual inspected mathematics and limits in U or adequate C/L.
    Register applicable complete definitions through the [definition index](definitions.md#complete-content-and-registration).
-6. Reuse or prepare actual same-edition contents when supplied, reporting unfinished work accurately.
-7. Repair affected source notes, U, contents and downstream references, preserving actual objects, hypotheses, adoption and review scope under [shared maintenance](records.md#substantive-material-retention).
+7. Reuse or prepare actual same-edition contents when supplied, reporting unfinished work accurately.
+8. Repair affected source notes, U, contents and downstream references, preserving actual objects, hypotheses, adoption and review scope under [shared maintenance](records.md#substantive-material-retention).
 
 The presence or number of preparatory originals alone creates no registration, cleanup, download or audit duty.
 Ordinary startup and shared-material operations do not inventory their local availability.

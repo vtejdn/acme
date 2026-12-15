@@ -89,11 +89,12 @@ Mathematical definitions, source facts and their evidence retain their existing 
 
 ### Active summarization and rolling maintenance
 
-Before delivering a substantive reply or writing result, judge whether the actual feedback, instructions and results from the work supply a lasting choice or a reusable lesson.
-When they do, compare with the applicable current entries and complete the necessary authorized update at its responsible home before delivery.
+When the [work-round closeout](workflow.md#exploration-round-closeout) calls for memory consolidation, judge whether actual feedback, instructions or results supply a lasting conversation or writing choice or a reusable lesson.
+When they do, compare with current entries and complete any authorized update at its responsible profile or manuscript home before scoped Git delivery and before returning the substantive reply or writing result.
 This bounded retention is part of the requested work and needs no separate request to remember it, subject to explicit limits on writing or retention and the actual author's write scope.
 Record explicit lasting choices at their applicable preference or manuscript home; retain inferred reusable experience in the actual author's communication or writing notes with the scope needed for correct reuse.
 A single concrete result can support useful advisory guidance; retain only what the feedback or observed result supports.
+The main agent alone consolidates and writes updates to `profiles/<human>/` for the round, using relevant observations reported by delegates and respecting the existing author boundaries.
 
 Summarize retained experience as clear, general current guidance.
 Revise, combine or remove entries as understanding improves, consolidating overlapping lessons rather than appending one entry after each exchange or revision.
@@ -108,8 +109,9 @@ Record a durable choice explicitly adopted in that exchange at its applicable pr
 
 ### Reading and tool boundaries
 
-Before ordinary repository dialogue, identify the actual human and topic, then read that person's applicable communication choices, relevant `communication/notes.md` sections and shared terminology.
-This includes mathematical dialogue under the [conversation norm](organization.md#mathematical-conversation) and work discussions such as updates, handoffs or how to communicate.
+Apply the [independent-review isolation rule](workflow.md#isolated-independent-review) before selecting personal guidance or memory for a review.
+Identify the actual human and topic and, where personal guidance is in scope, confirm at work start and before any substantive reply to that human that the applicable `communication/readme.md`, relevant sections of `communication/notes.md` and shared `terminology.md` have been read and applied.
+Apply this to mathematical conversation, work reports, closeout summaries and handoffs. [Conversation norm](organization.md#mathematical-conversation)
 
 For manuscript writing or a directly requested edit, identify the responsible writer(s) and document scope, then read the current manuscript, its effective choices, applicable `writing/notes.md` and shared terminology before editing.
 This applies whether the request describes changes directly or names selected revision findings.
@@ -120,7 +122,8 @@ For a requested summary of writing rules, resolve the requested source and scope
 For an explanation of common rules, read the selected framework rules.
 For a summary of the author's conventions or actual revision experience, read the applicable author and manuscript choices, relevant writing notes and shared terminology, together with the feedback or examples needed for that summary.
 
-Select only guidance relevant to the actual work and reuse adequate current-context reading while it remains applicable to the same owner and scope, without loading every profile file for each response.
+Reuse adequate current-context reading of the relevant guidance while the owner, scope and file state still apply.
+Read the applicable files when they are first needed and reload relevant guidance after a long multi-round run, after context compaction or when Git synchronization or closeout summarization updates it.
 Absent notes leave the common defaults usable, without a startup creation or whole-profile reading requirement.
 Keep shared notes suitable for the [existing profile visibility](organization.md#machine-local-locators), retaining concise nonsensitive guidance rather than raw private exchanges or speculation about the author.
 Mathematical evidence, research status and execution authority retain their responsible homes.

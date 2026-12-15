@@ -72,20 +72,42 @@ Report actual results and limits proportionately.
 <a id="shared-repository-work-starts"></a>
 ## Repository work starts
 
-Refresh the applicable project branch at the start of a new assignment, a resumption or a new autonomous research round.
-Establish the activity, working repository and explicit limits from the current local entrances first.
-Complete the [first-installation target check](../agent-actions.md#first-install-empty-target) first when applicable.
-The responsible main agent obtains fresh facts, coordinates integration and reads affected current materials before substantive work. [Project update and integration](identity.md#shared-repository-updates-and-integration)
+Use this work-start sequence for repository conversations and work, including new assignments, resumptions and each autonomous research round.
+First establish the actual instruction, human operator, repository, explicit limits and any applicable review arrangement from the current local entrances.
+For first installation, apply the [empty-target check](../agent-actions.md#first-install-empty-target) and proceed directly to [Install the framework](../agent-actions.md#install-the-framework) after confirming the target is empty.
+
+The remaining startup steps apply to installed projects within their [review isolation boundaries](#isolated-independent-review).
+Read the [installed metadata](../version.json), apply [current-rule reading](#proportionate-execution) and run the separate [official daily check](../versioning.md#official-version-check) at its applicable scope.
+The responsible main agent refreshes the applicable Git branch and board topics, coordinates integration and reads affected current materials before checking the shared coordination lists. [Project update and integration](identity.md#shared-repository-updates-and-integration)
+Load applicable communication guidance and terminology for the current human under the [personal reading rules](preferences.md#reading-and-tool-boundaries).
 
 Reuse the same actual result during continuous work and delegation while it applies.
 A new branch state or a phase needing fresh facts triggers a refresh.
 Honor explicit offline, read-only or fixed-input limits and preserve protected local work.
-The daily [official version query](../versioning.md#official-version-check) is a separate action.
+
+### Isolated independent review
+
+For an isolated independent review, use only the scoped review inputs, applicable rules and explicit human requirements. [Proof review](proof-audits.md#review-arrangements) · [Manuscript review](writing.md#reviewing-a-manuscript) · [Maintenance review](#material-maintenance-contexts)
+Skip automatic loading of communication guidance and terminology, and read only coordination-list entries permitted as scoped review inputs. [Personal reading rules](preferences.md#reading-and-tool-boundaries)
+Keep proposer discussion and author defenses outside the initial review and withhold prior conclusions until the reviewer forms initial findings.
+In a targeted recheck, consult prior findings only at the scope and stage expressly permitted by the review arrangement.
 
 ### Check project remote updates
 
 Use [Git target and integration rules](identity.md#shared-repository-updates-and-integration) and, for shared delivery, [push preparation](identity.md#push-preparation).
 When participation is enabled, include the relevant board topics even with an unchanged Git tip after applying the [board receiving and evidence rule](public-support.md#review-adopt-and-deliver).
+
+### Check shared coordination lists
+
+Apply the [isolation rule](#isolated-independent-review) before opening any list for an isolated independent review.
+For ordinary work, check any existing `mathematics/erratum.md` before substantive work for entries affecting current inputs or materials or the current human author's other materials.
+Check `mathematics/maintenance.md` and `mathematics/messages.md` when present on the first work round of each UTC day and whenever an incoming Git update changes either file.
+Look for entries relevant to the current work or the current human author's materials and for messages addressed to that human.
+Reuse an applicable same-day check within a continuous session while the files are unchanged.
+Delegates reuse the main agent's coordination-check results and read the actual entries relevant to their assigned inputs.
+
+Apply current-work findings immediately within existing authority, including suspending reliance on defective inputs and handling in-scope routine maintenance.
+In the substantive reply, flag open collaborator-filed maintenance or erratum items affecting the current human author's other materials and unread messages addressed to that human outside the assignment. [Shared coordination](records.md#shared-mathematical-coordination)
 
 ### Integration capability and delegation
 
@@ -139,7 +161,7 @@ Apply [execution rules](execution.md#responsibility-and-version-boundary) when a
 
 First inspect the actual human assignment, applicable worktree, Task decision and necessary inputs.
 For research advancement, confirm prior authorization and the [effective execution conditions](execution.md#responsibility-and-version-boundary).
-Read applicable portions of maintenance, erratum and messages under the [coordination rules](records.md#shared-mathematical-coordination).
+Complete or reuse the [common work-start checks](#shared-repository-work-starts).
 Before relying on a version, check applicable objections and source evidence for that use.
 Preserve concurrent work and use ordinary reading and search to locate the relevant C/T/S and actual input versions.
 
@@ -233,6 +255,30 @@ Retain concise locators, applicable evidence, conditions and remaining gaps in t
 Reuse adequate Preparation and update it for actual changes.
 
 <a id="exploration-round-closeout"></a>
+## Closing a Work Round
+
+Apply this closeout to the actual conversation or work within its authority, beginning with the [research assessment](#closing-an-exploration-round) when an exploration round occurred.
+Read-only work uses the applicable reading and reporting steps.
+An [isolated independent reviewer](#isolated-independent-review) completes authorized review records and reports within the isolated scope, skipping automatic conversation-memory loading and consolidation.
+Delegates close within their assigned write and return scope and report lasting preference or lesson observations to the main agent, who alone writes the round's `profiles/<human>/` updates. [Active summarization](preferences.md#active-summarization-and-rolling-maintenance)
+The responsible main agent coordinates memory consolidation, Git delivery and human-facing replies, including communication guidance and collaborator notices, with specific steps delegated only by explicit assignment under their applicable rules.
+
+Complete authorized retention and incorporation at the responsible homes and maintain affected navigation.
+Preserve needed content and repair consumers before retiring redundant drafts.
+The main agent completes or specifically delegates any fixed retention needed for a bounded D/J handoff.
+Apply the same pre-delivery preservation rule to worthwhile derivations or counterexamples from bounded discussion when actual writing authority covers them.
+Check the changed materials and their affected consumers at the proportionate scope.
+Clear settled worklist entries under the [worklist disposition rule](records.md#sole-rolling-worklist-and-current-edits) and remove the round's disposable operational files under the [creator cleanup rule](organization.md#temporary-storage).
+
+Consolidate applicable conversation and writing guidance under the [active summarization rule](preferences.md#active-summarization-and-rolling-maintenance) before scoped Git delivery.
+Complete applicable delivery under [Git delivery](identity.md#submission-checks).
+Before the substantive reply, confirm or reload applicable communication choices, notes and terminology under the [personal reading rules](preferences.md#reading-and-tool-boundaries).
+
+Report what was obtained, actual checks, remaining dependencies and limits, and the next useful step.
+Include applicable notices from the [coordination lists](#check-shared-coordination-lists) and any due [official version reminder](../versioning.md#official-version-check).
+Report precise evidence and what remains when writing, authority, capabilities or stops limit retention.
+An effective stop takes precedence over further proof, review or organization beyond authorized conditions.
+
 ### Closing an Exploration Round
 
 Compare the round with the original Task and state the actual advance, exclusion or remaining gap.
@@ -241,16 +287,7 @@ Distinguish a reduction of the Task's central obstruction from gains within a me
 If the round yields only local refinements around an unchanged barrier, pause or narrow the branch in S and choose a falsification probe, an unexcluded global mechanism or a different route before the next round, subject to the human's fixed scope and priorities.
 For a stopped or completed Task, give the actual result or effective stop condition.
 Maintain the current S decision and continuation point under the [strategy rule](strategies.md#choosing-and-revising-a-route).
-
-Complete authorized retention and incorporation at the responsible homes.
-Preserve needed content and repair consumers before retiring redundant drafts.
-The main agent completes or specifically delegates any fixed retention needed for a bounded D/J handoff.
-Apply the same pre-delivery preservation rule to worthwhile derivations or counterexamples from bounded discussion when actual writing authority covers them.
-Report precise evidence and what remains when writing, authority, capabilities or stops limit retention.
-Complete applicable delivery under [Git delivery](identity.md#submission-checks).
-
-Report what was obtained, actual checks, any unresolved dependency and the next useful step.
-An effective stop takes precedence over further proof, review or organization beyond authorized conditions.
+For continuing autonomous research, return to the [common work start](#shared-repository-work-starts) before the next round for the applicable Git and board refresh and coordination checks.
 
 ## Workspace Boundaries
 

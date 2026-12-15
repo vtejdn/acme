@@ -9,11 +9,9 @@ The [user manual](user-manual/user-manual.md) ([用户手册](user-manual/用户
 
 ## To agents
 
-Start with the current human request and the scope it authorizes.
-Use the reading guidance in [AGENTS.md](AGENTS.md) and choose the matching action in the [agent action guide](framework/agent-actions.md).
-Read the rules that govern the chosen action and the materials needed for it.
-Follow the [work-start action](framework/agent-actions.md#start-a-work-round), including the applicable project remote update and daily official version check.
-The [current-rule reading duty](framework/rules/workflow.md#proportionate-execution) applies even when the public query is skipped or unavailable.
+For every repository conversation or assignment, use [AGENTS.md](AGENTS.md) and enter through [Start a work round](framework/agent-actions.md#start-a-work-round).
+Dispatch by the current human instruction and authority in the [agent action guide](framework/agent-actions.md) and read the governing rules and necessary materials for the selected action.
+Finish through [Close a work round](framework/agent-actions.md#close-a-round).
 
 For a requested first installation, use the [installation action](framework/agent-actions.md#install-the-framework).
 Confirm that the local project root and any target project remote are empty apart from Git setup before obtaining the installation files or writing to the target.

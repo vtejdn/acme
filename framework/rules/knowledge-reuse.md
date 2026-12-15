@@ -17,7 +17,7 @@ Before investing substantial work in a nontrivial intermediate claim, definition
 
 1. Check existing Claims, arguments, relevant source audits, related strategies, constructions, useful failures and prior search findings by the needed conclusion and problem features.
    Verify their actual conditions, scope and review limits.
-2. If those inputs are insufficient, look for applicable local sources under [common source preparation](literature.md#source-preparation) and use [progressive reading](literature.md#progressive-reading) for the actual question and edition.
+2. If those inputs are insufficient, search local ingestion overviews in `mathematics/audits/literature/` alongside U and searchable contents, and follow [common source preparation](literature.md#source-preparation) and [progressive reading](literature.md#progressive-reading) for the actual question and edition.
 3. If local mathematics and literature are insufficient, use the [public repository index](../../intake/reuse-repositories.md) to find related ACME results, proof mechanisms, source inspections, counterexamples, programs or inputs under the [relevant directory-refresh rule](literature-search.md#public-repository-discovery-and-reuse).
    Read the actual candidate materials and necessary context before judging applicability; an index summary or repository description supplies no accepted mathematical input.
 4. When those layers remain insufficient, search other external literature and primary sources for results, alternative formulations, proof techniques and counterexamples under the [search policy](literature-search.md#autonomous-literature-search).

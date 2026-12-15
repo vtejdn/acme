@@ -2,14 +2,25 @@
 
 ## Default Audit Scope
 
-Literature intake and source audits **exclude associated Lean code by default**.
-Include Lean compilation, code/proof inspection, theorem-to-paper comparison or axiom/trust checks only when explicitly requested.
-A request to audit a paper, including its full proof, does not by itself request an audit of accompanying Lean code.
-Apply the requested depth to the source's mathematical exposition and proof; a link to code or the source's claim of formal verification does not establish a local Lean audit.
-
-If a conclusion relies on an unchecked Lean step, identify that dependency and limit the assessment to the evidence actually inspected; do not silently expand the audit to code or claim that step was verified.
+When a source gives an adequate natural-language statement and proof, apply the requested audit depth to that exposition.
+Audit accompanying Lean code only on explicit request, even when the paper receives a full-proof audit.
+Apply that boundary to compilation, code or proof inspection, theorem-to-paper comparison and trust checks.
+Treat a code link as a locator and attribute any claim of formal verification to its source.
+Identify any dependency on an unchecked companion step and limit the assessment to the evidence actually inspected.
 An explicitly requested Lean audit follows the [proof-audit rules](proof-audits.md).
 This default adds no mandatory Lean checklist or report to ordinary source audits.
+Apply the same companion-code boundaries to other proof assistants.
+
+External proof-assistant code can serve as primary literature under ordinary source preparation and inspection when the needed statement, definition or proof lacks adequate natural-language exposition.
+Register the work under a canonical key in `mathematics/literature/references.bib` and pin the exact release or commit, file path and declaration name in the source notes and any U that inspects it.
+Keep any retained original files in the [local work-key group](literature.md#local-pdf-storage).
+In U, state the mathematics in natural language, unpack the definitions, hypotheses and quantifiers, and record implicit typeclass or ambient-structure assumptions, conventions such as totalized operations or default values, and the limits of inspection.
+Keep the source explanation and proof mechanism in U and put an adopted complete reusable natural-language proof or local adaptation in fixed C with explicit external source attribution. [Dependencies and corrections](claims.md#dependencies-and-corrections)
+Review a natural-language transcription as an ordinary mathematical proof, with local proof-assistant compilation optional. [Proof-audit rules](proof-audits.md)
+
+Report code reading, transcription and proof-assistant checking at their actual scope. [Evidential labels](claims.md#evidential-labels)
+Reserve "formally verified" for a recorded successful proof-assistant check of the relevant artifact in a pinned environment with the trusted axioms and assumptions stated and any placeholders such as `sorry` ruled out in the checked proof and its dependencies. [Verification boundaries](proof-audits.md#completion-and-verification-boundaries)
+For a transcribed proof, check correspondence of definitions, hypotheses and conventions and review the natural-language argument even when the formal code has been checked.
 
 ## Organization and Stable Units
 
@@ -30,7 +41,7 @@ Check same-namespace occupancy and original correspondence using the needed decl
 The author and that author's agents maintain U under actual authority, correcting or extending its current useful content without an edit-history log.
 A collaborator may write their own supplement/correction in the same source directory, cite the affected U and reuse sufficient existing work.
 Substantive corrections to another author's U remain that author's responsibility; agent roles and equal names transfer no authorship.
-Source README may contain concise author sections for useful preprint/publication editions, public addresses, logical originals, page correspondences, edition differences, use limitations and U navigation.
+The source README houses the shared [discovery overview](literature.md#artifact-source-association) for active ingestion and may contain concise author sections for useful editions, public addresses, logical originals, page correspondences, use limitations and U navigation.
 Do not require an empty author section, field table, complete bibliography duplicate or holding assertion.
 Each human maintains cross-machine validity of their links with agent assistance in actual scope; private setup stays private without path synchronization or availability certification.
 
@@ -70,7 +81,7 @@ True changes to an adopted input require corresponding reasoning and assessment 
 Formal arguments identify sufficiently precise external statements, hypotheses, edition, locators and adopted scope; a stable U link does not freeze its entire current body.
 Retain necessary earlier mathematical and review facts at their responsible home without recreating U snapshot history.
 
-The source index and source README provide concise navigation by author and full path, not another assessment, availability or acquisition authority.
+The source index and source README provide concise navigation to discovery overviews and source units identified by author and full path.
 For an unchanged-source key correction, maintain paths, anchors, author-specific allocation and actual consumers together under [coordinated maintenance](literature.md#coordinated-key-renaming).
 Preserve real source/transport facts and actually inspected scope, comparing affected uses before carrying checks to a revised external edition.
 Same-repository reuse prepares originals only when further reading is necessary; actual personal import and external intake complete selected necessary original preparation and report true failures under the [literature rule](literature.md#acquisition-before-u-reception).
@@ -140,6 +151,8 @@ Inspect the affected steps and necessary dependencies without automatically revi
 
 This distinction concerns mathematical reliance.
 It does not itself supply a proof-assistant theorem or establish formal verification; formalization must record the actual checked artifacts and dependencies under the [proof-audit rules](proof-audits.md).
+Under these rules, accept an established formal-library theorem after checking its pinned version and declaration, unpacked definitions and exact hypothesis correspondence and recording whether the code was read, transcribed or locally compiled,
+with a mathematically verified transcription or actual proof-assistant verification and correspondence required for nonstandard or unverified code.
 Existing source and project assessments change only after review of their concrete evidence, not automatically because this policy is clarified.
 
 ## Searches and Dependency Follow-Up
@@ -168,6 +181,7 @@ Describe the work/edition, passage, statement, hypotheses, proof steps and depen
 Distinguish located leads, statement reading, selected proof checks and a genuinely complete scoped inspection in ordinary prose, without an enumerated state or required three-field table.
 A source-level index links actual units and cannot label a whole monograph checked from a few results.
 A source author's assertion, acquisition, U presence, complete field list or successful tool check establishes no independent proof inspection.
+Use an ingestion overview in `readme.md` solely as a discovery lead and establish audited U, proof inspection or external-theorem acceptance from the corresponding evidence.
 Formal verification requires its own actual successful proof-assistant evidence.
 
 Keep useful findings, actual dates and reviewer relationships at the responsible inspection, without inventing unknown dates or retaining every edit/search process.
@@ -185,6 +199,7 @@ Project-mathematics R findings retain their actual C/T/computation targets and c
 
 ## Source audit index
 
-mathematics/audits/literature/index.md links source-unit identities and exact authoritative reading records, with a concise scope label where needed.
-Summaries link the units rather than create another acquisition or assessment record.
+`mathematics/audits/literature/index.md` links source-unit identities and exact authoritative reading records, with a concise scope label where needed.
+The index can also link `<SourceKey>/readme.md` with an explicit unaudited-overview label to aid discovery.
+Use the index for navigation to the responsible materials.
 The source-record author/maintainer updates affected manual entries after registration or relevant changes.
