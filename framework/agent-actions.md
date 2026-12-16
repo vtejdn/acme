@@ -56,7 +56,7 @@ Retain active status and report the review obligation when independence is unava
 
 #### Enable public research contributions
 
-Qualify the chosen site and maintain the project guide, invitation anchors and forwarding sentence. [Participation and invitations](rules/public-support.md#open-and-maintain-participation) · [Guide example](templates/public-support/invitation.md)
+Qualify the chosen site and maintain the project guide, invitation anchors and forwarding sentence. [Site checklist](templates/public-support/contract.md) · [Participation and invitations](rules/public-support.md#open-and-maintain-participation) · [Guide example](templates/public-support/invitation.md)
 
 #### Work on a public research invitation
 
@@ -72,6 +72,7 @@ Recheck the thread before retrying an uncertain send.
 #### Collect public research contributions
 
 Review actual posts and preserve applicable evidence, adoption and verified refutations under the [board review rule](rules/public-support.md#review-adopt-and-deliver).
+Number and acknowledge sponsors under the [sponsor attribution rule](rules/public-support.md#number-and-acknowledge-sponsors).
 Use the [shared handoff](rules/public-support.md#research-board-worklist-and-handoff) for unfinished steps.
 
 ### Literature, review and verification
