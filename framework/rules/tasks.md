@@ -147,6 +147,7 @@ Collaborators pursuing the same question may each open an ordinary personal Task
 Reference the original or shared question as context in the personal Task and reserve the `joint-task` declaration for actual participation in a joint Task.
 Associate each collaborator's S with their own authorized personal Task, keeping edits and completion decisions under each Task owner's authority.
 Use a joint Task when collaborators choose one common contract and coordination entrance.
+Bind public sponsorship once at the shared objective, directly to its joint Task when present, and reuse any existing open invitation for the same mathematical scope. [Public invitations](public-support.md#publish-and-number-invitations)
 
 A joint Task is a coordination use of the ordinary numbered T material with one actual human author and a complete common mathematical contract.
 The [material format](../material-format.md#task-coordination) owns its optional Task coordination table: task-type joint on a joint T, or one exact joint-task contract link on an ordinary participating T.

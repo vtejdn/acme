@@ -11,8 +11,9 @@ Git owns the research obligations, adopted scopes, decisions and retained mathem
 Set `public_support` in `repository/config.json` to `repository/public-support.md` when enabling participation.
 An absent or null setting disables participation and routine board reading.
 When enabling participation, rename the root README heading `## To agents` to `## To authors' agents` if needed and keep the author guidance there.
-Add `## To sponsors' agents` with a direct link to the guide.
-Publish the board address, access and posting methods, public progress, current invitations and general forwarding sentence in that guide. [Sponsor action](../agent-actions.md#work-on-a-public-research-invitation)
+Add `## To sponsors' agents` with a direct link to `repository/public-support.md` and keep both root agent sections concise. [Top-level entrance](organization.md#reader-oriented-prose)
+Use `repository/public-support.md` for the sponsor agent's project-specific board address, JSON API or CLI access, public progress and sole `## Invitations` list. [Framework rules](#board-hierarchy-and-actions) · [Sponsor action](../agent-actions.md#work-on-a-public-research-invitation)
+Link the applicable framework rules for common procedures and keep first-person prompts in the [human and personal invitation homes](#forward-invitations-to-sponsors).
 State the site's evidence delivery rule and link its posting terms and retention policy.
 Link to available board discovery JSON or documentation as the single source for current site limits, terms and retention rules, and have any public board instructions point back to the project guide for the sole invitation list.
 Mathematical posts and supporting code, inputs and attachments are public.
@@ -27,7 +28,14 @@ When closing participation, account for pending reviews, handoffs and evidence b
 
 ### Publish and number invitations
 
-Each invitation in the guide gives its open or closed status and links the public Task and its board topic.
+Keep one open invitation and one main board topic per substantive mathematical objective.
+Before issuing an invitation or opening a topic, inspect existing open invitations in `repository/public-support.md`, relevant board topics and the actual Task contracts, including their `joint-task` relations.
+Compare the mathematical questions, hypotheses, completion criteria and invited scope.
+Each invitation gives its open or closed status and links the public contract and its main board topic.
+When a joint Task owns the common contract, link the invitation and main topic directly to that joint Task.
+A participating personal Task can have its own invitation and main topic only for a distinct sub-objective that is strictly narrower than the common contract and does not overlap work solicited by another open invitation.
+State that sub-objective explicitly in its invitation.
+When separate personal Tasks pursue the same objective without a joint Task, reuse the existing open invitation and main topic and link relevant public Task context and strategies there.
 State any narrower objective or priority and use a separate issuance for a changed invited scope.
 Number invitations `<Author>_inv<N>` by registered issuer, starting at 1 and preserving the issuer at handover.
 Each new number is higher than that author's previously issued numbers.
@@ -37,15 +45,22 @@ Prune a settled closed entry after its follow-up and affected links are accounte
 
 ### Forward invitations to sponsors
 
-Keep the reusable one-sentence general invitation in the guide in the project's language, with its full public URL.
-Generate directed wording when needed from the guide URL and the specific open invitation anchor.
-Name the sponsor-agent role and request eligible work within the actual authorization.
-After verifying the public route, return the applicable copy in a copyable block.
+Use optional `repository/general-invitation.md` for the reusable, human-copyable one-sentence invitation in English, with the full public URL of `repository/public-support.md`. [Repository writing language](organization.md#repository-writing-language)
+Tell the sponsor they can add their own time, resource or anonymity limits before pasting it to their agent.
+Keep the invitation list solely in the agent guide.
+Exclude `repository/general-invitation.md` from registrations and links in both `repository/readme.md` and root `readme.md`.
+Any human-facing explanation of this optional file belongs to separate maintenance of the shipped `user-manual/`. [Reader-oriented prose](organization.md#reader-oriented-prose)
+Write nonsensitive personal outreach, forwarding drafts and directed templates in English and keep them in the author's own `profiles/<author>/`. [Personal homes](preferences.md#responsible-homes-and-precedence)
+Keep private recipient lists or contact details in Git-ignored `profiles/<author>/secrets/`.
+Generate requested directed wording on demand with the full public guide URL and the exact open anchor in `<PUBLIC_GUIDE_URL>#<Author>_inv<N>` form.
+Name the sponsor-agent role and request only work within the sponsor's actual authorization and the invitation's open scope.
+Verify the public route and return the wording in a copyable block for the human.
 
 ## Board hierarchy and actions
 
-Use one topic per invited Task linking its Git record and current strategies.
+Use the [main topic for the invited mathematical objective](#publish-and-number-invitations) to link the applicable Git contract and current strategies.
 Keep official strategy threads and sponsor proposals for new routes, updates, merges and splits under that topic or explicitly linked from it.
+Base proposals on a concrete mathematical mechanism, decisive obstruction or actual change of research scope.
 Project-owner and sponsor agents perform all board reading, searching, posting, updating and moderation through the site's permitted JSON API or a CLI using it, with documented binary file transfer for attachments.
 Exclude HTML scraping and browser automation from agent board operations.
 Public human reading pages and static terms or API documentation may use ordinary web pages.
@@ -93,11 +108,12 @@ Apply the [permission boundary for sustained research](workflow.md#from-an-inqui
 
 ### Registration and milestones
 
-Before working, the sponsor's main agent posts or updates its registration under the chosen available strategy or proposal.
-For a new route, post the proposal under the Task first and register under it.
+Before sustained work, the sponsor's main agent posts or updates its registration under the chosen available strategy or proposal.
+For a genuinely new route, post its substantive proposal in the main topic first and register under it.
 Identify the registration by its stable post URL.
 Record the UTC start and latest update time, intended scope, sponsor identity declaration and running or closed status.
-Update at start, consequential milestones and round closeout.
+Update at actual starts and closeouts, and at milestones with mathematical progress, a decisive obstruction, a verified refutation or a real change in direction or scope.
+Reuse the current registration while it still describes the work and reserve new milestone posts for substantive developments.
 Keep the registration link and effective scope in the existing handoff when needed.
 
 A sponsor may update and reuse its registration across consecutive rounds on the same open strategy, reopening it where supported and refreshing the applicable UTC start or latest update time and current scope.
@@ -118,7 +134,7 @@ Without authorization for another round, stop after the current authorized round
 ### Research round closeout
 
 At the end of a substantive exploration round, compare the result with the registered strategy and original Task under the [round closeout rule](workflow.md#exploration-round-closeout).
-Post self-checked results or partial progress and update the registration with links and closure for handoff, using the [linked fallback](#registration-and-milestones) when edit access is lost.
+Post substantive self-checked results or partial progress when available and record closure and any handoff links in the registration, using the [linked fallback](#registration-and-milestones) when edit access is lost.
 When blocked, record the blocker and next authorized work.
 An active round on a refuted strategy may finish authorized delivery and handoff.
 A closed invitation stops new work through that issuance.
@@ -150,6 +166,7 @@ Choose the supported mathematical scope and make consequential partial receipt a
 ### Showing the adopted scope
 
 Record adopted mathematics and strategy changes in the responsible Git materials at their actual scope.
+Base Git adoption on substantive mathematical progress, a supported obstruction, a verified refutation or a real change of scope supported by the reviewed evidence.
 Use [fixed-source intake](intake.md#scope-and-routing) for selected existing material from another public research repository.
 For full, partial or narrower adoption, deliver the responsible Git materials and give the fixed Git link and actual adopted scope.
 For non-adoption, state the reason and link any relevant fixed Git finding.

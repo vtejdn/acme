@@ -55,7 +55,9 @@ Retain active status and report the review obligation when independence is unava
 
 #### Enable public research contributions
 
-Qualify the chosen site and maintain the project guide, invitation anchors and forwarding sentence. [Site checklist](templates/public-support/contract.md) · [Participation and invitations](rules/public-support.md#open-and-maintain-participation) · [Guide example](templates/public-support/invitation.md)
+Qualify the site and maintain `repository/public-support.md` as the sponsor-agent guide with stable invitation anchors. [Site checklist](templates/public-support/contract.md) · [Participation](rules/public-support.md#open-and-maintain-participation)
+Reuse invitations and main board topics by [mathematical objective](rules/public-support.md#publish-and-number-invitations).
+Keep optional human-copyable wording in `repository/general-invitation.md` and personal outreach in `profiles/<author>/`. [Forwarding rules](rules/public-support.md#forward-invitations-to-sponsors) · [Examples](templates/public-support/invitation.md)
 
 #### Work on a public research invitation
 

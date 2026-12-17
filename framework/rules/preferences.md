@@ -77,6 +77,8 @@ Use the following matching communication and writing layout under `profiles/<hum
 
 Keep nonsensitive standing operational preferences in the applicable tracked `profiles/<author>/` files and sensitive account, bucket, budget or quota policies only in Git-ignored `profiles/<author>/secrets/`. [Private setup](organization.md#machine-local-locators)
 Consult the applicable standing limits before research starts or continues when the current human instruction does not supply them. [Continuous execution and stops](workflow.md#continuous-execution-and-stop-boundaries)
+Write the author's nonsensitive outreach and forwarding texts in English and keep them in their own `profiles/<author>/`. [Repository writing language](organization.md#repository-writing-language)
+Keep private contact details or credentials in Git-ignored `profiles/<author>/secrets/`. [Private setup](organization.md#machine-local-locators)
 
 First determine effective human choices under the [actual instruction scope](#instruction-scope) and [existing precedence and four writing layers](#scope-and-adoption), then use agent notes within the remaining permitted discretion.
 Applicable explicit author preferences always prevail over conflicting agent summaries.

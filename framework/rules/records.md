@@ -11,6 +11,9 @@ Apply this to C, J, R, L, U and other substantive materials, including direct cr
 Then apply that kind's registration, version, reproduction, source and review obligations.
 Choosing another letter cannot make routine process substantive, and mathematical novelty is not the only reason evidence must be retained.
 
+Judge creation and splitting of Tasks, Strategies, Claims, Ledgers, invitations, board topics and worklist entries by the mathematical objective, substantive evidence and any concrete coordination need.
+Omit empty or duplicate records made only to match file counts or signal activity.
+
 Preserve the exact question and hypotheses, complete necessary arguments, useful failed constructions or counterexamples, native programs/data needed for reproduction or continuation, consequential dependency changes, source applicability and unresolved inputs, and actual review findings, relationships and limitations.
 Preserve original mathematical versions where the proof/version rules require them.
 Necessary T decisions, S choices, effective authority and stop conditions, and acquired-source provenance stay at their responsible homes.

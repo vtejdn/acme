@@ -143,7 +143,8 @@ One explicit upgrade assignment covers ordinary retrieval, agent-selected adapta
    Preserve the public participation settings and entrances that remain applicable under the selected upgrade note.
    Complete required collection, evidence preservation and handoff while authorized retrieval from the retiring route remains available.
    Preserve issued invitation numbers and their fixed Git locators when updating or withdrawing the offers.
-   Consolidate applicable forwarding content in the project board guide.
+   Keep the sponsor-agent guide and sole invitation list in `repository/public-support.md`. [Participation](rules/public-support.md#open-and-maintain-participation)
+   Preserve reusable human-copyable wording in optional `repository/general-invitation.md` and personal outreach text in the author's `profiles/<author>/` under the applicable privacy rules. [Forwarding rules](rules/public-support.md#forward-invitations-to-sponsors)
    Preserve numbered sponsor credits, the `sponsor_next` bound, adopted mathematics and any active board worklist. [Public support rules](rules/public-support.md)
    Inspect mixed README, AGENTS, ignore and License contents before merging; retire a framework file only after judging its local role and necessary consumers, preserving authorship, original-source facts and actual decisions/review scope under existing rules.
    Read each affected publication page and its necessary entrances to determine whether it remains an example, presents local results or contains mixed content; filename, directory and upstream distribution role do not determine replacement.

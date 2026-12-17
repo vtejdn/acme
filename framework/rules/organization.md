@@ -2,7 +2,7 @@
 
 Directory names use short lowercase English words without spaces; registered citation keys keep their case.
 
-The root README is an entry point.
+Keep the root `readme.md` as a concise top-level entrance linking human guidance and agent rules from their respective sections.
 `framework/` owns portable rules/templates, `repository/` owns repository identity and human registration, `profiles/<human>/` owns applicable personal choices, and `mathematics/` owns research.
 Git-ignored `.local/` holds persistent [machine-local runtime notes](#machine-local-runtime) outside framework copying and temporary cleanup.
 `intake/<initiator>/` holds concise operation provenance.
@@ -28,7 +28,13 @@ Link the responsible record when summarizing it.
 
 Write maintained prose so its intended reader can understand and assess the actual content at the requested scope.
 Choose context, explanation and organization from the actual audience and purpose, preserving necessary precision, evidence and qualifications.
-Agent-facing instructions and structured records remain concise and functional at their responsible homes; they need no teaching narrative or manuscript-specific records merely to satisfy this principle.
+Keep human manuals, instruction examples, copyable prompts, personal outreach, manuscripts and replies in homes suited to reading and direct use.
+Any human-facing explanation of optional `repository/general-invitation.md` belongs to separate maintenance of the shipped `user-manual/`.
+Exclude `repository/general-invitation.md` from registrations and links in both `repository/readme.md` and root `readme.md`. [Public invitations](public-support.md#forward-invitations-to-sponsors)
+Personal outreach text belongs in the author's own profile. [Personal homes](preferences.md#responsible-homes-and-precedence)
+Keep `AGENTS.md`, the action guide, framework rules, `repository/public-support.md`, `repository/readme.md` and structured declarations concise and operational.
+Keep agent entrances and metadata indexes focused on procedures and declarations, with tutorials and first-person authorization prompts in human-facing material and generic rules at their linked source.
+In shared entrances such as root `readme.md` and shared mathematical materials such as C/T/S/L/J/R, keep human exposition and agent-facing sections clearly identified.
 Judge understanding from the actual text and its necessary references, rather than word counts, heading patterns, explanation length or successful compilation.
 Use the [common mathematical writing defaults](writing.md#common-mathematical-writing-defaults) proportionately for authored mathematical exposition, without imposing manuscript-specific files, builds or review arrangements on every material.
 
