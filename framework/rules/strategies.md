@@ -1,5 +1,18 @@
 # Research Strategies
 
+## Choose the material
+
+| Material | Responsible content |
+| --- | --- |
+| Task (T) | Authorized contract and completion criteria. |
+| Strategy (S) | Breakthrough target, bottlenecks, current allocation and route disposition. |
+| Ledger (L) | Durable exploration progress, detailed attempts, useful failures, comparisons and synthesis. |
+| Claim (C) | Fixed reusable proposition, complete argument and assessment. |
+| Draft (D) | Continuing working derivation without a fixed material version. |
+
+Keep S focused on the breakthrough mechanism, central obstructions, key open points, next discriminating tests and current allocation.
+Keep chronological exploration progress, detailed attempts and useful failures in the [Ledger](ledger.md#substantive-mathematical-operations), linking the relevant evidence from S.
+
 ## Autonomous Strategy Management
 
 Within an authorized research goal, agents may **add, revise, split, merge, reprioritize, pause, and restart strategies autonomously**.
@@ -88,8 +101,9 @@ Each child retains explicit Task associations and the exact scope served, includ
 Public source Strategies remain at their original repository/revision/path; a local adaptation uses its own S and an explicit source reference.
 S is not an acquired material kind.
 Needed external S mathematics may be explicitly adapted by intake into an appropriate fixed receiving home, preserving its actual source scope.
-An S associates with an ordinary individual Task, never directly with a joint coordination T.
-For a shared goal, use the actual relationship joint T to individual T to that individual's S, compare collaborators' usable routes and failures, and choose useful diversity without forbidding replication.
+Associate an S with an authorized ordinary Task, and link each collaborator's S to that author's own Task. [Personal and joint collaboration](tasks.md#joint-tasks-and-participation)
+Where a joint contract is used, connect it to S through the individual's adopted participation Task.
+Compare usable routes and failures across collaborators, allowing deliberate replication where it serves the goal.
 
 Ordinary child selection is covered by the existing Task authorization.
 A parent link cannot activate an unrelated Task, expand its contract or resume a stopped execution run.
@@ -107,7 +121,7 @@ Public source references remain explicit repository/revision/path locators; malf
   Reserve a number in the author’s independent S sequence for the chosen line.
   A Task-derived route uses that Task’s line letter.
   No global counter or index reservation owns allocation.
-  Preserve the original author and never recycle an allocated identity.
+  Preserve the original author and apply the [verified reuse rule](#retiring-and-reusing-a-strategy-address) to any eligible retired address.
 - Local routes use `Author_S_F0001.md`; public source Strategies retain their original repository, fixed revision, path and anchor in the reference.
   They are not installed under a recipient filename.
   Title, priority and associated Task changes do not themselves change identity.
@@ -135,6 +149,18 @@ Mathematical reliance cites fixed arguments with their actual hypotheses, not a 
 
 Ordinary edits require no hash registration or separate maintenance report.
 A split or merge preserves meaningful lineage in the routes and maintains affected derived navigation through ordinary bounded edits or optional rendering.
+
+### Retiring and reusing a strategy address
+
+Within the same established human's [local writable authority](#writable-route-boundary), an agent may delete a setup-only or early `proposed` S with no unique mathematics, useful failure evidence or active downstream references after preserving any worthwhile insight under the [content rule](records.md#substantive-material-retention).
+The responsible human may authorize deleting any of their own local S within the same retention and consumer requirements.
+Before deletion, reconcile child `parent` links and `Feedback and lineage` references under the affected authors' authority, and preserve necessary evidence, cited formulations and carried obligations.
+After deletion, refresh `mathematics/strategies/index.md` and check the affected live references.
+
+Ordinary allocation keeps `material_next` monotone. [Allocation and concurrency](identity.md#allocation-and-concurrency)
+Reuse a deleted S address only when it has no remaining consumers, historical citations or concurrent-branch references.
+Reuse the eligible address directly, or lower `material_next` to that number when the deleted S was the last issued number in its namespace and no other allocation would be reissued.
+Coordinate the reuse and any counter edit with concurrent work and leave the retired address vacant until it is reused for an actual new route.
 
 ## Choosing and Revising a Route
 
@@ -219,7 +245,7 @@ State the current uncertainty or obstruction and the next discriminating step: a
 Give explicit conditions for continuing, redirecting, or reopening the route.
 
 For a selected investigation, carry it out directly or explicitly assign it under [research follow-up](workflow.md#candidate-research-follow-up), then use the result to choose the next action and update actual work allocation.
-Task/S/E preparation or a list of possible strategies alone does not complete approval to explore strategies and advance the objective.
+Advance the objective only within the actual research approval. [Continuous execution and stops](workflow.md#continuous-execution-and-stop-boundaries)
 An approval limited to strategy planning retains that deliverable and limit.
 
 A concrete obstruction or promising external mechanism can trigger autonomous literature search under the [repository search policy](literature-search.md#autonomous-literature-search).
@@ -252,7 +278,7 @@ Focus the main effort on a concrete candidate, extreme parameters, a negative ar
 Use proved structural bounds to identify the unexcluded regime and direct counterexample constructions there.
 For example, the remaining regime may require growing complexity, interacting scales or coupled global constraints.
 Suspend scans of fixed-complexity templates that those results have already excluded.
-Adjust actual delegations, computations and dependencies within the same Task and its effective E limits and stops.
+Adjust actual delegations, computations and dependencies within the same Task and its [effective limits and stops](workflow.md#continuous-execution-and-stop-boundaries).
 Assign each selected [next investigation](workflow.md#candidate-research-follow-up) to an executor with a discriminating question and a point for returning the result.
 For a shared S, record each Task's use, allocation, deferral scope and resumption conditions in its [Task associations](../material-format.md#route-and-feedback-tables) `Scope` and necessary prose.
 The `Route` disposition and priority describe the whole route, which stays `active` while another Task continues current work on it.

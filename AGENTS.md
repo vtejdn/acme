@@ -10,7 +10,7 @@ Apply the [isolated review boundaries](framework/rules/workflow.md#isolated-inde
 
 Apply the [core principles and interpretation](framework/readme.md#core-principles-and-interpretation) to all agent actions, including framework conflicts, omissions, ambiguity and matters requiring discretion.
 Apply the current human request, actual operator and activity-specific authority under the [identity rules](framework/rules/identity.md) and applicable [personal or manuscript choices](framework/rules/preferences.md).
-Autonomous research requires the selected Task and its stable E under the [execution rules](framework/rules/execution.md).
+Autonomous research requires an approved Task and current authority under the [continuous execution and stop rules](framework/rules/workflow.md#continuous-execution-and-stop-boundaries).
 An inquiry or discussion enters formal research through the [preliminary lookup, report and approval boundary](framework/rules/workflow.md#from-an-inquiry-to-approved-research); maintenance and discussion alone select no Task.
 
 For mathematical conversation, apply the [conversation norm](framework/rules/organization.md#mathematical-conversation).

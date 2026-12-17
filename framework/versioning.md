@@ -99,7 +99,7 @@ With all applicable conditions confirmed, use the chosen project root and keep i
 2.
    Copy the common public framework files, including its entrances and complete LICENSE, to the actual project root.
    Retain the target Git setup and omit the source Git administration and history.
-   Exclude source execution state, environments, personal and private profiles, local originals, temporary files, live mathematical worklists, development materials and project research.
+   Exclude the source's `.local/` and `.venv/` directories, personal and private profiles, local originals, temporary files, live mathematical worklists, development materials and project research.
    Apply the copying and source boundaries. [Private setup and local originals](rules/organization.md#machine-local-locators) · [Runtime and environments](rules/organization.md#machine-local-runtime) · [Worklists](rules/organization.md#material-maintenance-worklist) · [Temporary storage](rules/organization.md#temporary-storage)
 3.
    For a new project, prepare `repository`, `repository_display_name` and `repository_abbr` as confirmed project values or null.
@@ -136,7 +136,8 @@ One explicit upgrade assignment covers ordinary retrieval, agent-selected adapta
    Use earlier official contents, the selected target and actual local text as needed through native Git or ordinary comparison, without deciding replacement from filenames, directory placement, version numbers or timestamps.
    An unavailable earlier baseline alone does not prevent adequate judgment from available facts; if a concrete missing fact or decisive intent conflict prevents a necessary merge, preserve that content, report the gap and finish independent authorized work without claiming a complete upgrade.
    Local adaptation does not freeze the whole file or require keeping obsolete framework usage; make necessary bounded command, path, rule-reference and explanation updates within upgrade authority while preserving the local purpose and choices.
-   Preserve the actual named or unnamed configuration, human identities, allocation bounds, profiles, bibliography, source holdings, mathematics, manuscripts and effective Task/E conditions, without initializing empty state over them.
+   Preserve the actual named or unnamed configuration, human identities, allocation bounds, profiles, bibliography, source holdings, mathematics, manuscripts and effective Task and standing stop or allowance conditions.
+   Exclude the source's `.local/` and `.venv/` and preserve both destination directories. [Machine-local runtime notes](rules/organization.md#machine-local-runtime)
    Exclude source private settings and preserve destination private setup under the [common private-setup rule](rules/organization.md#machine-local-locators).
    If relevant private paths are already tracked or staged, apply that rule's exact-path native Git handling without deleting local files or resetting unrelated index entries.
    Preserve the public participation settings and entrances that remain applicable under the selected upgrade note.

@@ -105,7 +105,7 @@ Apply the [collaboration boundary](#collaboration-maintenance-and-conflicts) to 
 
 Collaborators work on their own machines and working copies and synchronize tracked content through the shared project remote.
 For research, use one working copy of a project per human on each device.
-The same human may continue across devices, keeping effective conditions and retiring a genuinely replaced copy from research use. [Execution boundary](execution.md#responsibility-and-version-boundary)
+The same human may continue across devices, keeping effective conditions and retiring a genuinely replaced copy from research use. [Continuous execution and stops](workflow.md#continuous-execution-and-stop-boundaries)
 Keep private settings and original literature at their [local homes](organization.md#machine-local-locators).
 A worktree's binding is shared among its active sessions.
 
@@ -116,7 +116,7 @@ Beyond initial adaptation, an established author revises their own body within c
 Explicit `local_human` correspondence can establish same-human authority for an externally represented author.
 Another human's substantive correction uses that contributor's own material with exact references.
 An authorized locator-only repair may update corresponding references while preserving the selected object, mathematical meaning, adoption and checked scope.
-Keep Task/E ownership, development roles, and the affected authors' [coordination disposition](records.md#shared-mathematical-coordination) within their own scope.
+Keep Task ownership, execution authority, development roles and the affected authors' [coordination disposition](records.md#shared-mathematical-coordination) within their own scope.
 
 Resolve administrative or integration discrepancies directly under the applicable rules and ask only for a decisive fact or intent.
 When a conflict is substantive, preserve both mathematical accounts, identify affected inputs and obtain authority for the scoped mathematical recheck.
@@ -143,15 +143,17 @@ Reuse this repository's returning originals in place and preserve selected disti
 ## Allocation and concurrency
 
 Reserve numbers in the actual namespace under the [format](../material-format.md#material-family-allocation-state).
-Preserve the largest issued bound even when a family retires or a write fails.
+Preserve the largest issued bound even after retirement or a failed write, subject to the [verified tail-strategy reuse rule](strategies.md#retiring-and-reusing-a-strategy-address).
 Establish prior issuance before initializing an untracked namespace and give `--floor` the first permissible number.
-Use [allocate.py](../../scripts/readme.md#allocate-a-number) and verify the returned address before direct authoring.
+For fresh reservations, use [allocate.py](../../scripts/readme.md#allocate-a-number) and verify the returned address before direct authoring.
 A new physical revision preserves its established family.
 Use the [draft rule](records.md#identity-and-versions) when retiring or reusing a D address.
+Use the [strategy rule](strategies.md#retiring-and-reusing-a-strategy-address) when retiring an S or reusing its address.
 
 Before final delivery or retry, compare actual new issuances and necessary earlier allocations on both sides, including unpublished fixed or committed material.
 Distinguish reuse from independent issuance even with an empty retired path, equal counters or a clean merge.
-Keep the larger affected bound, check actual family occupancy and use a distinct permitted position for a genuine collision.
+Keep the larger affected bound when the requirements for a lower strategy bound are unresolved or there is a competing issuance.
+Check actual family occupancy and use a distinct permitted position for a genuine collision.
 Preserve both sides' authorship, exact reviewed inputs, scope, source provenance and adoption.
 Resolve references only after establishing their intended object.
 Use the [conflict procedure](#collaboration-maintenance-and-conflicts) where mathematical evidence conflicts or report an unresolved scope.
@@ -220,7 +222,7 @@ Apply this at work start, delivery preparation and retry.
 
 Read affected current rules, contracts and evidence before using integrated changes.
 Check actual identity, input correspondence, review and dependencies under [prepared-input applicability](workflow.md#prepared-work-and-input-applicability) and the [conflict rule](#collaboration-maintenance-and-conflicts).
-Use explicit consumer adoption for changed inputs and preserve actual Task/E authority, stops and allowances.
+Use explicit consumer adoption for changed inputs and preserve actual Task authority, stops and allowances.
 Same-repository collaboration uses Git integration. [Intake scope](intake.md#scope-and-routing)
 On a concrete failure, use [connection recovery](workflow.md#connection-recovery) where applicable and report the scope that still cannot proceed.
 

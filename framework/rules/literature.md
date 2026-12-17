@@ -354,7 +354,7 @@ Retire old active addresses after repairing their actual consumers.
 Use [rename-source-key.py](../../scripts/readme.md#rename-a-citation-key) for supported mechanical edits, then inspect the reported bare matches and provenance occurrences and maintain necessary consumers within authority.
 The text scan for edits and bare-key reports covers `.md`, `.tex` and `references.bib` under `mathematics/`, root `*.md` and Markdown under `repository/`, including its subdirectories.
 Under `mathematics/`, it includes J group `readme.md` entrances and skips native J files, `outputs/`, `build/`, `figure/` and `mathematics/literature/pdf/`.
-The scan and its reports omit `profiles/` (including `profiles/<author>/writing/`), native J scripts and data, and `execution/`.
+The scan and its reports omit `profiles/` (including `profiles/<author>/writing/`), native J scripts and data, and `.local/`.
 Inspect and update affected references in those files directly within the applicable author and document authority.
 An actually unavailable selected original keeps its exact useful locator and use limitation in the responsible source explanation, without an availability account.
 Prepare any selected intake operation's exact local path, actual anchor and necessary file correspondences with the same material edits, following the [operation contract](intake.md#one-operation-record).

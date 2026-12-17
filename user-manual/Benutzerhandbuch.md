@@ -286,7 +286,7 @@ In Arbeit.
 
 ### Version des Rahmenwerks
 
-Die aktuelle Version des Rahmenwerks ist 0.14.4.
+Die aktuelle Version des Rahmenwerks ist 0.15.0.
 
 Wenn automatische Prüfungen aktiviert sind und Netzwerkzugriff erlaubt ist,
 prüft der [Agent](#notion-agent) zu Arbeitsbeginn höchstens einmal pro UTC-Tag, ob eine neuere Version des [offiziellen ACME-Rahmenwerks](https://github.com/vtejdn/acme) verfügbar ist.
@@ -306,7 +306,6 @@ Einige Verzeichnisse werden erst bei Bedarf angelegt.
 | Pfad | Zweck |
 | --- | --- |
 | `.tmp/` | Enthält temporäre Eingaben und Nebenprodukte, die von [Agenten](#notion-agent) erstellt und nach Gebrauch entfernt werden. |
-| `execution/` | Dokumentiert den aktuellen Ausführungszustand, Grenzen und Abbruchbedingungen individueller Forschungs-[Tasks](#material-task). |
 | [`framework/`](../framework/readme.md) | Enthält Regeln des Rahmenwerks, Materialvorlagen, Formatvorgaben und Versionshinweise. |
 | [`intake/`](../intake) | Dokumentiert, welche Materialien aus anderen [Repositories](git-repository/Git-Repositorys.md#notion-git-repository) übernommen wurden, ihre Quellen und den Umfang jeder Übernahme. |
 | [`mathematics/`](../mathematics/readme.md) | Enthält Forschungsmaterialien, Literatureinträge, Berechnungen, Manuskripte und Präsentationen. |
@@ -328,6 +327,7 @@ Abhängig von Ihren Werkzeugen und Einstellungen können außerdem die folgenden
 | `.claude/` | Enthält lokale Claude-Code-Einstellungen für diesen Arbeitsbereich. |
 | `.codex/` | Enthält die lokale Codex-Konfiguration für diesen Arbeitsbereich. |
 | `.git/` | Enthält die Git-Historie, Referenzen, Konfiguration und weitere Metadaten der Versionsverwaltung. |
+| `.local/` | Enthält optionale, nicht sensible Laufzeitnotizen für diese lokale Arbeitskopie (z. B. `runtime.md`). |
 | `.venv/` | Enthält die lokale virtuelle Python-Umgebung und deren installierte Abhängigkeiten. |
 | `.vscode/` | Enthält die VS-Code-Arbeitsbereichskonfiguration und Erweiterungsempfehlungen. |
 
@@ -395,7 +395,6 @@ Ein Task organisiert Forschung um ein präzises mathematisches Ziel, seinen frei
 | `retired` | Die Untersuchung wurde eingestellt. Gründe, nützliche Befunde und unvollendete Teile bleiben dokumentiert. |
 
 - Ein Task kann aktiv bleiben, auch wenn gerade kein [Agent](#notion-agent) daran arbeitet.
-- Wird ein persönlicher Task zur Ausführung ausgewählt, legt der Agent in der aktuellen Arbeitskopie einen lokalen Ausführungseintrag (E) an oder verwendet den vorhandenen Eintrag weiter, um den Ausführungszustand, geltende Kontingente und Stoppbedingungen gesondert festzuhalten.
 - Ein Task führt die Forschungsmaterialien zusammen, die Ihre Untersuchung unterstützen.
   Zugehörige Manuskripte, Fortschrittsberichte und andere von Ihnen angeforderte Dokumente können in einem Projekt wie `mathematics/manuscripts/Alice/Alice_T_A0007/` gesammelt werden.
   Manuskriptprojekte werden nach dem für das Schreiben verantwortlichen Autor geordnet und dem zugehörigen Forschungs-Task zugeordnet.

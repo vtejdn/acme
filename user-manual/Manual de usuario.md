@@ -286,7 +286,7 @@ En elaboración.
 
 ### Versión del marco
 
-La versión actual del marco es 0.14.4.
+La versión actual del marco es 0.15.0.
 
 Cuando las comprobaciones automáticas estén activadas y se permita el acceso a la red,
 el [agente](#notion-agent) comprobará al comenzar el trabajo si hay una versión más reciente del [marco ACME oficial](https://github.com/vtejdn/acme), como máximo una vez por día UTC.
@@ -306,7 +306,6 @@ Algunos directorios se crean solo cuando son necesarios.
 | Ruta | Finalidad |
 | --- | --- |
 | `.tmp/` | Guarda las entradas temporales y los archivos derivados que crean los [agentes](#notion-agent) y que se eliminan después de su uso. |
-| `execution/` | Registra el estado actual de ejecución, los límites y las condiciones de parada de los [Tasks](#material-task) de investigación individuales. |
 | [`framework/`](../framework/readme.md) | Contiene las reglas del marco, las plantillas de materiales, las especificaciones de formato y la información sobre versiones. |
 | [`intake/`](../intake) | Registra qué materiales se recibieron de otros [repositorios](<git-repository/Repositorios Git.md#notion-git-repository>), sus fuentes y el alcance de cada adquisición. |
 | [`mathematics/`](../mathematics/readme.md) | Contiene los materiales de investigación, los registros de literatura, los cálculos, los manuscritos y las presentaciones. |
@@ -328,6 +327,7 @@ Según sus herramientas y su configuración, también pueden aparecer los direct
 | `.claude/` | Guarda la configuración local de Claude Code para este espacio de trabajo. |
 | `.codex/` | Guarda la configuración local de Codex para este espacio de trabajo. |
 | `.git/` | Guarda el historial de Git, las referencias, la configuración y otros metadatos de control de versiones. |
+| `.local/` | Guarda notas de entorno locales opcionales y no sensibles para esta copia de trabajo (como `runtime.md`). |
 | `.venv/` | Guarda el entorno virtual local de Python y sus dependencias instaladas. |
 | `.vscode/` | Guarda la configuración del espacio de trabajo de VS Code y las recomendaciones de extensiones. |
 
@@ -395,7 +395,6 @@ Un Task organiza la investigación en torno a un objetivo matemático preciso, s
 | `retired` | La investigación se ha abandonado. Sus razones, hallazgos útiles y partes pendientes siguen registrados. |
 
 - Un Task puede seguir activo aunque ningún [agente](#notion-agent) esté trabajando en él en ese momento.
-- Cuando se selecciona un Task individual para su ejecución, el agente crea o reutiliza un registro local de ejecución (E) en la copia de trabajo actual para anotar por separado el estado de ejecución, las cuotas vigentes y las condiciones de parada.
 - Un Task reúne los materiales de investigación que sustentan su estudio.
   Los manuscritos relacionados, los informes de progreso y los demás documentos que solicite pueden reunirse en un proyecto como `mathematics/manuscripts/Alice/Alice_T_A0007/`.
   Los proyectos de manuscritos se organizan por el autor responsable de la redacción y se vinculan al Task de investigación correspondiente.

@@ -10,13 +10,13 @@ import sys
 from urllib.parse import unquote, urlsplit
 
 from acme.markdown import (CODE_SPAN, SIMPLE_LINK, anchors, decision_links, decisions, fields, header,
-                           local, locator, protected, section, source_path, table, visible)
-from acme.names import KEY, address, home, native_j_file, registered
+                           locator, protected, section, source_path, table, visible)
+from acme.names import address, home, native_j_file, registered
 from acme.storage import command, ordinary, read_json, require
 
 
 SKIP = ('mathematics/literature/pdf', 'mathematics/computations/outputs')
-SCAN_LOCAL = ('.tmp', 'profiles', 'execution')
+SCAN_LOCAL = ('.tmp', 'profiles', '.local')
 LINKS = re.compile(r'\]\(\s*(?:<([^>\r\n]+)>|([^\s()]+))|^ {0,3}\[[^]]+\]:\s*(?:<([^>\r\n]+)>|([^\s]+))')
 STATES = {'C': {'open', 'proved', 'refuted'},
           'T': {'proposed', 'active', 'paused', 'blocked', 'completed', 'retired'}}
@@ -128,23 +128,6 @@ def check_decisions(root, path, ident, provenance, lines):
             target(root, ref)
 
 
-def check_execution(root, path, lines):
-    match = re.fullmatch(rf'execution/({KEY})_E_([A-Z][0-9]{{4,}})\.md', path)
-    record = fields(lines)
-    require(match and {'task', 'state'} <= record.keys() <= {
-        'task', 'state', 'threshold_percent', 'baseline_percent', 'limit_percent', 'window', 'account', 'bucket'},
-        'Invalid execution path or Field/Value table.')
-    require(record['state'] in {'not-running', 'running', 'stopped', 'ended'}, 'Invalid execution state.')
-    value = record['task']
-    ref = locator(path, value) if SIMPLE_LINK.fullmatch(value) else local('', value)
-    ident = address(ref[0])
-    require(ident[:3] == ('T', match[1], None) and ident[3] == f'{match[1]}_T_{match[2]}'
-            and re.fullmatch(r'decision-[a-z0-9-]+', ref[1]), 'Execution needs its exact same-family Task decision.')
-    target(root, ref)
-    for name in record.keys() & {'threshold_percent', 'limit_percent', 'baseline_percent'}:
-        require(0 <= float(record[name]) <= 100, f'Invalid execution percentage: {name}')
-
-
 def check_file(root, path):
     file = ordinary(root, path)
     require(file.is_file(), f'Missing selected file: {path}')
@@ -157,9 +140,6 @@ def check_file(root, path):
         return
     text = file.read_text(encoding='utf-8-sig')
     lines = list(visible(text))
-    if path.startswith('execution/'):
-        check_execution(root, path, lines)
-        return
     if path.startswith(('mathematics/', 'repository/')):
         private_links(path, lines)
     if not any(home(kind) in item.parents for kind in 'CTSRLDUJ'):

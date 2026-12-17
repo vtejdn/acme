@@ -4,9 +4,7 @@ Directory names use short lowercase English words without spaces; registered cit
 
 The root README is an entry point.
 `framework/` owns portable rules/templates, `repository/` owns repository identity and human registration, `profiles/<human>/` owns applicable personal choices, and `mathematics/` owns research.
-`execution/` is persistent local state, ignored by Git and excluded from framework copying and temporary cleanup; prepare a stable E only for an ordinary Task actually selected for local execution.
-Its on-demand runtime notes have a separate [machine-local purpose](#machine-local-runtime) and create no Task or E.
-Joint coordination Tasks have no E, and destination execution state is preserved when copying framework files.
+Git-ignored `.local/` holds persistent [machine-local runtime notes](#machine-local-runtime) outside framework copying and temporary cleanup.
 `intake/<initiator>/` holds concise operation provenance.
 The shared `intake/reuse-repositories.md` index locates public mathematical resources; discovery entries are navigation, separate from acquired-source identity and operation provenance.
 Classified runtime tools belong in `scripts/acme/`, with thin command entries in `scripts/`.
@@ -20,7 +18,7 @@ Fixed framework, rule, function, configuration and profile explanations, readme-
 A growing presentation collection uses the root and actual-author readme/index pairs, while an individual document readme keeps its substantive content; neither arrangement requires an index in every directory.
 Indexes confer no mathematical, review, lifecycle or execution authority.
 A directory's existence alone requires no README; create one only for a distinct necessary purpose, keeping operative rules at their governing framework homes.
-Current execution state and necessary still-effective conditions belong in E under the [execution rule](execution.md#current-contents-and-retained-limits), with actual defaults selected by the [personal-policy rules](preferences.md).
+The current human instruction, applicable personal policies and host controls govern [execution and stop conditions](workflow.md#continuous-execution-and-stop-boundaries).
 
 Do not duplicate authority: current assessments live in exact Claim/Task decisions; statements and proofs in their materials; reviews in audit records; shared bibliographic fields in mathematics/literature/references.bib, useful author edition/source notes in source README and inspected mathematics/limits in rolling U or adequate C/L.
 Actual host paths, private resource locators and secret values are not shared framework defaults.
@@ -166,11 +164,11 @@ Relative paths and nonsensitive values remain machine choices rather than portab
 Maintain actual framework runtime requirements in the responsible public tool documentation from implementation and verification; one machine's version or failed interpreter supplies no minimum-version rule.
 Preserve project prose and genuinely portable reproduction requirements when adapting an actual machine-specific paragraph, rather than replacing a whole README or scanning the library for keywords.
 
-Use `execution/runtime/readme.md` only when this working copy has a continuing need to retain nonsensitive runtime choices, tool entrances, necessary commands and actual limits.
-Reuse the ignored, persistent execution directory without synchronization, placeholders, a machine identifier, fixed fields or an environment inventory.
+Use `.local/runtime.md` only when this working copy has a continuing need to retain nonsensitive runtime choices, tool entrances, necessary commands or technical limits.
+Keep the notes in the ignored, persistent `.local/` directory and maintain only information needed on this machine.
 Organize concise notes by actual purpose and state necessary command working directories, obtaining the repository root from runtime context without a second root setting.
 Native Git configuration, checkout binding, environment metadata and dependency files keep their existing homes; runtime notes do not mirror them or private resource values.
-Useful author source notes, E conditions and personal research or writing choices retain their own responsibilities.
+Useful author source notes and personal research, operational or writing choices retain their own responsibilities. [Standing preferences](preferences.md#responsible-homes-and-precedence)
 
 The actual virtual environment belongs to `.venv/` and its native environment tools.
 An optional `.venv/readme.md` is only an environment-specific explanation when one is needed, not a required file or the sole durable home for necessary choices.
@@ -185,14 +183,13 @@ Maintain actual continuing choices and repair stale entrances when needed.
 Temporary diagnostics and installation output use the normal reply or existing temporary storage and creator cleanup, rather than becoming runtime history.
 Move a duplicated nonsensitive choice from private setup only when actually maintaining that item, without a bulk private-file migration.
 
-Creating or maintaining runtime notes is local setup or maintenance, creates no Task/E and grants no research start, resumption or allowance.
-E keeps its flat Task-family address and selected check; runtime is not E and is not recursively validated with it.
-Local cleanup handles the selected notes or environment, preserving neighboring E files and their effective stops and limits rather than clearing execution/.
-Installation, upgrades, framework copying and default material transfer exclude the source's entire execution/ and .venv/ while preserving the destination's E, runtime and environment.
+Maintain runtime notes within local setup authority and apply the separate [research and execution boundary](workflow.md#continuous-execution-and-stop-boundaries) to any research start, continuation or allowance.
+Keep local cleanup scoped to the selected notes or environment and preserve other local files and effective restrictions.
+Installation, upgrades, framework copying and default material transfer exclude the source's entire `.local/` and `.venv/` and preserve both destination directories.
 A new clone normally lacks these local files; prepare actual resources rather than restoring another machine's settings from Git or a sending worktree.
 An explicitly authorized personal backup or move uses ordinary selected file operations, without an environment synchronization or relocation mechanism.
 
-Use inline-code lookup paths for local execution runtime and the whole `.venv/` directory.
+Use inline-code lookup paths for `.local/` and `.venv/`.
 Keep public links outside both locations. [Mechanical link boundaries](../material-format.md#explicit-checks-during-construction)
 Use actual authorized local paths for necessary private or runtime access.
 
@@ -239,7 +236,7 @@ Source observations remain in adequate U or compact source-reading accounts; com
 Use `mathematics/maintenance.md` as the sole worklist for continuing conformity issues and concrete outstanding literature preparation under the [common worklist contract](records.md#sole-rolling-worklist-and-current-edits), and `mathematics/messages.md` for mathematical correspondence under the [coordination rule](records.md#shared-mathematical-coordination).
 Use `mathematics/erratum.md` for substantive mathematical issues in this repository's materials and keep external-literature findings with their responsible source evidence.
 See [Mathematical issues and reliance](records.md#mathematical-issues-and-reliance).
-They are distinct shared rolling Markdown files, without mathematical material numbers, a whole-file mathematical author, empty initialization templates or extra Task/E.
+They are distinct shared rolling Markdown files, without mathematical material numbers, a whole-file mathematical author, empty initialization templates or an additional Task.
 Create each only when actual content needs it; keep mathematics/readme.md navigation to those files that actually exist, with code-form lookup paths in the action guide before creation.
 In Git they are normally tracked and synchronized with authorized related work; local personal use without Git requires no Git initialization or remote setup.
 Installation, upgrades and framework copying exclude all three source coordination files and preserve destination files and contents, without empty-template replacement.

@@ -33,9 +33,10 @@ Do not create empty profiles, borrow another author's settings or ask for routin
 
 For non-writing defaults and delegated choices within the installed framework's permitted scope, use the current explicit instruction, then an explicit Task/document choice, then the bound operator's applicable current active policy, then that operator's default, then the common framework default.
 This selects ordinary method/route preferences and permitted execution limits; a higher applicable choice overrides only the conflicting selectable portion without routine exception approval.
-Personal defaults, active policies and document choices do not by themselves waive truthful mathematics/attribution, fixed-version and exact-source preservation, applicable acceptance/review evidence, actual author/role and Task/E authority, stopped conditions or private-source/publication boundaries.
+Apply personal defaults and document choices within truthful mathematics and attribution, fixed-version and source preservation, applicable review requirements, existing author and role authority, effective execution stops and private-source and publication boundaries.
 Writing retains its four layers for notation, terminology, presentation, source/model choice and style; those choices cannot turn an unchecked citation into verified evidence or change another material's assessment.
-Task/decision/E changes use their existing scoped procedures and actual authority; framework-obligation changes require a separately explicit maintenance assignment under its actual role and scope.
+Apply the responsible Task decision and [execution rules](workflow.md#continuous-execution-and-stop-boundaries) to authorized changes in scope or conditions.
+Framework changes require an explicit maintenance assignment under its actual role and scope.
 Current human instructions retain their actual authority, including an already authorized named role exception, without transferring authorship or rewriting past evidence.
 In a Git workspace, the operator comes from the existing worktree research.actor binding and repository/people.json, not a Task's author, Git display name or agent nickname.
 Without Git, use the currently explicitly identified human and existing registration under the [identity rule](identity.md#stable-keys-and-local-attribution).
@@ -50,13 +51,13 @@ The actual operator binding supplies no authority to adopt another author's poli
 First identify the requested action and scope.
 A correction of an existing rule's application calls for re-reading that rule and repairing the authorized work; it does not create a personal preference or an upgrade record.
 An explicit individual preference belongs in the existing applicable profile topic or document choice.
-A changed Task target, hypotheses or execution conditions belongs in the responsible T/decision/E procedure.
+Handle changes to a Task's target or hypotheses under the [Task decision rule](tasks.md#task-records) and changes to execution conditions under the [execution rule](workflow.md#continuous-execution-and-stop-boundaries).
 Do not invent a profile or use one to store common framework semantics.
 
 Ordinary released installations use their installed rules by default.
 Research requests, corrections, check failures and preferences do not authorize framework edits, replacement-framework retrieval or version changes.
 The [daily public version check](../versioning.md#official-version-check) is a narrow read-only metadata exception during ordinary work, subject to explicit offline instructions and the repository setting.
-It neither authorizes retrieval or application of replacement files nor changes the installed version, mathematical status or Task/E authority.
+It neither authorizes retrieval or application of replacement files nor changes the installed version, mathematical status or research authority.
 Explain a suggested common-rule difference at its actual scope and continue authorized work where possible.
 A separately explicit framework-maintenance assignment retains its own scope and actual responsibilities; an agent's name or a directory's presence does not assign that responsibility.
 
@@ -73,6 +74,9 @@ Use the following matching communication and writing layout under `profiles/<hum
 | `writing/readme.md` and existing named subfield files | Explicit author writing preferences at their existing applicable scope. |
 | `writing/notes.md` | Agent-derived general writing guidance, with necessary field, audience or document limits. |
 | `terminology.md` | Shared personal terminology, notation and related mathematical expression choices used by conversation and writing. |
+
+Keep nonsensitive standing operational preferences in the applicable tracked `profiles/<author>/` files and sensitive account, bucket, budget or quota policies only in Git-ignored `profiles/<author>/secrets/`. [Private setup](organization.md#machine-local-locators)
+Consult the applicable standing limits before research starts or continues when the current human instruction does not supply them. [Continuous execution and stops](workflow.md#continuous-execution-and-stop-boundaries)
 
 First determine effective human choices under the [actual instruction scope](#instruction-scope) and [existing precedence and four writing layers](#scope-and-adoption), then use agent notes within the remaining permitted discretion.
 Applicable explicit author preferences always prevail over conflicting agent summaries.
@@ -138,7 +142,7 @@ A topic may contain Default policy and, only when needed, Current active policy.
 State the applicable scope and any condition needed to determine whether an active rule applies.
 Active/default precedence operates within its layer; it never outranks an applicable manuscript choice from a higher writing layer.
 Override only specified fields.
-Expiry restores the remaining applicable default prospectively; it neither resumes a stopped E nor resets its allowance.
+Expiry restores the remaining applicable default prospectively while preserving any effective stop and allowance conditions. [Continuous execution and stops](workflow.md#continuous-execution-and-stop-boundaries)
 A genuinely unresolved same-layer conflict needs only the missing scope/choice clarified.
 
 <a id="recording-and-updating"></a>

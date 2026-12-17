@@ -125,6 +125,7 @@ Check actual applicability and assess the actual inherited review applicability 
 The same established human may correct genuinely minor local slips and maintain links, nearby ownership labels, layout, spelling and wording in place in their own reviewed documents. [In-place boundary](records.md#in-place-maintenance-and-logical-repair)
 Preserve the intended mathematics, proof structure, dependency use and review conclusions.
 Such edits alone require no new material or C/T version, decision, mathematical review or formal correspondence artifact.
+Apply the same in-place boundary to authorized maintenance of brief non-core Task narrative strictly outside the protected Task sections, preserving the contract, selected decision and review scope. [Task records](tasks.md#task-records)
 Judge sign, quantifier and hypothesis corrections by their actual mathematical effect.
 Apply the substantive-change rules when a correction changes the intended statement, hypotheses, quantifiers, domain, reasoning or dependencies, or invalidates prior review coverage.
 A link invoking a different statement, edition, supporting argument, adoption scope or later check follows the substantive-change rules.
@@ -229,7 +230,7 @@ Update the affected Task contracts and strategy records as needed.
 Describe unresolved dependency and interface checks as precise outstanding obligations in the affected material or review finding, retaining the actual failed input, use and scope.
 Maintain the real C assessment under the [dependency correction rule](claims.md#dependencies-and-corrections) and the Task under its decision and evidence rules.
 A substantive change to the contract, selected support or dependencies of a previously completed Task requires an explicit reopening decision or a new completion decision with an applicable review of that exact contract and selected support/dependencies.
-An outstanding check alone neither selects a blocked Task nor resumes execution or resets effective E limits.
+Preserve the actual Task lifecycle decision and effective execution limits while a check remains outstanding. [Continuous execution and stops](workflow.md#continuous-execution-and-stop-boundaries)
 Adopt the actual fixed R finding through the decision's `review` relation under the [Task lifecycle rule](tasks.md#task-records) and [review-binding contract](../material-format.md#review-bindings-for-new-accepted-decisions).
 Select completion in the Task decision with its exact required evidence.
 Preserve the earlier completion decision and its true checked scope.
@@ -244,10 +245,10 @@ A template is neither authorization nor a completed record.
 
 Arrange independent inspection at key proof points and after repair of an independently identified gap.
 Judge key points by mathematical interfaces and the actual Task scope.
-A proof Task requires independent coverage of its complete logical chain before the `completed` decision, including the exact contract, support and dependencies.
+Completion of a mathematical proposition Task by proof or verified counterexample or refutation requires independent coverage of the complete logical chain, including the exact contract, support and dependencies.
 Retain the independently reviewed fixed R finding or complementary findings, and adopt them in the completion decision.
-When a qualified independent reviewer is unavailable, keep the Task `active`, record that the candidate proof is ready and awaits review, and report that unmet requirement to the human.
-For a non-proof Task, arrange independent verification proportionate to its actual completion criteria.
+When a qualified independent reviewer is unavailable, keep the Task `active`, record the candidate proof or refutation and report the unmet review requirement to the human.
+For other Tasks, arrange independent verification proportionate to their actual completion criteria.
 Honor any explicit human review requirement.
 
 A complete proof with adequate self-review may support an intermediate `proved` Claim.

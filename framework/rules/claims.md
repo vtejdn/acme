@@ -180,7 +180,8 @@ Do not mechanically equate failure of one proof with falsity of its conclusion.
 Update the responsible argument/review evidence first, then the affected material decisions, selections and dependencies, with actual Task/route consequences.
 Use the next physical version for substantive repair and apply the [review rules](proof-audits.md#corrections-and-reopening).
 Genuine unchanged-mathematics choices use a decision.
-Substantive changes to a completed Task's contract, selected support or dependencies follow its [existing reopening or new-completion rules](tasks.md#task-records); an unresolved check alone selects no blocked state and changes no [effective E conditions](tasks.md#execution-boundary).
+Substantive changes to a completed Task's contract, selected support or dependencies follow its [existing reopening or new-completion rules](tasks.md#task-records).
+Handle unresolved checks at their affected scope under the existing lifecycle decision and [effective execution conditions](workflow.md#continuous-execution-and-stop-boundaries).
 Check affected material/relationships and derive needed [Claim](../../mathematics/claims/index.md), Task or strategy navigation, optionally using `scripts/render-research-navigation.py` after the relevant batch settles.
 Never change status by editing a generated row.
 Retain genuine earlier assessments, necessary reasons for changes, exact adopted inputs, relations and decision anchors in their responsible materials.

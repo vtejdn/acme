@@ -133,8 +133,7 @@ def anchors(lines, target):
 
 def protected(path):
     parts = tuple(p.rstrip(' .').casefold() for p in path.split('/'))
-    return (any(p in {'.git', '.agents', '.codex', '.venv'} for p in parts)
-            or parts[:2] == ('execution', 'runtime')
+    return (any(p in {'.git', '.agents', '.codex', '.venv', '.local'} for p in parts)
             or len(parts) >= 3 and parts[0] == 'profiles' and parts[2] in {'secrets', 'secrets.md'})
 
 

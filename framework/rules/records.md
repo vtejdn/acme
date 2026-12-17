@@ -13,7 +13,7 @@ Choosing another letter cannot make routine process substantive, and mathematica
 
 Preserve the exact question and hypotheses, complete necessary arguments, useful failed constructions or counterexamples, native programs/data needed for reproduction or continuation, consequential dependency changes, source applicability and unresolved inputs, and actual review findings, relationships and limitations.
 Preserve original mathematical versions where the proof/version rules require them.
-Necessary T decisions, S choices, E authority/stop/adoption facts and acquired-source provenance stay at their responsible homes.
+Necessary T decisions, S choices, effective authority and stop conditions, and acquired-source provenance stay at their responsible homes.
 Under the [core principles](../readme.md#core-principles-and-interpretation), historical administration and authorization history have no blanket retention duty.
 Shorten or remove what serves no necessary mathematical, evidentiary, reproduction or current execution purpose, keeping effective authority and limits clear and affected consumers coherent.
 Compatibility, old formats or old references alone do not require keeping that history or its obsolete container.
@@ -104,7 +104,7 @@ Preserve missing historical facts and adequacy limits at their actual scope.
 
 ## Identity and versions
 
-Use the [path and header format](../material-format.md#identity-and-author-header) and the [monotone allocation rule](identity.md#allocation-and-concurrency).
+Use the [path and header format](../material-format.md#identity-and-author-header) and the [allocation rule](identity.md#allocation-and-concurrency).
 A D address is stable during use and reusable only after necessary content is retained, consumers repaired and the draft retired.
 Reuse carries the new draft's own scope and authority.
 The latest numeric C/T version supplies the family entrance and may select an earlier exact decision.
@@ -133,6 +133,11 @@ Preserve the intended mathematics, proof structure, mathematical scope, dependen
 Minor local slips include obvious local spelling, symbol, index, sign or constant typos whose intended mathematics is clear in context.
 Check what the edit changes for its actual inputs, consumers and reviews.
 An edit within this boundary needs no new physical `vN`, new decision or new or repeated `R` review.
+
+The responsible main agent may also maintain brief non-core Task narrative in place within the Task author's authority. [Task records](tasks.md#task-records)
+Keep those edits strictly outside `## Contract`, `## Current decision`, `## Lifecycle and completion` and `## Task coordination`, preserving the exact contract, hypotheses, quantifiers, completion criteria and selected decision.
+Retain detailed attempts and chronological exploration progress in the [Ledger](ledger.md#substantive-mathematical-operations).
+The non-core edit alone needs no new physical `vN`, decision or `R` review.
 
 A repair is substantive when it changes the actual statement, hypotheses, quantifiers, domain, dependencies, auxiliary constructions or reasoning, or invalidates prior review coverage.
 This includes correcting a sign, index or quantifier error that changes the mathematical conclusion or the validity of the argument, and retiring erroneous L reasoning.
@@ -177,7 +182,7 @@ Preserve the actual human attribution, and record a review's arrangement at the 
 | Rolling S and D | Current route judgments and continuing mathematics. |
 | Shared coordination | Outstanding local conformity, literature preparation, erratum and messages within their actual scopes. |
 | Intake operation | Actual acquisition and original, transport and receiving correspondence. |
-| Execution record | Effective local execution boundary under [execution rules](execution.md#responsibility-and-version-boundary). |
+| Current human instruction, applicable policies and host controls | Actual execution authorization, effective conditions and stops. [Continuous execution and stops](workflow.md#continuous-execution-and-stop-boundaries) |
 | Derived indexes | Navigation from authored records and exact selected decisions. |
 
 Keep necessary original statements, useful failures, exact dependencies, review facts and historical adoption where they remain evidentiary.
@@ -190,17 +195,13 @@ Use the [source key correction rule](literature.md#coordinated-key-renaming) for
 
 ## Internal storage boundary
 
-The `repository/` entrance and every internal directory/file, execution storage and lock must be ordinary local filesystem entries.
+Use ordinary local filesystem entries for `repository/`, including its lock and all internal files and directories, and for `.local/` runtime storage. [Machine-local runtime notes](organization.md#machine-local-runtime)
 Refuse junctions, symbolic links and other reparse points even if their targets lie inside the repository.
 Check the actual paths and relevant ancestors before each affected read, creation or replacement.
 
 A boundary failure stops the operation.
 Restore ordinary storage from verified local data; never follow a link to repair or delete its target automatically.
 The separately declared literature PDF source mount is the only external-storage exception and cannot store publication or intake evidence.
-
-## Execution metadata and mathematical versions
-
-The [execution rules](execution.md#responsibility-and-version-boundary) govern the stable local execution record and its relationship to the actual Task.
 
 ## Selected support and review binding
 
@@ -280,7 +281,7 @@ Maintain handled follow-up within actual authority.
 Remove a settled message after preserving substantive content and checking every recipient's outstanding request.
 Keep other messages and unresolved follow-up.
 Preserve a substantive finding and necessary coordination at its [object-specific mathematical home](#mathematical-issues-and-reliance), rather than treating it as disposable read correspondence.
-Messages change no Task/E, assessment or authority; actual adoption and substantive retention follow their responsible rules.
+Apply actual adoption and substantive retention at their responsible homes while preserving the Task decision, assessment and existing execution authority.
 Native harness communication remains sufficient for immediate coordination when available; no notification service, message writer or parser is required.
 
 This example shows the notices and locators in a mathematical message.
@@ -316,7 +317,7 @@ For an explicit audit or high-impact maintenance warranting independent verifica
 Interpret the actual scope and action and use current installed rules.
 A repair may begin with a concrete established issue.
 Respect an inspection-only or acceptance-only assignment and the [shared-authority boundary](identity.md#collaboration-maintenance-and-conflicts).
-Select research, changes to T/E and any expanded scope through their own authority.
+Select research, changes to Task decisions or effective execution conditions, and any expanded scope through their own authority.
 
 <a id="inspect-local-materials"></a>
 ### Inspect without repairing

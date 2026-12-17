@@ -32,7 +32,7 @@ Record the retained basis for durable dependencies and the generation order for 
 Keep the exact finite scope, precision or error control, actual outcome and coverage, useful failures and any real checking relationship in the existing responsible material.
 Unknown generation or inspection facts remain unknown.
 Execution dates, elapsed time, machine identity, invocation counts and empty stderr have no generic retention duty.
-Fixed R review facts and E authority/stop facts retain their separate responsibilities.
+Preserve fixed R review facts and apply the actual [execution authority and stop conditions](workflow.md#continuous-execution-and-stop-boundaries).
 Keep troubleshooting logs and disposable checkpoints with local output while they are useful.
 Keep continuation state that must survive clearing with the J's retained inputs.
 Retain the decisive computation facts and the limits that affect reproduction or use.
@@ -47,7 +47,7 @@ Correct historical errors explicitly while preserving the actual scope and resul
 Valid J documentation maintenance, coherent moves and authorized cleanup of reproducible output add no generic change reminder in any selected Git view.
 The responsible agent inspects relevant changes and retains needed programs, inputs, witnesses, actual inspection facts and limits under the common rule and [agent/tool responsibility](workflow.md#agent-and-tool-responsibilities).
 Concrete identity, reference, native-format, explicit-decision and review-binding errors remain checked, with actual source unavailability and recorded limitations at their scope.
-J/E/intake edits do not trigger generic reminders.
+J and intake edits do not trigger generic reminders.
 A quiet structural check supplies no proof review or assertion that a result is unchanged.
 
 When reproduction is needed, use the same responsible J program and output homes.
@@ -163,7 +163,7 @@ Keep the retention choice, reconstruction requirements, actual result and limits
 ### Recovery of necessary fixed inputs
 
 Within actual research, material-repair or input-recovery authority and resources, run the existing corresponding generator and necessary verifier to restore indispensable missing input without requesting the same authorized reproduction again.
-Research retains applicable Task/E limits; necessary reproduction for repair creates no Task/E or research resumption automatically.
+Keep research within its [effective limits](workflow.md#continuous-execution-and-stop-boundaries) and run reproduction for repair within the authority for that repair.
 Check the actual object, parameters, primes, finite scope, arithmetic and certificate relation; zero exit status, an old PASS, a smaller control or different result cannot establish the required input.
 After success, apply the [data-retention decision](#retained-data-and-generation-materials) to the recovered input, preserving selected tracked data when required or sufficient retained generation materials when appropriate.
 Repair real consumers, command arguments and necessary current J explanation, reusing adequate existing commands and checking.

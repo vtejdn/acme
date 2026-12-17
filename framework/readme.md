@@ -51,7 +51,7 @@ Applying the principles creates no new approval, exception register or per-actio
    Complete ordinary necessary steps when intent, authority and facts suffice, without requiring the human to enumerate operations or repeatedly confirm unchanged authority.
    Handle ordinary obstacles within that scope, return to the intended operation after adequate permitted handling and verify its actual outcome.
    Seek human input only for a remaining decisive intent, fact or authority gap, or a required human permission or interaction, while continuing independently supported authorized work.
-   Preserve activity-specific research approval, human authorship and development roles, fixed inputs, explicit human limits, effective Task/E stops and allowances, and host execution permissions.
+   Preserve activity-specific research approval, human authorship and development roles, fixed inputs, effective stops and allowances, explicit human limits and host execution permissions.
 
 ## Read for the actual action
 
@@ -64,13 +64,13 @@ Ordinary installed-rule use and separately authorized maintenance follow [instru
 ## Rule catalog
 
 1. [Organization](rules/organization.md) and [prose layout](rules/organization.md#sentence-oriented-source-layout), [workflow](rules/workflow.md), [knowledge reuse](rules/knowledge-reuse.md), and [evidence distinctions](rules/claims.md#evidential-labels).
-2. [Identity](rules/identity.md), [material authorship and decisions](rules/records.md), [Task execution](rules/execution.md), and [cross-repository intake](rules/intake.md).
+2. [Identity](rules/identity.md), [material authorship and decisions](rules/records.md), [Task execution and stops](rules/workflow.md#continuous-execution-and-stop-boundaries), and [cross-repository intake](rules/intake.md).
 3. Use the applicable rules for [Tasks](rules/tasks.md), [strategies](rules/strategies.md), the [strategic discovery agent](rules/agent-S.md), [Claims](rules/claims.md), [ledger operations](rules/ledger.md), [definitions](rules/definitions.md), [literature](rules/literature.md), [search](rules/literature-search.md), [audits](rules/audits.md), [source audits](rules/literature-audits.md), [proof audits](rules/proof-audits.md), or [computations](rules/computations.md).
 4. For writing: [manuscript and exposition rules](rules/writing.md), [preference scopes](rules/preferences.md), and the actual author's applicable profile and document choices.
 5. For [public research contributions](rules/public-support.md): [enable participation](agent-actions.md#enable-public-research-contributions), [work on an invitation](agent-actions.md#work-on-a-public-research-invitation), [send a contribution](agent-actions.md#send-a-public-research-contribution) or [collect returns](agent-actions.md#collect-public-research-contributions).
 
 Templates under framework/templates/ are examples with placeholders, categorized by their actual purpose.
-Mathematical-material examples live in framework/templates/mathematics/; the current execution example lives in framework/templates/execution/.
+Mathematical-material examples live in `framework/templates/mathematics/`.
 Use the [board site checklist](templates/public-support/contract.md) and [public invitation example](templates/public-support/invitation.md) with the selected site’s native interface.
 They neither assign a task nor register a result.
 Common files need no export registration; actual copying and publication follow their authorized scope and content responsibilities.

@@ -78,7 +78,7 @@ Example allocation state with established namespaces:
 {"material_next": {"Alice_C_F": 8, "author1_repo1_R_G": 12, "U/Src26/Alice": 4}, "sponsor_next": 3}
 ```
 
-Keep the allocated bounds after retirement or a failed write.
+Keep the allocated bounds after retirement or a failed write, subject to the [verified tail-strategy reuse rule](rules/strategies.md#retiring-and-reusing-a-strategy-address).
 A physical revision keeps its family number.
 Use `--floor N` for the first permissible number in an existing untracked namespace after establishing prior issuance. [Allocation and reconciliation](rules/identity.md#allocation-and-concurrency)
 
@@ -108,7 +108,7 @@ The complete commit precedes the nonempty relative path, with forward slashes be
 Omit the query component.
 After URL decoding once, every path component must be nonempty and differ from `.` and `..`.
 Keep backslashes and colons out of the decoded path.
-Protected paths include components `.git`, `.agents`, `.codex` and `.venv`, the `execution/runtime/` tree and private `profiles/<author>/secrets/` or `profiles/<author>/secrets.md` paths. [Private paths](rules/organization.md#machine-local-locators)
+Protected paths include components `.git`, `.agents`, `.codex`, `.venv` and `.local` and private `profiles/<author>/secrets/` or `profiles/<author>/secrets.md` paths. [Private paths](rules/organization.md#machine-local-locators)
 Keep declared locators out of generated computation outputs.
 Percent-encode characters that require URL encoding and use an optional fragment for the exact anchor in the selected original.
 For example:
@@ -235,15 +235,6 @@ In a joint T, declare the joint type in each physical version.
 
 An individual participation T uses the same section and one `joint-task` row in place of `task-type`, linking the exact adopted joint contract.
 The agent verifies the target's actual joint type, consistent family type and permitted participation under the [Task coordination rules](rules/tasks.md#joint-tasks-and-participation).
-
-## Current execution boundary
-
-The local path is `execution/Author_E_F0001.md` for the selected ordinary Task family.
-Use one `Field | Value` table with `task` naming its exact fixed decision and `state` in `not-running`, `running`, `stopped` or `ended`.
-A `task` cell accepts a plain repository-relative path with its decision fragment or a simple Markdown link.
-Optional fields are `threshold_percent`, `baseline_percent`, `limit_percent`, `window`, `account` and `bucket`.
-Percentage fields hold a finite value from 0 to 100.
-The exact decision and effective execution conditions follow the [execution rule](rules/execution.md#responsibility-and-version-boundary).
 
 ## Direct acquisition
 
@@ -383,10 +374,10 @@ Apply the usual format to each resulting file.
 
 | Responsibility | Scope |
 | --- | --- |
-| `scripts/check.py` | Canonical filenames and author headers, registered identities and origin references, C/T Current locator family and version bounds and decision/table/date/status/relation syntax, R relationship and binding syntax, and E path, field, decision locator, state and percentages. |
+| `scripts/check.py` | Canonical filenames and author headers, registered identities and origin references, C/T Current locator family and version bounds and decision/table/date/status/relation syntax, and R relationship and binding syntax. |
 | `scripts/check.py` | Declared C/T/R/L Inputs and other supported declared targets, including local existence and unique Markdown anchors for authored targets, fixed-source URI syntax, protected links and exclusion of generated output targets. Local PDF links and native J anchors use their respective logical boundaries. Explicit checked JSON must parse as one object. |
 | `scripts/render-research-navigation.py` | Derives C/T/S indexes from local declarations. For Strategy parent routes it checks the actual local route and unique anchor, duplicate parent fields, self-parenting and cycles. |
-| Agent | Judges whether a selected version represents the intended object and verifies family and version order of C/T statement and contract relations, finding ownership within the R file, consistent joint family type, actual joint-task targets and the exclusion of E for joint Tasks. |
+| Agent | Judges whether a selected version represents the intended object and verifies family and version order of C/T statement and contract relations, finding ownership within the R file, consistent joint family type and actual joint-task targets. |
 | Agent | Verifies registry and intake fields, complete corresponding provenance, actual fixed original contents and anchor scope, mathematical applicability, author authority, adoption and sufficiency of review. |
 
 Run the applicable tools against the intended working files.

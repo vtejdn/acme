@@ -55,7 +55,7 @@ Reuse adequate inputs and report any unavailable necessary evidence at the affec
 Receive another human's work at its actual mathematical scope.
 Use only a necessary joint contract as a received Task, with its original author and joint type.
 Ordinary source execution and private originals, profiles and workspaces stay outside intake.
-Apply [research authorization](workflow.md#from-an-inquiry-to-approved-research) and [execution conditions](execution.md#responsibility-and-version-boundary) for any separately authorized local advancement.
+Apply [research authorization](workflow.md#from-an-inquiry-to-approved-research) and the [effective execution conditions](workflow.md#continuous-execution-and-stop-boundaries) for any separately authorized local advancement.
 Record the actual instruction, selected original, transport and receiving facts, noting the entrance Task where needed.
 Verify the selected source and actual receiving destinations and report the scope of receipt and any gaps.
 
@@ -159,7 +159,7 @@ For a new local copy use ordinary local identity and allocation, with concise so
 External registration and intake records apply to other-author dependencies received through ordinary intake.
 Apply [selected original preparation](literature.md#acquisition-before-u-reception) for U and the [fixed-commit J input boundary](#computation-programs-and-inputs) for J.
 
-Private or local non-public files, manuscripts, Task/E handoffs, profiles and whole-library transfers use the explicitly authorized [personal import route](#personal-import).
+Private or local non-public files, manuscripts, personal Task handoffs, profiles and whole-library transfers use the explicitly authorized [personal import route](#personal-import).
 
 ## Personal import
 
@@ -188,7 +188,7 @@ Use one actual document home and retain all responsible writers. [Document bound
 
 Complete selected original preparation and report failed necessary acquisition under the [literature rule](literature.md#acquisition-before-u-reception).
 Transfer the actual tracked computation representation, required build sources and applicable evidence.
-Exclude Git administration, execution workspace, environments, J outputs, private settings and local originals and byproducts by default.
+Exclude Git administration, `.local/` runtime storage, environments, J outputs, private settings, local originals and byproducts by default. [Machine-local runtime notes](organization.md#machine-local-runtime)
 Use a separate explicitly selected settings, execution or generated-deliverable scope when authorized.
 Route a necessary other-author dependency by its own actual author and provenance.
 
@@ -197,7 +197,7 @@ Route a necessary other-author dependency by its own actual author and provenanc
 Choose final local paths after reuse and retention decisions.
 Maintain exact version and review references, task associations, manuscript maps and affected builds and report missing inputs at their actual scope.
 Preserve necessary lifecycle and decision precision under the [decision rule](records.md#existing-and-newly-made-mathematical-decisions).
-For an actual personal execution handoff evaluate relevant current conditions and preserve effective limits. [Execution details](execution.md#current-contents-and-retained-limits)
+For an actual personal execution handoff, evaluate relevant conditions and preserve effective limits and stops. [Continuous execution and stops](workflow.md#continuous-execution-and-stop-boundaries)
 
 For selected private settings, confirm source and destination owners and canonical paths before reading, copying or reusing content.
 Place them under the importing human's [private setup boundary](organization.md#machine-local-locators).

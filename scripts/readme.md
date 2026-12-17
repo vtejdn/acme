@@ -3,7 +3,7 @@
 The five optional scripts run with Python 3.12 or newer using the standard library.
 Run them from the project checkout or pass `--root ROOT`.
 With an installed copy, the default is the repository that contains the script.
-Use ordinary editing and native Git for authored material, intake, bibliography, setup and execution state.
+Use ordinary editing and native Git for authored material, intake, bibliography and setup.
 Read the [material format](../framework/material-format.md) for the actual declarations.
 
 ## Allocate a number
@@ -26,12 +26,13 @@ Write the material separately.
 J returns the program group's README path, and sponsor allocation returns the shared sponsor record path.
 Use `--floor N` for an agent-confirmed first permissible number when initializing an existing untracked namespace.
 Surviving filenames and sponsor entries are an occupancy floor.
-The stored bound is monotone and a failed subsequent write leaves a gap.
+Each reservation advances its stored bound, and a failed subsequent write leaves a gap.
 The short `repository/.lock` serializes reservations and `--wait 0` refuses contention immediately.
 The default wait is 30 seconds.
 Use the [allocation and concurrency rule](../framework/rules/identity.md#allocation-and-concurrency) when integrating changes across checkouts.
 Ordinary revisions keep their established family address.
 Mutable D addresses follow the reusable [draft rule](../framework/rules/ledger.md#working-drafts-and-fixed-findings).
+Reuse of a deleted S address follows the [strategy rule](../framework/rules/strategies.md#retiring-and-reusing-a-strategy-address).
 
 ## Render research navigation
 
@@ -53,23 +54,23 @@ Use `--wait SECONDS` to limit the time waiting for the lock.
 ```text
 python scripts/check.py
 python scripts/check.py mathematics/claims/Alice_C_F0001_v1.md
-python scripts/check.py execution/Alice_E_F0001.md
 ```
 
 With no paths, the checker reads canonical Markdown under `mathematics/` and `repository/` and validates JSON under `repository/`.
 Directory scans check Markdown and validate JSON only under `repository/`.
 The canonical J entrance is `<J>/readme.md`.
 Scans skip native J payloads, including nested readmes and JSON.
-Root directory scans skip local PDFs, generated outputs, `.tmp/`, execution, profiles and protected locations.
+Root directory scans skip local PDFs, generated outputs, `.tmp/`, `profiles/` and protected locations including `.local/`.
 With explicit file paths, it checks the selected files and the local targets of their applicable declarations.
+Explicit selection of a file under `.local/` is rejected as a protected path.
 An explicitly selected JSON file is parsed as one object.
 The checker reads working files, so materialize any selected index or commit with native Git before using it on that revision.
-It checks canonical names and author/origin registration, Current selector and decision syntax, supported R and E tables, declared inputs and target or anchor availability within its local scope.
+It checks canonical names and author or origin registration, Current selector and decision syntax, supported R tables, declared inputs and target or anchor availability within its local scope.
 Its Current selector checks include declared family and version bounds, and its S and T checks include supported declared parent targets and Task-coordination syntax.
 It checks fixed-source URI syntax, private or protected links in public Markdown and declared targets outside generated outputs.
 It reads declared Markdown targets without inspecting native J payloads or querying source holdings.
 It ignores ordinary prose links except for protected paths.
-The agent verifies internal JSON fields and matching provenance, the family and version scope of statement and contract relations, finding ownership and actual joint and execution conditions.
+The agent verifies internal JSON fields and matching provenance, the family and version scope of statement and contract relations, finding ownership and actual joint Task targets.
 The agent determines mathematical correctness, authority and review sufficiency. [Enforcement boundary](../framework/material-format.md#explicit-checks-during-construction)
 The JSON result contains `checked` and `errors`.
 Exit 0 means no errors, exit 1 means checks found defects and exit 2 means invalid invocation or unusable repository configuration.
@@ -105,7 +106,7 @@ The default reports affected files and moves, matching local PDF entries, exclud
 The tool updates selected bibliography keys and single-key cross-references, TeX citation lists, local Markdown links and explicit U anchors, U family bounds and relevant U and contents paths.
 The text scan for edits and bare-key reports covers `.md`, `.tex` and `references.bib` under `mathematics/`, root `*.md` and Markdown under `repository/`, including its subdirectories.
 Under `mathematics/`, it includes J group `readme.md` entrances and skips native J files, `outputs/`, `build/`, `figure/` and `mathematics/literature/pdf/`.
-The scan and its reports omit `profiles/` (including `profiles/<author>/writing/`), native J scripts and data, and `execution/`.
+The scan and its reports omit `profiles/` (including `profiles/<author>/writing/`), native J scripts and data, and `.local/`.
 Inspect and update affected references in those files directly within the applicable author and document authority.
 `--apply` writes under `repository/.lock` with case-insensitive collision checks and atomic replacement of edited files.
 Use `--wait` to limit lock waiting.

@@ -1,6 +1,6 @@
 /.tmp/
 /.agents/
-/execution/
+/.local/
 /.vscode/
 /.codex/
 /.venv/

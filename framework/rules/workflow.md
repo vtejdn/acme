@@ -52,7 +52,7 @@ Use the obligations that the current action actually triggers.
 
 Identify provisional assumptions and carry their conditional scope through the conclusions.
 Use D for a continuing argument and J for reusable computations and their necessary inputs.
-Keep effective human restrictions and Task/E limits in force.
+Keep the effective human restrictions, stops and allowances in force. [Continuous execution and stops](#continuous-execution-and-stop-boundaries)
 
 ## Proportionate Execution
 
@@ -143,24 +143,46 @@ An existing Task keeps its actual lifecycle and effective stopped conditions.
 Use the [sponsor workflow](public-support.md#work-in-the-sponsors-workspace) for an authorized sponsor's participation.
 
 After approval, update the existing Task only as required by the actual changed scope and lifecycle.
-Apply [execution responsibilities](execution.md#responsibility-and-version-boundary) for a selected ordinary run.
-When the human starts or continues the authorized run under its effective conditions, default to enabling or reusing the host's supported and permitted goal, loop or equivalent capability. [Continuous execution](execution.md#host-supported-continuous-execution)
+Apply the [continuous execution and stop rules](#continuous-execution-and-stop-boundaries) when the human starts or continues the authorized Task.
 Proceed with the authorized next investigation under [research coordination](#research-coordination) and [strategy selection](strategies.md#choosing-and-revising-a-route).
 Continue until completion, an effective stop or a decisive unresolved dependency prevents the affected work.
 
 ### Task registration and activation
 
 Review the Task index and likely contracts to reuse the intended family.
-Use line A for an unspecified new Task.
 Record a precise contract, actual human author, initial lifecycle, real date and authority, reason and exact contract relation. [Task records](tasks.md#task-records)
 Use `proposed` when awaiting approval and `active` for an authorized assignment.
 Maintain affected navigation after authoring at the reserved path.
-Apply [execution rules](execution.md#responsibility-and-version-boundary) when actual execution is selected.
+
+<a id="continuous-execution-and-stop-boundaries"></a>
+## Continuous execution and stop boundaries
+
+Advance an approved Task only under the current human authorization and while its effective conditions permit the work. [Research approval](#from-an-inquiry-to-approved-research)
+Before starting or continuing, read the selected exact contract and decision, the human's instruction and any still-effective limits or pending resumption conditions.
+When the instruction does not supply the standing conditions, consult the applicable nonsensitive preferences in tracked `profiles/<author>/` and sensitive account, bucket, budget or quota policies only in Git-ignored `profiles/<author>/secrets/`. [Preferences](preferences.md#responsible-homes-and-precedence)
+Use the actual thresholds, baselines, account and window scope, and shared allowances established by the human and applicable policies.
+Consult any required current observations and use permitted host defaults where no effective limit applies.
+An active Task, new session, Git update or host goal by itself supplies no execution authority, renewed allowance or resumption of a stop.
+Preserve effective stops and limits across changes of round, device, account or window and through any authorized handoff. [Working copies](identity.md#collaboration-maintenance-and-conflicts)
+
+When the human authorizes the actual start or continuation and the effective limits permit it, default to enabling or reusing the host's supported and permitted goal, loop or equivalent capability.
+Keep one responsible main agent for the run, reuse adequate existing coordination and preserve unrelated goals without duplicate runs or overlapping execution writers.
+Delegate within the same authorization and shared limits. [Research coordination](#research-coordination)
+Advance joint work through the actual human's authorized individual Task and adopted joint contract. [Joint Tasks](tasks.md#joint-tasks-and-participation)
+For public sponsorship, apply the [sponsor's continuation authorization and round boundary](public-support.md#choices-after-research-starts).
+Follow the host's actual requirements for goal requests, interaction and permitted controls.
+If the facility is unavailable, continue any independently supported authorized work and report the concrete continuity limitation when it affects delivery.
+
+Treat the Task's lifecycle decision and the host run as distinct responsibilities.
+On a required stop, cease the dependent research and delegated work, and handle the host run only through its permitted controls.
+Report the actual stop and mark the host objective complete only when achieved.
+Record Task completion when its original criteria and review requirements are met. [Task completion](tasks.md#task-records)
+Resume or renew an allowance only under applicable human authorization.
 
 ## Starting and Continuing Work
 
 First inspect the actual human assignment, applicable worktree, Task decision and necessary inputs.
-For research advancement, confirm prior authorization and the [effective execution conditions](execution.md#responsibility-and-version-boundary).
+For research advancement, confirm prior authorization and apply the [continuous execution and stop rules](#continuous-execution-and-stop-boundaries).
 Complete or reuse the [common work-start checks](#shared-repository-work-starts).
 Before relying on a version, check applicable objections and source evidence for that use.
 Preserve concurrent work and use ordinary reading and search to locate the relevant C/T/S and actual input versions.
@@ -217,7 +239,7 @@ Preserve the exact conditions of a failed argument and distinguish them from a r
 <a id="research-coordination"></a>
 
 The responsible main agent steers the overall route to a complete answer to the original Task, checking how the full chain fits together, combining results from branches and addressing decisive bottlenecks.
-Check the actual Task and [effective shared limits](execution.md#main-agent-responsibility-and-exact-maintenance) when choosing direct work or delegation.
+Check the actual Task and [effective shared limits](#continuous-execution-and-stop-boundaries) when choosing direct work or delegation.
 Give each delegate an exact discriminating question, the necessary inputs and scoped writes, and explain how each possible outcome would change the route to the Task objective.
 Use [agent-S](agent-S.md#when-to-delegate-and-assignment-boundaries) proactively for delegated exploration of substantively new mechanisms for the whole Task and ordinary delegates for concrete investigations.
 Coordinate shared resources, dependencies, overlapping edits, retention and review.
@@ -228,15 +250,12 @@ Delegate auxiliary work where the interface is known.
 Independent mechanisms may proceed in parallel under their shared limits.
 Choose an available model and reasoning effort suited to the decisive mathematical judgments.
 
-Immediately redirect or curtail work when a premise fails, a result is already available, the assigned work can no longer inform the global decision or a branch enters diminishing returns.
-Invest main-agent or delegate effort in sharpening constants or exponents, resolving restricted cases or strengthening one-sided necessary conditions only when the gain has a credible way past the downstream barrier to the Task objective.
-Coordinate effective cessation of affected processes and retain useful partial results, exact diagnoses of blocking barriers, failures, necessary review work and concrete restart conditions.
-Keep S current and respect separate Task and E decisions. [Effective execution](execution.md#current-contents-and-retained-limits)
+Reallocate work as its premises, results or use change under the [route selection, investment and curtailment rules](strategies.md#choosing-and-revising-a-route).
+Coordinate the end or redirection of affected assignments, keep S current and retain necessary results, failures, checks and restart conditions at their responsible homes.
 
-For decisive combined results, repeated gaps or a major allocation change, try the complete candidate chain from the original hypotheses to the objective.
+When integrating decisive results or assessing a chain with repeated gaps, trace the complete argument from the original hypotheses to the objective.
 Verify that witnesses coexist, choices are compatible, cases cover the inputs and each premise follows from real shared inputs or a proved correspondence.
 State the first unsupported implication and its scope.
-When the route needs an investment judgment, continue conditionally through decisive later steps and keep the first unresolved obligation explicit. [Route selection](strategies.md#choosing-and-revising-a-route)
 Use the result to assign independent obligations and necessary proof work.
 Apply actual [independence conditions](proof-audits.md#review-arrangements) to everyone who contributed reasoning.
 
@@ -283,8 +302,7 @@ An effective stop takes precedence over further proof, review or organization be
 
 Compare the round with the original Task and state the actual advance, exclusion or remaining gap.
 Explain how branch results fit the original inputs and which links remain conditional.
-Distinguish a reduction of the Task's central obstruction from gains within a mechanism whose decisive bridge remains open.
-If the round yields only local refinements around an unchanged barrier, pause or narrow the branch in S and choose a falsification probe, an unexcluded global mechanism or a different route before the next round, subject to the human's fixed scope and priorities.
+Apply the [route assessment and curtailment rule](strategies.md#choosing-and-revising-a-route) to decide the disposition and next investigation.
 For a stopped or completed Task, give the actual result or effective stop condition.
 Maintain the current S decision and continuation point under the [strategy rule](strategies.md#choosing-and-revising-a-route).
 For continuing autonomous research, return to the [common work start](#shared-repository-work-starts) before the next round for the applicable Git and board refresh and coordination checks.
@@ -304,7 +322,7 @@ Honor that refusal across tools, APIs, invocations and branches, including attem
 Keep security settings and certificate verification in force.
 Continue independent authorized work and retry only through the permitted route.
 Use an alternative only when it is permitted and authorized for the actual effect.
-Keep protection, credential confidentiality and applicable Task/E stops in force.
+Keep protection, credential confidentiality and effective research stops in force.
 
 ### Connection recovery
 

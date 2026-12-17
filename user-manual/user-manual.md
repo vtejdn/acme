@@ -277,7 +277,7 @@ Under construction.
 
 ### Framework version
 
-The current framework version is 0.14.4.
+The current framework version is 0.15.0.
 
 When automatic checks are enabled and network access is permitted,
 the [agent](#notion-agent) checks the [official ACME framework](https://github.com/vtejdn/acme) for a newer version at the start of work, at most once per UTC day.
@@ -297,7 +297,6 @@ Some directories are created only when needed.
 | Path | Purpose |
 | --- | --- |
 | `.tmp/` | Holds temporary inputs and byproducts created by [agents](#notion-agent) and removed after use. |
-| `execution/` | Records the current execution state, limits and stopping conditions for individual research [Tasks](#material-task). |
 | [`framework/`](../framework/readme.md) | Contains framework rules, material templates, format specifications and version guidance. |
 | [`intake/`](../intake) | Records which materials were received from other [repositories](git-repository/git-repository.md#notion-git-repository), their sources and the scope of each acquisition. |
 | [`mathematics/`](../mathematics/readme.md) | Holds research materials, literature records, computations, manuscripts and presentations. |
@@ -319,6 +318,7 @@ Depending on your tools and setup, you may also see the following directories.
 | `.claude/` | Holds local Claude Code settings for this workspace. |
 | `.codex/` | Holds local Codex configuration for this workspace. |
 | `.git/` | Holds Git history, references, configuration and other version-control metadata. |
+| `.local/` | Holds optional machine-local nonsensitive runtime notes (such as `runtime.md`) for this working copy. |
 | `.venv/` | Holds the local Python virtual environment and its installed dependencies. |
 | `.vscode/` | Holds VS Code workspace configuration and extension recommendations. |
 
@@ -386,7 +386,6 @@ A Task organizes research around a precise mathematical objective, its authorize
 | `retired` | The investigation has been discontinued. Its reasons, useful findings and unfinished parts remain recorded. |
 
 - A Task may remain active while no [agent](#notion-agent) is currently working on it.
-- When an individual Task is selected for execution, the agent creates or reuses a separate local execution record (E) in the current working copy for the Task’s run state, effective allowances and stopping conditions.
 - A Task brings together the research materials supporting your investigation.
   Related manuscripts, progress reports and other documents you request can be collected in a project such as `mathematics/manuscripts/Alice/Alice_T_A0007/`.
   Manuscript projects are organized by the author responsible for writing and associated with the relevant research Task.

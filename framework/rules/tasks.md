@@ -44,7 +44,7 @@ An inert template and a proposed question do not grant execution permission.
 Task creation starts no run and needs no fictitious setup review.
 
 Own selected Tasks may be personally imported under their actual human, contract, lifecycle and still-effective execution conditions.
-External intake may receive a necessary joint contract for continuing shared research; it receives no other human's ordinary Task/E authority or local completion verdict.
+External intake may receive a necessary joint contract for continuing shared research while leaving the other human's ordinary Task authority and completion verdict with their own Task.
 Actual adoption and missing necessary inputs remain at the responsible consumer under the [intake/import rules](intake.md).
 
 For a new lifecycle decision, write an explicit decision block.
@@ -58,6 +58,12 @@ An unchanged contract can retain its selected decision while substantive finding
 A completed Task with a substantive contract, supporting-selection or dependency change requires explicit reopening or a new applicable completion decision and review.
 For fixed T, administrative maintenance and genuinely minor local slips within the [in-place boundary](records.md#in-place-maintenance-and-logical-repair) retain the existing mathematics and completion scope without a new physical version, decision or review.
 
+The protected Task sections are `## Contract`, `## Current decision`, `## Lifecycle and completion` and `## Task coordination`.
+Change these sections under actual human authorization and the applicable decision and physical-version rules, using the appropriate next physical `vN` for a substantive contract change.
+Within the Task author's authority, the responsible main agent may organize, update or trim brief orientation, informal milestones or working conjectures in place strictly outside those sections.
+Preserve the exact contract, hypotheses, quantifiers, completion criteria and selected decision without adding a physical version, decision or `R` review for those edits.
+Retain chronological exploration progress, detailed attempts and useful failures in the [Ledger](ledger.md#substantive-mathematical-operations).
+
 A new completed decision selects its exact contract, actual fixed support/dependencies and applicable fixed R findings.
 The review must explicitly bind the checked contract and every selected support/dependency using [Review bindings](../material-format.md#review-bindings-for-new-accepted-decisions).
 Necessary historical exact L review evidence stays readable at its actual scope; new/current formal local review use selects R.
@@ -69,9 +75,9 @@ The executing reviewer must compare the actual conclusion with all current compl
 Failed, inconclusive, setup-only and narrower reviews cannot support completion.
 Structural checks verify explicit input/target sets and resolvable locators, rather than semantic correspondence or review sufficiency; no successful outcome is inferred merely from a file or a missing label.
 Preserve self-review versus independent review as facts of the actual review.
-For proof Tasks, complete the [independent full-chain review](proof-audits.md#independent-review-obligations) before selecting `completed`, and adopt the fixed R evidence that covers the entire contract and chain.
-For non-proof Tasks, apply independent verification proportionate to the stated criteria.
-When isolation is unavailable, keep the proof Task `active` and record and report the candidate proof and pending review.
+For completion of a mathematical proposition Task by proof or verified counterexample or refutation, complete the [independent full-chain review](proof-audits.md#independent-review-obligations) before selecting `completed` and adopt the fixed R evidence covering the entire contract and chain.
+For other Tasks, apply independent verification proportionate to the stated criteria.
+When required isolation is unavailable, keep the proposition Task `active` and record and report the candidate resolution and pending review.
 Intermediate Claims may have adequate `self-reviewed` R.
 New completion always records a new decision and applicable evidence.
 
@@ -84,7 +90,7 @@ A tractable special case must not silently replace the original question.
 
 An authorized writer may associate a manuscript or presentation with any actual repository Task, including another human's ordinary Task or a joint Task, under the [writing rule](writing.md#projects-and-documents).
 This needs neither a personal participation Task, matching serial nor separate permission from the Task creator merely to select the writing subject.
-Writing association changes no Task author, lifecycle, participation, completion or E authority, and an explicit joint-writing container is no joint mathematical-material author.
+Writing association preserves Task authorship, lifecycle, participation, completion and execution authority, and each mathematical material retains its own human author.
 
 ## Public source Tasks as collection entrances
 
@@ -107,7 +113,7 @@ For references affected by shared integration, use native Git to read the releva
 
 ## Execution boundary
 
-Use the [execution rules](execution.md#responsibility-and-version-boundary) for an ordinary Task selected for execution and for a joint Task's local limits.
+Use the [continuous execution and stop rules](workflow.md#continuous-execution-and-stop-boundaries) for an ordinary Task selected for execution, including participation in joint research.
 
 ## Record Template
 
@@ -137,20 +143,25 @@ Execution stop and Git delivery do not complete a Task.
 
 ## Joint Tasks and participation
 
+Collaborators pursuing the same question may each open an ordinary personal Task with their own authorized scope and completion criteria.
+Reference the original or shared question as context in the personal Task and reserve the `joint-task` declaration for actual participation in a joint Task.
+Associate each collaborator's S with their own authorized personal Task, keeping edits and completion decisions under each Task owner's authority.
+Use a joint Task when collaborators choose one common contract and coordination entrance.
+
 A joint Task is a coordination use of the ordinary numbered T material with one actual human author and a complete common mathematical contract.
 The [material format](../material-format.md#task-coordination) owns its optional Task coordination table: task-type joint on a joint T, or one exact joint-task contract link on an ordinary participating T.
 Ordinary versus joint is invariant across the whole T family.
-Every joint physical version explicitly retains task-type joint; omission, ordinary-to-joint and joint-to-ordinary revisions or imports are inconsistent and must be refused before publication or E changes.
-Use a suitable new family when a different type is actually needed, preserving earlier contracts, consumers and effective E conditions.
-An ordinary Task's adoption of a joint parent changes neither its type nor its stable E.
+Preserve `task-type: joint` in every joint physical version and refuse an omitted or changed family type before publication.
+Use a suitable new family when a different type is actually needed, preserving earlier contracts, consumers and effective execution conditions.
+An ordinary Task adopting a joint parent retains its family type and effective execution conditions.
 Support one layer: a joint T has no parent and no directly associated S; an individual T has at most one exact same-repository joint contract parent.
 Reject self, duplicate, nested, cyclic, missing, wrong-kind and ordinary-parent targets.
 
 The common T owns the full shared question, hypotheses, quantifiers, domains, scope, completion criteria and selected overall lifecycle/evidence.
 Each collaborator's individual T states actual human authority, participation scope, additional constraints and personal completion criteria, referencing the adopted exact common contract without duplicating its full text.
 An explicitly partial subgoal remains partial; alternative methods belong in that individual's S.
-Reuse an adequate existing authorized T and its E rather than manufacturing another assignment.
-Creating a joint T creates no participants' Tasks, E, budgets or execution permission.
+Reuse an adequate existing authorized individual Task for the same participation scope.
+Establish each participant's Task, allowance and execution permission under that human's actual authorization.
 Derived navigation reads individual forward parent links and existing S-to-T associations; maintain no editable member list or synchronized status ledger.
 
 Before advancing one's individual Task, compare relevant collaborators' strategies, usable results and informative failures.
@@ -158,10 +169,10 @@ Choose different routes where useful to reduce repeated work; independent verifi
 No allocation ceremony or semantic novelty test is required.
 Keep every proof, computation, review and correction under its actual single human author and reuse adequate local mathematics through references, without intake merely because its local author differs.
 
-Continuing a joint goal selects the actual human's appropriate authorized individual T/E and reads its adopted common contract and still-effective conditions.
+Continue a joint goal through the actual human's appropriate authorized individual T and read its adopted common contract and effective conditions. [Continuous execution and stops](workflow.md#continuous-execution-and-stop-boundaries)
 An actual request to establish and continue that participation supplies its scope without a second formal activation approval; an unresolved choice among several actual Tasks needs clarification.
 Viewing a joint T, a common active label or another collaborator's work selects no run and transfers no authority.
-Joint and individual lifecycle decisions do not automatically change one another or any E.
+Maintain joint and individual lifecycle decisions and host runs under their own respective conditions.
 Complete the joint T only when the exact whole common contract is met by the actual mathematical support and applicable fixed reviews.
 One sufficient route can resolve the goal; combined contributions require their actual hypotheses and interfaces to close the full chain.
 Partial completions, child counts and mechanical success supply no common completion verdict or unanimous group-approval requirement.
@@ -171,7 +182,7 @@ Individual references retain their exact adopted physical version and contract a
 Adopting changed obligations belongs to the individual's actual authorized revision/decision and applicable review.
 
 When shared collaboration continues in the receiving repository, reuse an adequate exact local parent or receive the necessary parent with the selected individual Tasks.
-An own-authored parent uses personal import; another human's parent uses intake, retaining its actual author/source facts and joint/no-E type without acquiring unselected participants.
+Use personal import for an own-authored parent and intake for another human's parent, retaining actual author and source facts and joint type within the selected scope.
 When that collaboration is not continuing locally, prepare the individual's standalone contract with all adopted common hypotheses, quantifiers, goal, personal scope, criteria and outstanding obligations, preserving attribution and actual review applicability.
 Remove the inapplicable joint-task link and repair references; obtain necessary other-author contract content through intake rather than reauthoring their proof or finding.
 Neither disposition resets execution conditions, creates an allowance or fabricates a new decision from relocation.
