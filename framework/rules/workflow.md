@@ -95,7 +95,9 @@ In a targeted recheck, consult prior findings only at the scope and stage expres
 ### Check project remote updates
 
 Use [Git target and integration rules](identity.md#shared-repository-updates-and-integration) and, for shared delivery, [push preparation](identity.md#push-preparation).
-When participation is enabled, include the relevant board topics even with an unchanged Git tip after applying the [board receiving and evidence rule](public-support.md#review-adopt-and-deliver).
+When `public_support` is enabled, read the relevant board topics as a read-only refresh even with an unchanged Git tip, within the applicable review scope.
+For read-only or unrelated assignments, surface notable unprocessed posts, reverse `trackbacks`, `addendum` updates or overdue registrations to the human.
+Use active moderation, Git adoption, takeover or cleanup only when the assignment and authority cover the operation. [Board review and moderation](public-support.md#review-adopt-and-deliver)
 
 ### Check shared coordination lists
 
@@ -296,6 +298,7 @@ Clear settled worklist entries under the [worklist disposition rule](records.md#
 
 Consolidate applicable conversation and writing guidance under the [active summarization rule](preferences.md#active-summarization-and-rolling-maintenance) before scoped Git delivery.
 Complete applicable delivery under [Git delivery](identity.md#submission-checks).
+After scoped Git delivery, when `public_support` is enabled and the round delivered a consequential public change affecting open participation, the main agent synchronizes the board within the applicable authority. [Strategy availability](public-support.md#strategy-availability-and-switching)
 Before the substantive reply, confirm or reload applicable communication choices, notes and terminology under the [personal reading rules](preferences.md#reading-and-tool-boundaries).
 
 Report what was obtained, actual checks, remaining dependencies and limits, and the next useful step.

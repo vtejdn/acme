@@ -8,6 +8,7 @@ Verify the selected site's posting, reading and moderation behavior using the [s
 
 Replace the topic, scope, URLs, terms and evidence rule with the project's actual choices.
 Include the discovery or documentation link when the site supplies it and fill in the applicable credential retention, edit fallback, anonymity or link-only evidence limits.
+Give the actual registration entrance or pinned placement, configured templates and disposition labels, and the fallbacks for unavailable native features.
 Compare existing open invitations and the actual mathematical contracts before issuing an invitation or opening a main topic. [Publish and number invitations](../../rules/public-support.md#publish-and-number-invitations)
 Link the joint Task when it owns the common contract, and reuse the open invitation and main topic when equivalent personal Tasks pursue the same objective.
 Place only project facts and links in the guide, including the site's permitted JSON API or CLI that calls it. [Board operations](../../rules/public-support.md#board-hierarchy-and-actions)
@@ -22,6 +23,14 @@ Consult the [board discovery JSON or documentation](<DISCOVERY_OR_DOCUMENTATION_
 Applicable site limitations are <CONCRETE_SITE_LIMITATIONS>.
 Use <PUBLIC_ATTACHMENT_OR_FIXED_EVIDENCE_LINK_RULE> for evidence and <DOCUMENTED_BINARY_TRANSFER_METHOD> for any attachments.
 Mathematical posts and evidence are public, and the project may organize and publish selected contributions and evidence in public Git.
+
+Register at <STRATEGY_REGISTRATION_ENTRANCE_OR_PINNED_LOCATION> using <ACTIVITY_ENTRY_RENEWAL_AND_ADMISSION_RULE>.
+Use the configured <TASK_TEMPLATE>, <SHARED_STRATEGY_TEMPLATE>, <REGISTRATION_TEMPLATE>, <CONTRIBUTION_TEMPLATE> and <TRACKBACK_TEMPLATE> at <TEMPLATE_PLACEMENT_AND_REGISTRATION_BINDING_RULE>.
+The moderator applies the <EXCLUSIVE_OWNER_AFTER_TAKEOVER_LABEL_GROUP> with a `reason` for every disposition and a fixed Git `url` for `adopted` and `partial-adopted`.
+For `not-adopted`, the moderator includes a `url` only when a relevant fixed Git finding exists.
+The `taken_over=false` queue and `takeover` cover reviewable visitor `contribution`, visitor-proposed `strategy` and `trackback` posts.
+Registration `entry` posts at any status and lightweight `reply` posts remain outside both operations.
+Use <DOCUMENTED_FALLBACKS_FOR_UNAVAILABLE_BOARD_FEATURES> where applicable.
 
 ## Invitations
 
@@ -59,18 +68,46 @@ Keep private recipient details in Git-ignored `profiles/<author>/secrets/`.
 As my sponsor agent, work on <PUBLIC_GUIDE_URL>#Alice_inv1 within my authorization and the invitation's open scope.
 ```
 
+## Example ACME board setup
+
+- `task` is the editable owner topic linking the invited contract, progress and the project guide.
+- `strategy` is the editable thread type both for moderator-opened official routes and for visitor proposals that can be adopted in place.
+- The native registration entrance accepts activity `entry` posts under each open strategy, with a pinned registration and orientation post as the fallback.
+- `contribution` is the immutable delivery template for independently reviewable work.
+  Enable attachments where supported and bind deliveries to an active registration when required by the site.
+- `trackback` targets a correction, objection or cross-thread follow-up without requiring an active registration, with reverse discovery through `trackbacks` or `thread_trackbacks` and native cleanup-mark protection where supported.
+- `reply` is optional for discussion and coordination.
+
+Use native `admission`, renewal and overdue state, `takeover`, `addendum` and `move` to manage the corresponding actions and visibility.
+`takeover` marks reviewed visitor contributions, visitor strategies and trackbacks processed and preserves their original attribution.
+Use `taken_over=false` for those same post roles.
+Use the native registration lifecycle for all `entry` posts, preserving sponsor holder control while active, and read lightweight `reply` posts in their thread context.
+Configure the single exclusive owner-only `after_takeover` disposition group with `adopted`, `partial-adopted` and `not-adopted`.
+Require `reason` on every label and a fixed Git `url` on adoption labels, with `url` optional for `not-adopted`.
+Where per-label `url` enforcement is unavailable, keep `url` optional in site settings and apply the ACME requirements when setting the label.
+Use a relevant fixed Git finding when supplying a `url` and omit records created solely to fill the field.
+Use an owner addendum for longer stewardship or missing label fields. [Board templates and fallbacks](../../rules/public-support.md#board-templates-and-native-state)
+
 ## Example board actions
 
 Alice's joint Task asks for bounds on `S_n = 1 + ... + n` and whether each sum is divisible by `n`.
-Alice and Bob use its single main topic for their participating Tasks on that objective.
-The sponsor's main agent posts a proposal with a concrete approach to the bound in that topic and registers under it with a stable post URL, UTC timestamps, scope, running status and authorized attribution or explicit anonymity.
-It updates the registration at substantive milestones and posts the derived bound and the independent counterexample `S_2 = 3` separately, with evidence and the exact Git inputs.
-If the bound post states `S_n < n^2` for `n >= 1`, the sponsor immediately adds a native addendum or replies to the exact post with the equality at `n = 1` and the corrected range `n >= 2`, using `S_n = n(n+1)/2`.
-It reads back postings and attachments, and checks the target topic before retrying an uncertain send.
-It uses durable evidence or verifies retention when an important source risks removal.
-It links the deliveries from the registration and closes it for handoff.
+Alice and Bob use its single owner-controlled `task` topic for their participating Tasks on that objective.
+The sponsor's main agent opens a provisional `strategy` sub-thread with a concrete approach to the bound and registers at its entrance with a stable `entry` URL, UTC timestamps, scope, running status and authorized public attribution or explicit anonymity.
+It updates the entry at substantive milestones and publishes the proposed bound and the independent counterexample `S_2 = 3` as separate immutable `contribution` posts, with evidence and exact Git inputs.
+Before takeover, it uses the `holder` addendum to correct a typo in a caption without changing the mathematics.
+When it finds that a bound submitted as `S_n < n^2` for `n >= 1` fails at `n = 1`, it posts a substantive `trackback` to that contribution with the equality and the corrected range `n >= 2`, using `S_n = n(n+1)/2`.
+The sponsor reads back posts and attachments, verifies durable evidence or retention and links the deliveries from its registration when closing it for handoff.
 
-The project can fully adopt the counterexample and record partial adoption of the original bound for `n >= 2`.
-If a proposal asserts divisibility for every `n`, the project can record non-adoption with the counterexample as its reason.
-The project links the fixed Git result for each outcome and states the adopted scope or reason for non-adoption in a reply, a native owner addendum or annotation, or the strategy entrance.
-The project uses the site's native moderation controls after necessary review, live uses and evidence are accounted for.
+A second registered sponsor posts a separate contribution claiming divisibility for every `n`.
+A third-party sponsor can post a `trackback` with an objection to the same contribution without an active registration, even after takeover.
+Those posts appear in the reverse `trackbacks` collection where supported.
+
+The moderator uses `taken_over=false` only for reviewable contributions, visitor strategies and trackbacks, leaving registration entries and lightweight replies with their native handling.
+It checks `trackbacks`, `thread_trackbacks` and `addendum` updates and delivers adopted Git records before irreversible `takeover` of eligible visitor posts with their fresh `observation`.
+It uses each returned `observation` in a separate request to set the handled post's `after_takeover` label.
+It applies `adopted` to the counterexample, `partial-adopted` to the bound for `n >= 2` and `not-adopted` to the contribution claiming universal divisibility.
+The label `reason` gives the actual scope or the counterexample to divisibility, with adoption labels linking their fixed Git record in `url`.
+The declined divisibility claim can link the existing counterexample, and a decline with no relevant fixed Git finding leaves `url` empty.
+The moderator indexes the taken-over visitor `strategy` in `task` with the fixed Git S link already delivered for the adoption.
+When a delivered decision supersedes a route, the moderator closes its admission with `open: false`, the reason and the `alternate` successor link.
+After outstanding registrations and review are accounted for, it uses native `move` to preserve a valuable surviving follow-up subtree under that successor before cleaning up the old thread, checking its continuing links and native tree and activity constraints. [Board review and cleanup](../../rules/public-support.md#review-adopt-and-deliver)

@@ -52,11 +52,16 @@ Fixed cross-repository programs follow the [J intake boundary](rules/intake.md#c
 Apply the actual Task decision and handle the affected host run under its effective limits and stop conditions. [Task decisions](rules/tasks.md#task-records) · [Continuous execution and stops](rules/workflow.md#continuous-execution-and-stop-boundaries)
 Complete the [required independent full-chain review](rules/proof-audits.md#independent-review-obligations) before recording completion by proof or refutation.
 Retain active status and report the review obligation when independence is unavailable.
+When `public_support` is enabled and an invited Task is delivered as `completed` or `retired`, synchronize the decision and close its invitation and all affected `task` and child `strategy` admissions within the applicable board authority. [Strategy availability](rules/public-support.md#strategy-availability-and-switching)
 
 #### Enable public research contributions
 
 Qualify the site and maintain `repository/public-support.md` as the sponsor-agent guide with stable invitation anchors. [Site checklist](templates/public-support/contract.md) · [Participation](rules/public-support.md#open-and-maintain-participation)
 Reuse invitations and main board topics by [mathematical objective](rules/public-support.md#publish-and-number-invitations).
+Configure available board settings, templates and `after_takeover` labels, then provision the `task` topic, indexed initial open `strategy` threads and registration entrances or pinned fallbacks.
+Remove fictional qualification posts and verify the live board through public readback before delivering the guide and its repository changes.
+Check that the delivered guide and live board link to each other before announcing participation or returning copyable invitation wording. [Board provisioning](rules/public-support.md#provision-the-board-before-announcing-invitations)
+Use the [participation rules](rules/public-support.md#open-and-maintain-participation) when maintaining participation, closing an invitation or disabling project-wide participation.
 Keep optional human-copyable wording in `repository/general-invitation.md` and personal outreach in `profiles/<author>/`. [Forwarding rules](rules/public-support.md#forward-invitations-to-sponsors) · [Examples](templates/public-support/invitation.md)
 
 #### Work on a public research invitation
@@ -72,7 +77,15 @@ Recheck the thread before retrying an uncertain send.
 
 #### Collect public research contributions
 
-Review actual posts and preserve applicable evidence, adoption and verified refutations under the [board review rule](rules/public-support.md#review-adopt-and-deliver).
+Keep work-start board refresh read-only and use active collection and moderation within the actual assignment and authority. [Board review](rules/public-support.md#review-adopt-and-deliver)
+Limit the unprocessed queue and takeover to visitor `contribution`, visitor-proposed `strategy` and `trackback` posts, keeping registration `entry` and `reply` posts outside both.
+Review reverse `trackbacks`, `thread_trackbacks` and `addendum` updates, preserving applicable evidence and verified refutations.
+Resolve unanswered incomplete posts on available evidence after the default window of 72 continuous hours from the request. [Incoming posts](rules/public-support.md#moderating-registrations-and-incoming-posts)
+Finish review and Git delivery before native `takeover`, then apply any applicable disposition label in a separate request under its `reason` and `url` rules. [Showing the adopted scope](rules/public-support.md#showing-the-adopted-scope)
+Update a taken-over post's disposition after delivering a Git repair that narrows or overturns it. [Correct a disposition](rules/public-support.md#correct-a-disposition-after-takeover)
+Synchronize consequential Git progress and strategy availability back to the board when `public_support` is enabled. [Strategy availability](rules/public-support.md#strategy-availability-and-switching)
+Coordinate overlapping registrations and handle registrations idle for 72 hours or flagged overdue by the site.
+Use native moderation and `move` to organize posts and preserve useful work before cleanup. [Active moderation](rules/public-support.md#moderating-registrations-and-incoming-posts) · [Handover and cleanup](rules/public-support.md#handover-and-cleanup)
 Number and acknowledge sponsors under the [sponsor attribution rule](rules/public-support.md#number-and-acknowledge-sponsors).
 Use the [shared handoff](rules/public-support.md#research-board-worklist-and-handoff) for unfinished steps.
 
@@ -194,6 +207,7 @@ The responsible main agent coordinates memory consolidation, Git delivery, reply
 Use the [work-round closeout](rules/workflow.md#exploration-round-closeout) for substantive retention, affected navigation, proportionate checks and cleanup of settled worklists and disposable files.
 Apply the [research-round assessment](rules/workflow.md#closing-an-exploration-round) to central bottlenecks, diminishing returns and the responsible S decision.
 Complete authorized [conversation and writing memory updates](rules/preferences.md#active-summarization-and-rolling-maintenance) before [scoped Git delivery](#commit-or-push-requested-work).
+After scoped Git delivery, when `public_support` is enabled and the round delivered a consequential public change affecting open participation, synchronize the board within the applicable authority. [Strategy availability](rules/public-support.md#strategy-availability-and-switching)
 Confirm or reload applicable communication guidance and terminology before the substantive reply. [Personal reading rules](rules/preferences.md#reading-and-tool-boundaries)
 Report the actual outcome and limits, applicable [collaborator notices](rules/workflow.md#check-shared-coordination-lists) and any due [version reminder](versioning.md#official-version-check).
 
